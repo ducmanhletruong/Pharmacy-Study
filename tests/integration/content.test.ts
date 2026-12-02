@@ -14,6 +14,7 @@ import {
   importBundle,
   questionDetail,
   patchQuestion,
+  approveQuestions,
   approvePendingSources,
   reviewSource,
   createReport,
@@ -143,6 +144,81 @@ test('bulk source review only approves selected pending sources and preserves au
       [requestId],
     )
     expect(audit.rows).toEqual([{ entity_id: pending.id }])
+  })
+})
+test('bulk question approval only approves release-ready draft or verified questions and writes audit logs', async () => {
+  await rollback(async (c, adminId) => {
+    const readyDraft = await imported(c, adminId)
+    const readyVerified = await imported(c, adminId)
+    const unapprovedSourceDraft = await imported(c, adminId)
+    const unselectedDraft = await imported(c, adminId)
+    for (const item of [readyDraft, readyVerified, unselectedDraft]) {
+      for (const source of item.question.revision.sources)
+        await reviewSource(
+          { id: source.id, review_status: 'approved' },
+          adminId,
+          randomUUID(),
+          c,
+        )
+    }
+    await patchQuestion(
+      readyVerified.question.id,
+      { expected_version: readyVerified.question.version, status: 'verified' },
+      adminId,
+      randomUUID(),
+      c,
+    )
+    const requestId = randomUUID()
+    const ids = [
+      readyDraft.question.id,
+      readyDraft.question.id,
+      readyVerified.question.id,
+      unapprovedSourceDraft.question.id,
+      randomUUID(),
+    ]
+    await expect(approveQuestions(ids, adminId, requestId, c)).resolves.toEqual(
+      {
+        approved_count: 2,
+        skipped_count: 2,
+      },
+    )
+    await expect(
+      approveQuestions(ids, adminId, randomUUID(), c),
+    ).resolves.toEqual({
+      approved_count: 0,
+      skipped_count: 4,
+    })
+    const { rows } = await c.query(
+      'SELECT id, status FROM questions WHERE id=ANY($1::uuid[])',
+      [
+        [
+          readyDraft.question.id,
+          readyVerified.question.id,
+          unapprovedSourceDraft.question.id,
+          unselectedDraft.question.id,
+        ],
+      ],
+    )
+    expect(rows).toEqual(
+      expect.arrayContaining([
+        { id: readyDraft.question.id, status: 'approved' },
+        { id: readyVerified.question.id, status: 'approved' },
+        { id: unapprovedSourceDraft.question.id, status: 'draft' },
+        { id: unselectedDraft.question.id, status: 'draft' },
+      ]),
+    )
+    const audit = await c.query(
+      "SELECT entity_id, details->>'status' status FROM audit_logs WHERE request_id=$1 AND action='content.transitioned'",
+      [requestId],
+    )
+    expect(audit.rows).toEqual(
+      expect.arrayContaining([
+        { entity_id: readyDraft.question.id, status: 'verified' },
+        { entity_id: readyDraft.question.id, status: 'approved' },
+        { entity_id: readyVerified.question.id, status: 'approved' },
+      ]),
+    )
+    expect(audit.rows).toHaveLength(3)
   })
 })
 async function approved(c: Client, adminId: string) {

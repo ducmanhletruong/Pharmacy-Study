@@ -45,11 +45,29 @@ const reportSchema = z
     revision_id: z.uuid().optional(),
   })
   .strict()
+const bulkApproveQuestionsSchema = z
+  .object({ approve_question_ids: z.array(z.uuid()).min(1).max(200) })
+  .strict()
 export function questionsGET(request: Request) {
   return handle(
     request,
     async () =>
       Response.json(await content.listQuestions(filters.parse(query(request)))),
+    'content:manage',
+  )
+}
+export function questionsPATCH(request: Request) {
+  return handle(
+    request,
+    async (actor, requestId) =>
+      Response.json(
+        await content.approveQuestions(
+          bulkApproveQuestionsSchema.parse(await body(request))
+            .approve_question_ids,
+          actor.id,
+          requestId,
+        ),
+      ),
     'content:manage',
   )
 }

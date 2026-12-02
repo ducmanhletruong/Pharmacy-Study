@@ -193,11 +193,24 @@ function SourceAudience({
 
 export function ContentAdmin() {
   const [questions, setQuestions] = useState<Question[]>([])
+  const [selectedQuestionIds, setSelectedQuestionIds] = useState<string[]>([])
   const [subjects, setSubjects] = useState<{ code: string; name: string }[]>([])
   const [topics, setTopics] = useState<Topic[]>([])
   const [sources, setSources] = useState<ManagedSource[]>([])
   const [selectedSourceIds, setSelectedSourceIds] = useState<string[]>([])
   const [pendingSourcesOnly, setPendingSourcesOnly] = useState(false)
+  const eligibleQuestionIds = questions
+    .filter(
+      (question) =>
+        question.status === 'draft' || question.status === 'verified',
+    )
+    .map((question) => question.id)
+  const selectedQIds = eligibleQuestionIds.filter((id) =>
+    selectedQuestionIds.includes(id),
+  )
+  const allQuestionsSelected =
+    eligibleQuestionIds.length > 0 &&
+    selectedQIds.length === eligibleQuestionIds.length
   const pendingSources = sources.filter(
     (source) => source.review_status === 'pending',
   )
@@ -247,6 +260,7 @@ export function ContentAdmin() {
         setQuestions((previous) =>
           after ? [...previous, ...value.items] : value.items,
         )
+        if (!after) setSelectedQuestionIds([])
         setCursor(value.next_cursor)
       }
     },
@@ -345,6 +359,81 @@ export function ContentAdmin() {
         )
       }
       await loadQuestions()
+    })
+  }
+  async function approveQuestionBatch(idsToApprove: string[]) {
+    let approved = 0
+    let skipped = 0
+    let processed = 0
+    try {
+      for (let offset = 0; offset < idsToApprove.length; offset += 200) {
+        const ids = idsToApprove.slice(offset, offset + 200)
+        const result = await api<{
+          approved_count: number
+          skipped_count: number
+        }>('/admin/questions', patch({ approve_question_ids: ids }))
+        approved += result.approved_count
+        skipped += result.skipped_count
+        processed += ids.length
+        if (mounted.current) {
+          setSelectedQuestionIds((previous) =>
+            previous.filter((id) => !ids.includes(id)),
+          )
+          setMessage(`Đang duyệt: ${approved}/${idsToApprove.length} câu...`)
+        }
+      }
+    } finally {
+      if (processed > 0 && mounted.current)
+        setMessage(
+          `Đã duyệt ${approved} câu hỏi.` +
+            (skipped
+              ? ` Bỏ qua ${skipped} câu đã đổi trạng thái hoặc có nguồn chưa được duyệt.`
+              : ''),
+        )
+      await Promise.all([
+        loadQuestions(),
+        detail
+          ? api<Detail>(`/admin/questions/${detail.id}`).then((value) => {
+              if (mounted.current) setDetail(value)
+            })
+          : undefined,
+      ])
+    }
+  }
+  async function approveSelectedQuestions() {
+    await run(async () => {
+      await approveQuestionBatch(selectedQIds)
+    })
+  }
+  async function approveAllFilteredQuestions() {
+    await run(async () => {
+      const targetStatuses: Status[] =
+        filters.status === 'draft' || filters.status === 'verified'
+          ? [filters.status]
+          : ['verified', 'draft']
+      const allIds: string[] = []
+      for (const status of targetStatuses) {
+        let nextCursor: string | null = null
+        do {
+          const query = new URLSearchParams({ limit: '100', status })
+          if (filters.subject) query.set('subject', filters.subject)
+          if (filters.topic) query.set('topic', filters.topic)
+          if (filters.type) query.set('type', filters.type)
+          if (nextCursor) query.set('cursor', nextCursor)
+          const page = await api<{
+            items: Question[]
+            next_cursor: string | null
+          }>(`/admin/questions?${query}`)
+          for (const item of page.items) allIds.push(item.id)
+          nextCursor = page.next_cursor
+        } while (nextCursor)
+      }
+      if (!allIds.length) {
+        if (mounted.current)
+          setMessage('Không có câu hỏi chờ duyệt nào phù hợp bộ lọc.')
+        return
+      }
+      await approveQuestionBatch(allIds)
     })
   }
   async function importFile(event: FormEvent) {
@@ -601,9 +690,62 @@ export function ContentAdmin() {
             Lọc câu hỏi
           </button>
         </form>
+        <div className="admin-actions">
+          <label>
+            <input
+              type="checkbox"
+              checked={allQuestionsSelected}
+              disabled={busy || !eligibleQuestionIds.length}
+              onChange={(event) =>
+                setSelectedQuestionIds(
+                  event.target.checked ? eligibleQuestionIds : [],
+                )
+              }
+            />{' '}
+            Chọn tất cả câu chờ duyệt đang hiện ({eligibleQuestionIds.length})
+          </label>
+          <button
+            type="button"
+            className="secondary"
+            disabled={busy || !selectedQIds.length}
+            onClick={() => void approveSelectedQuestions()}
+          >
+            Duyệt {selectedQIds.length} câu đã chọn
+          </button>
+          <button
+            type="button"
+            className="primary"
+            disabled={
+              busy ||
+              (filters.status !== '' &&
+                filters.status !== 'draft' &&
+                filters.status !== 'verified')
+            }
+            onClick={() => void approveAllFilteredQuestions()}
+          >
+            Duyệt tất cả câu chờ duyệt theo bộ lọc
+          </button>
+        </div>
         <ul className="admin-question-list">
           {questions.map((question) => (
             <li key={question.id}>
+              {(question.status === 'draft' ||
+                question.status === 'verified') && (
+                <input
+                  type="checkbox"
+                  aria-label={`Chọn duyệt câu hỏi ${question.stem.slice(0, 60)}`}
+                  checked={selectedQuestionIds.includes(question.id)}
+                  disabled={busy}
+                  onChange={(event) => {
+                    const checked = event.target.checked
+                    setSelectedQuestionIds((previous) =>
+                      checked
+                        ? [...previous, question.id]
+                        : previous.filter((id) => id !== question.id),
+                    )
+                  }}
+                />
+              )}
               <button
                 disabled={busy}
                 onClick={() => void openQuestion(question.id)}

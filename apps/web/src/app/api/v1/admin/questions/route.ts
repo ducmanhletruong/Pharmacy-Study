@@ -1,1 +1,4 @@
-export { questionsGET as GET } from '../../../../../server/content/routes'
+export {
+  questionsGET as GET,
+  questionsPATCH as PATCH,
+} from '../../../../../server/content/routes'
