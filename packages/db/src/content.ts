@@ -770,6 +770,60 @@ export async function patchQuestion(
     return detail(db, id)
   }, context)
 }
+export async function approveQuestions(
+  ids: string[],
+  actorId: string,
+  requestId: string,
+  context?: Client,
+) {
+  return tx(async (db) => {
+    await admin(db, actorId)
+    const uniqueIds = [...new Set(ids)]
+    const { rows: subjects } = await db.query<{ subject_id: string }>(
+      'SELECT DISTINCT subject_id FROM questions WHERE id=ANY($1::uuid[]) ORDER BY subject_id',
+      [uniqueIds],
+    )
+    for (const { subject_id } of subjects) await bankLock(db, subject_id)
+    const { rows: verifiedRows } = await db.query<{ id: string }>(
+      `UPDATE questions SET status='verified',version=version+1,updated_at=now()
+       WHERE id=ANY($1::uuid[]) AND status='draft' AND current_revision_id IS NOT NULL
+         AND content_release_ready(current_revision_id,subject_id)
+       RETURNING id`,
+      [uniqueIds],
+    )
+    for (const { id } of verifiedRows) {
+      await appendAudit(db, {
+        actorId,
+        action: 'content.transitioned',
+        entityType: 'question',
+        entityId: id,
+        details: { status: 'verified' },
+        requestId,
+      })
+    }
+    const { rows: approvedRows } = await db.query<{ id: string }>(
+      `UPDATE questions SET status='approved',version=version+1,updated_at=now()
+       WHERE id=ANY($1::uuid[]) AND status='verified' AND current_revision_id IS NOT NULL
+         AND content_release_ready(current_revision_id,subject_id)
+       RETURNING id`,
+      [uniqueIds],
+    )
+    for (const { id } of approvedRows) {
+      await appendAudit(db, {
+        actorId,
+        action: 'content.transitioned',
+        entityType: 'question',
+        entityId: id,
+        details: { status: 'approved' },
+        requestId,
+      })
+    }
+    return {
+      approved_count: approvedRows.length,
+      skipped_count: uniqueIds.length - approvedRows.length,
+    }
+  }, context)
+}
 const sourceFields =
   'id,title,locator,review_status,license,audience,audience_rights_basis'
 
