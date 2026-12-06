@@ -5,6 +5,7 @@ import { currentActor } from '../server/auth/actor'
 import './globals.css'
 import 'katex/dist/katex.min.css'
 import './recall-theme.css'
+import './landing.css'
 export const dynamic = 'force-dynamic'
 
 const plusJakartaSans = Plus_Jakarta_Sans({

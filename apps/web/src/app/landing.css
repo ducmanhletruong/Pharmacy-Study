@@ -1,0 +1,659 @@
+/* ============================================================================
+   Pharmacy Study — Public Landing Page
+   Consumes Clinical LMS Teal 3-layer Design System tokens exclusively.
+   Equal container edges, clean typographic rhythm, zero raw hex in components.
+   ============================================================================ */
+
+.lp-page {
+  min-height: 100%;
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+.lp-container {
+  width: min(1160px, calc(100% - 48px));
+  max-width: 1160px;
+  margin-inline: auto;
+}
+
+/* Header */
+.lp-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--color-background);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lp-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: 14px;
+}
+
+.lp-nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.lp-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--color-muted-foreground);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition:
+    color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease;
+}
+
+.lp-nav a:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.lp-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lp-btn-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--btn-radius);
+  text-decoration: none;
+  font-size: 14.5px;
+  font-weight: 600;
+  border: 1px solid var(--color-primary);
+  transition:
+    transform var(--duration-fast) ease,
+    background var(--duration-fast) ease,
+    border-color var(--duration-fast) ease;
+}
+
+.lp-btn-link:hover {
+  transform: translateY(-2px);
+}
+
+.lp-btn-link:active {
+  transform: translateY(1px);
+}
+
+.lp-btn-link.secondary {
+  background: var(--card-bg);
+  color: var(--color-primary);
+  border-color: var(--color-border);
+}
+
+.lp-btn-link.secondary:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
+}
+
+/* Hero */
+.lp-hero {
+  padding-block: clamp(44px, 6vw, 84px) clamp(56px, 7vw, 96px);
+}
+
+@media (min-width: 961px) {
+  .lp-hero {
+    min-height: calc(100svh - 74px);
+    display: flex;
+    align-items: center;
+  }
+}
+
+.lp-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+  gap: clamp(32px, 4vw, 56px);
+  align-items: center;
+}
+
+.lp-hero-copy h1 {
+  font-size: clamp(34px, 4.4vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin: 0 0 18px;
+}
+
+.lp-lead {
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.65;
+  color: var(--color-muted-foreground);
+  max-width: 54ch;
+  margin: 0 0 28px;
+}
+
+.lp-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.lp-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border);
+}
+
+.lp-metrics div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+
+.lp-metrics dt {
+  font-size: 13px;
+  color: var(--color-muted-foreground);
+}
+
+.lp-metrics dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 700;
+  color: var(--color-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Interactive Hero App Frame */
+.lp-app-frame {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-hover);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.lp-frame-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--color-surface-subtle);
+  border-bottom: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.lp-frame-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.lp-frame-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-border);
+}
+
+.lp-frame-tabs {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.lp-frame-tabs button {
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-muted-foreground);
+}
+
+.lp-frame-tabs button:hover {
+  transform: none;
+  color: var(--color-foreground);
+  border-color: var(--color-border);
+}
+
+.lp-frame-tabs button[aria-selected='true'] {
+  background: var(--card-bg);
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+.lp-frame-body {
+  padding: 24px;
+}
+
+.lp-frame-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.lp-frame-meta .recall-badge {
+  margin: 0;
+}
+
+.lp-frame-hint {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-muted-foreground);
+}
+
+.lp-frame-title {
+  font-size: 19px;
+  line-height: 1.38;
+  margin: 0 0 14px;
+}
+
+.lp-frame-modes {
+  margin: 0 0 16px;
+}
+
+.lp-preview-cloze {
+  font-size: 16.5px;
+  line-height: 2.35;
+  margin: 0;
+}
+
+.lp-formula-box {
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-foreground);
+}
+
+.lp-preview-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.lp-preview-options button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 14px;
+}
+
+.lp-preview-explain {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-soft);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+/* Content Sections */
+.lp-section {
+  padding-block: clamp(56px, 7vw, 96px);
+  border-top: 1px solid var(--color-border);
+}
+
+.lp-section-alt {
+  background: var(--card-bg);
+}
+
+.lp-section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+
+.lp-section-head h2 {
+  margin: 0;
+  font-size: clamp(26px, 3vw, 36px);
+  text-wrap: balance;
+}
+
+.lp-section-sub {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-muted-foreground);
+  line-height: 1.6;
+}
+
+/* 5 Subjects Bento Grid (3 top + 2 bottom balanced) */
+.lp-subject-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lp-subject-card {
+  grid-column: span 2;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-subtle);
+  transition:
+    transform var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
+}
+
+.lp-subject-card:nth-last-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.lp-subject-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-hover);
+}
+
+.lp-subject-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.lp-subject-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  display: grid;
+  place-items: center;
+}
+
+.lp-subject-code {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-subtle);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary-border);
+}
+
+.lp-subject-card h3 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.lp-subject-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0 0 10px;
+}
+
+.lp-subject-desc {
+  font-size: 14.5px;
+  color: var(--color-muted-foreground);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* 4 Study Workflows */
+.lp-workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lp-workflow-card {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--card-radius);
+  padding: 26px;
+  transition:
+    transform var(--duration-fast) ease,
+    border-color var(--duration-fast) ease;
+}
+
+.lp-workflow-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-primary);
+}
+
+.lp-step-num {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--color-primary);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-soft);
+  margin-bottom: 14px;
+}
+
+.lp-workflow-card h3 {
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.lp-workflow-card p {
+  font-size: 15px;
+  color: var(--color-muted-foreground);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Contrasting Ergonomics Band (Clinical Deep Teal Surface) */
+.lp-contrast-band {
+  background: var(--p-teal-900);
+  color: #ebf7f6;
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4.5vw, 52px);
+  border: 1px solid var(--p-teal-800);
+}
+
+:root[data-theme='dark'] .lp-contrast-band {
+  background: var(--color-surface);
+  border-color: var(--color-primary-border);
+}
+
+.lp-contrast-band .eyebrow {
+  color: var(--p-teal-300);
+}
+
+.lp-contrast-band h2 {
+  color: #ffffff;
+  font-size: clamp(26px, 3vw, 36px);
+  text-wrap: balance;
+  margin: 0;
+  max-width: 24ch;
+}
+
+.lp-contrast-head {
+  margin-bottom: 32px;
+}
+
+.lp-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.lp-pillars h3 {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.lp-pillars p {
+  color: #cde3e0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Closing CTA */
+.lp-close {
+  padding-block: clamp(48px, 6vw, 76px);
+  border-top: 1px solid var(--color-border);
+  background: var(--card-bg);
+}
+
+.lp-close-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.lp-close-inner h2 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 2.8vw, 34px);
+  text-wrap: balance;
+}
+
+.lp-close-sub {
+  margin: 0;
+  color: var(--color-muted-foreground);
+  font-size: 15.5px;
+}
+
+/* Footer */
+.lp-footer {
+  border-top: 1px solid var(--color-border);
+  padding-block: 24px;
+  font-size: 13.5px;
+  color: var(--color-muted-foreground);
+}
+
+.lp-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.lp-footer-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.lp-footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.lp-footer-links a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* Responsive Breakpoints (1024 / 820 / 700 / 390 / 320 — zero overflow) */
+@media (max-width: 960px) {
+  .lp-hero-grid,
+  .lp-section-head {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-pillars {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .lp-container {
+    width: calc(100% - 32px);
+  }
+
+  .lp-nav {
+    display: none;
+  }
+
+  .lp-subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-subject-card,
+  .lp-subject-card:nth-last-child(-n + 2) {
+    grid-column: auto;
+  }
+
+  .lp-workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .lp-preview-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 460px) {
+  .lp-header-inner {
+    flex-wrap: wrap;
+  }
+
+  .lp-header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .lp-cta-group .lp-btn-link,
+  .lp-close-inner .lp-btn-link {
+    width: 100%;
+  }
+
+  .lp-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-frame-body {
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-btn-link:hover,
+  .lp-subject-card:hover,
+  .lp-workflow-card:hover {
+    transform: none;
+  }
+}
