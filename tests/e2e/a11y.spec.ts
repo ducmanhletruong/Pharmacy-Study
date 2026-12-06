@@ -57,7 +57,14 @@ test('login, practice, timed study and written exams pass axe', async ({
   test.setTimeout(60000)
   await auditPage(page, '/login')
   await signInAs(page)
-  for (const path of ['/', '/study', '/written']) await auditPage(page, path)
+  for (const path of [
+    '/',
+    '/study',
+    '/written',
+    '/active-recall',
+    '/active-recall/chuong-11',
+  ])
+    await auditPage(page, path)
 })
 
 test('the admin workspace passes axe', async ({ page }) => {

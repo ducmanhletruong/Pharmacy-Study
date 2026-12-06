@@ -1,10 +1,10 @@
 :root {
   --ink: #21352c;
   --muted: #64736b;
-  --green: #2e604b;
+  --green: #1f5a44;
   --line: #e0e6dd;
-  --paper: #fffefa;
-  --bg: #f5f6f0;
+  --paper: #ffffff;
+  --bg: #f8f8f5;
 }
 * {
   box-sizing: border-box;

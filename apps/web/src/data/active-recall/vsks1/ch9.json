@@ -1,0 +1,1802 @@
+{
+  "slug": "chuong-9",
+  "code": "ch9",
+  "title": "Chương 9: Vi nấm gây bệnh",
+  "subtitle": "4 dạng bệnh do nấm, Aflatoxin, Dermatophytes, Candida, Aspergillus, T. marneffei & Cryptococcus — Trọng số 1,5 đ (6 ý × 0,25 đ)",
+  "sourceFile": ".local/ch9-2026/ch9_master.md",
+  "sourceSha256": "7f8e9011b40c0cf92a7554c5951f4fccdbde141d05d66e8a2b72f21f43284ae4",
+  "examPoints": 1.5,
+  "targetMinutes": 9,
+  "essayCount": 10,
+  "totalRubricBadges": 60,
+  "essays": [
+    {
+      "id": "ch9-q01",
+      "number": 1,
+      "title": "CÂU 1. CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA (Tủ số 1: K70, K71×2, K73, K75, K79)",
+      "priority": 1,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày các dạng bệnh do nấm gây ra và cho ví dụ minh họa cho từng dạng. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Dạng 1 — Bệnh dị ứng do hít phải bào tử hoặc mảnh sợi nấm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Dạng 1 — Bệnh dị ứng do hít phải bào tử hoặc mảnh sợi nấm:</strong> Thành phần của nấm phát tán trong không khí (nhà ở ẩm mốc, môi trường ngoài) đóng vai trò dị nguyên gây quá mẫn đường hô hấp (viêm mũi dị ứng, hen suyễn, dị ứng phế quản–phổi, viêm phổi quá mẫn). <strong>Ví dụ:</strong> Hít phải bào tử <strong><em>Cladosporium</em></strong> (hoặc <em>Aspergillus</em>, <em>Penicillium</em>, <em>Stachybotrys</em>, <em>Alternaria</em>) gây viêm mũi dị ứng hoặc khởi phát cơn hen."
+        },
+        {
+          "index": 2,
+          "lead": "Dạng 2 — Ngộ độc do ăn nhầm nấm độc (nấm lớn)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Dạng 2 — Ngộ độc do ăn nhầm nấm độc (nấm lớn):</strong> Xảy ra khi con người ăn phải quả thể của các loài nấm lớn có sẵn chất độc (nhóm <em>Amatoxins</em>, <em>Phallotoxins</em>, <em>Muscarine</em>). <strong>Ví dụ:</strong> Ăn nhầm <strong><em>Amanita phalloides</em></strong> (hoặc <em>A. verna</em>) chứa <em>amatoxin</em> (5 mg có thể gây tử vong) gây nôn, tiêu chảy sau 8–24h rồi tổn thương gan, thận nặng dẫn đến tử vong; hoặc ăn <strong><em>Amanita muscaria</em></strong> chứa <em>muscarine</em> gây ngộ độc."
+        },
+        {
+          "index": 3,
+          "lead": "**Dạng 3 — Bệnh do độc tố vi nấm ( Mycotoxicosis )",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Dạng 3 — Bệnh do độc tố vi nấm (<em>Mycotoxicosis</em>):<strong> Xảy ra khi ăn phải lương thực, thực phẩm, dược liệu bị nhiễm độc tố do vi nấm mốc sinh ra trong quá trình bảo quản. </strong>Ví dụ:<strong> Ăn lạc, ngô, hạt sen mốc nhiễm </strong>aflatoxin** (do <strong><em>Aspergillus flavus</em></strong> và <strong><em>A. parasiticus</em></strong> sinh ra) gây ngộ độc gan cấp tính; phơi nhiễm kéo dài gây ung thư gan, quái thai, ức chế miễn dịch."
+        },
+        {
+          "index": 4,
+          "lead": "**Dạng 4 — Bệnh do nấm ký sinh ( Mycosis ) — Khái niệm & nhóm bệnh nấm nông",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Dạng 4 — Bệnh do nấm ký sinh (<em>Mycosis</em>) — Khái niệm &amp; nhóm bệnh nấm nông/da:<strong> Vi nấm trực tiếp xâm nhập, phát triển trên bề mặt hoặc trong mô cơ thể người gây tổn thương; gồm nhóm nấm nông/da–tóc–móng. </strong>Ví dụ:** Nhóm nấm <strong><em>Dermatophytes</em></strong> gồm <strong><em>Trichophyton rubrum</em></strong> gây nấm da chân/móng, <strong><em>Microsporum canis</em></strong> gây nấm da đầu/tóc, <strong><em>Epidermophyton floccosum</em></strong> gây nấm da bẹn/móng."
+        },
+        {
+          "index": 5,
+          "lead": "Dạng 4 (tiếp) — Bệnh do nấm ký sinh cơ hội / hệ thống",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Dạng 4 (tiếp) — Bệnh do nấm ký sinh cơ hội / hệ thống:</strong> Nấm hoại sinh hoặc nấm hội sinh bình thường gây bệnh xâm lấn, lan tỏa khi cơ thể suy giảm miễn dịch hoặc có yếu tố thuận lợi. <strong>Ví dụ:</strong> <strong><em>Candida albicans</em></strong> gây tưa miệng, viêm âm đạo, nhiễm nấm huyết; <strong><em>Aspergillus fumigatus</em></strong> gây viêm phổi xâm lấn/u nấm phổi; <strong><em>Cryptococcus neoformans</em></strong> gây viêm màng não; <strong><em>Talaromyces marneffei</em></strong> gây nhiễm nấm lan tỏa ở bệnh nhân HIV/AIDS."
+        },
+        {
+          "index": 6,
+          "lead": "Phân biệt cơ chế dễ nhầm & nguyên tắc ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân biệt cơ chế dễ nhầm &amp; nguyên tắc ví dụ:</strong> Cần tách rõ <strong>ngộ độc nấm ăn</strong> (ăn trực tiếp quả thể nấm lớn có độc) với <strong>bệnh do độc tố vi nấm</strong> (ăn thực phẩm nhiễm độc tố của nấm mốc); đồng thời cùng một chi nấm (như <em>Aspergillus</em>) có thể gây nhiều dạng khác nhau (hít bào tử → dị ứng; nhiễm phổi → nấm ký sinh; aflatoxin trong lạc → độc tố vi nấm) nên ví dụ phải gắn <strong>tác nhân/nguồn phơi nhiễm + bệnh cảnh cụ thể</strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Chỉ viết tên nấm (<em>\"Ví dụ: Aspergillus, Candida\"</em>) mà không ghi rõ bệnh cảnh/đường phơi nhiễm → người chấm không biết thuộc dạng dị ứng, độc tố hay ký sinh."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Nhầm lẫn đặt ví dụ <em>Amanita phalloides</em> vào nhóm độc tố vi nấm (hoặc gộp 2 dạng ngộ độc làm một)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT:</strong> Chia barem theo đề cũ K71 (1,25 đ, chỉ 4 ý) thay vì 6 ý × 0,25 đ = 1,50 đ của K79–K80."
+        },
+        {
+          "kind": "note",
+          "html": "<code><span class=\"tag-supplement\">[BỔ SUNG: Đối chiếu barème thật K79 (Câu 4 — 1,50 đ): Bộ môn tách nhóm độc tố nấm thành 2 ô điểm riêng — \"Gây bệnh do độc tố aflatoxin\" (0,25 đ) và \"Gây bệnh do các độc tố khác\" (0,25 đ). Khi đi thi, ngoài aflatoxin bắt buộc nêu thêm 1–2 độc tố khác (như Ochratoxin, Trichothecen, Zearalenon — xem Mục 1.3) để ăn trọn 1,50 đ.]</span></code>"
+        }
+      ]
+    },
+    {
+      "id": "ch9-q02",
+      "number": 2,
+      "title": "CÂU 2. CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ CHẾ BỆNH DO NẤM",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày tác động của phơi nhiễm không khí nhiễm nấm (và các chi nấm gây dị ứng thường gặp), 03 nhóm độc tố gây ngộ độc nấm ăn, và phân biệt cơ chế của 03 bệnh cảnh: (1) viêm mũi sau hít bào tử, (2) tổn thương gan do ăn lạc mốc nhiễm aflatoxin, (3) viêm phổi xâm lấn do <em>Aspergillus</em>. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Phơi nhiễm không khí nhiễm nấm & tác động sức khỏe",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phơi nhiễm không khí nhiễm nấm &amp; tác động sức khỏe:</strong> Con người có thể hít hàng trăm đến hàng ngàn bào tử nấm/giờ trong môi trường nhà ở ô nhiễm; phơi nhiễm đường hô hấp có thể gây đàn áp miễn dịch, phát ban, đau đầu, mệt mỏi, đau họng, xuất huyết phổi ở trẻ em và các bệnh dị ứng (hen suyễn, viêm mũi dị ứng, dị ứng phế quản–phổi, viêm phổi quá mẫn)."
+        },
+        {
+          "index": 2,
+          "lead": "Các chi nấm gây dị ứng thường gặp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các chi nấm gây dị ứng thường gặp:</strong> Khoảng 70 loài nấm sinh bào tử gây dị ứng, tiêu biểu 4 chi thường gặp trong nhà/ngoài trời: <strong><em>Cladosporium</em></strong> (phổ biến nhất cả trong nhà và ngoài môi trường), <strong><em>Aspergillus</em></strong> và <strong><em>Penicillium</em></strong> (bào tử nhỏ dễ lơ lửng trong không khí, một số sinh độc tố), <strong><em>Stachybotrys</em></strong> (phát triển trên vật liệu cellulose ẩm ướt trong nhà, bào tử khối nhầy, sinh độc tố mạnh)."
+        },
+        {
+          "index": 3,
+          "lead": "**Ngộ độc nấm ăn — Nhóm Amatoxins",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Ngộ độc nấm ăn — Nhóm <em>Amatoxins</em>:<strong> Gặp ở <strong><em>Amanita phalloides</em></strong>, <strong><em>A. verna</em></strong>...; độc lực cực mạnh (chỉ </strong>5 mg<strong> có thể gây tử vong); triệu chứng khởi phát muộn </strong>8–24 giờ sau ăn** gồm nôn, tiêu chảy, sau đó tổn thương gan, thận nặng và tử vong trong vài ngày."
+        },
+        {
+          "index": 4,
+          "lead": "**Ngộ độc nấm ăn — Nhóm Phallotoxins và Muscarine",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Ngộ độc nấm ăn — Nhóm <em>Phallotoxins</em> và <em>Muscarine</em>:**<ul><li>***Phallotoxins*:** Heptapeptide vòng (trong <em>A. phalloides</em>...), ít độc hơn <em>amatoxin</em>, gây triệu chứng sớm trong vòng <strong>2 giờ sau ăn</strong> (yếu mệt, nôn, tiêu chảy nặng, thoái hóa tế bào gan, có thể chết).</li><li>***Muscarine*:** Dẫn chất amonium bậc 4 (gặp ở <strong><em>Amanita muscaria</em></strong>), gây ngộ độc và có thể gây tử vong ở người.</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "Phân loại 03 bệnh cảnh theo cơ chế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại 03 bệnh cảnh theo cơ chế:</strong><ul><li><em>Viêm mũi sau hít bào tử</em> → thuộc nhóm <strong>dị ứng do hít bào tử/sợi nấm</strong> (dị nguyên kích hoạt quá mẫn đường hô hấp).</li><li><em>Tổn thương gan do ăn lạc mốc chứa aflatoxin</em> → thuộc nhóm **bệnh do độc tố vi nấm (<em>mycotoxicosis</em>)** (ngộ độc hóa chất do nấm mốc sinh ra trong thực phẩm).</li><li><em>Viêm phổi xâm lấn do Aspergillus</em> → thuộc nhóm **bệnh do nấm ký sinh (<em>mycosis</em>)** (sợi nấm trực tiếp phát triển, xâm nhập nhu mô phổi và mạch máu).</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Chốt phân biệt tiêu chí then chốt",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chốt phân biệt tiêu chí then chốt:</strong> Trong 03 bệnh cảnh trên, nhóm còn thiếu là <strong>ngộ độc do ăn nhầm nấm độc lớn</strong> (VD: <em>Amanita phalloides</em>); tiêu chí phân loại chuẩn là <strong>tác nhân trực tiếp gây hại</strong> (dị nguyên vs độc tố trong quả thể nấm lớn vs độc tố vi nấm mốc trong thực phẩm vs nấm sống ký sinh trong mô), không căn cứ đơn thuần vào cơ quan tổn thương (cả <em>amatoxin</em> và <em>aflatoxin</em> đều hại gan)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Quên thời gian khởi phát phân biệt <em>Amatoxins</em> (8–24 giờ) vs <em>Phallotoxins</em> (trong 2 giờ) hoặc viết sai tên loài <em>Amanita muscaria</em>."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Nhầm mục <em>Aflatoxin</em> vào nhóm \"nấm ký sinh\" (do một số bản ghi chép cũ của K79 xếp tiểu mục sai vị trí)."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q03",
+      "number": 3,
+      "title": "CÂU 3. NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU TRỊ (Tủ số 2: K69, K70, K72, K74, K76, K78)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày đặc điểm vi học, khả năng gây bệnh và các thuốc sử dụng trong điều trị nhóm nấm <em>Dermatophytes</em>. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Đặc điểm chung, các chi & ví dụ loài",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm chung, các chi &amp; ví dụ loài:</strong> <em>Dermatophytes</em> là nhóm nấm sợi <strong>ưa keratin</strong>, có enzyme <strong>keratinase</strong> tiêu hóa keratin để gây bệnh ở lớp sừng của da, tóc, móng; <strong>kháng cycloheximide</strong> (ứng dụng để phân lập chọn lọc); phân thành 3 nhóm sinh thái (<strong>ưa người, ưa đất, ưa thú</strong>). Gồm <strong>03 chi</strong>: <strong><em>Microsporum</em></strong> (VD: <em>M. canis</em>), <strong><em>Epidermophyton</em></strong> (VD: <em>E. floccosum</em>), <strong><em>Trichophyton</em></strong> (VD: <em>T. rubrum</em>)."
+        },
+        {
+          "index": 2,
+          "lead": "**Đặc điểm vi học chi Microsporum",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Đặc điểm vi học chi <em>Microsporum</em>:<strong> Có </strong>đại bào tử đính (<em>macroconidia</em>) hình thoi<strong>; </strong>có** tiểu bào tử đính (<em>microconidia</em>); vị trí gây bệnh thường gặp: <strong>da và tóc</strong>."
+        },
+        {
+          "index": 3,
+          "lead": "**Đặc điểm vi học chi Epidermophyton",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Đặc điểm vi học chi <em>Epidermophyton</em>:<strong> Có </strong>đại bào tử đính hình chùy<strong>; </strong>KHÔNG có<strong> tiểu bào tử đính; vị trí gây bệnh thường gặp: </strong>da và móng** (không gây bệnh ở tóc)."
+        },
+        {
+          "index": 4,
+          "lead": "**Đặc điểm vi học chi Trichophyton",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Đặc điểm vi học chi <em>Trichophyton</em>:<strong> </strong>Đại bào tử đính thường ít<strong> (hình trụ, hình chùy hoặc hình thoi tùy loài); </strong>có nhiều<strong> tiểu bào tử đính; có thể gây bệnh ở cả </strong>da, tóc và móng**."
+        },
+        {
+          "index": 5,
+          "lead": "Khả năng gây bệnh & biểu hiện lâm sàng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khả năng gây bệnh &amp; biểu hiện lâm sàng:</strong> Lây qua tiếp xúc trực tiếp với người/động vật bệnh hoặc gián tiếp qua vật dụng (quần áo, lược, khăn tắm, ga giường); thuận lợi khi ẩm ướt, đông người, suy giảm miễn dịch tế bào (dễ mạn tính).<ul><li><strong>Da:</strong> Tổn thương hình tròn/vòng, bờ rõ, màu hồng, khô, có vảy, ngứa (vùng thân, râu, bẹn, chân, tay).</li><li><strong>Tóc/da đầu:</strong> Tóc gãy/rụng từng mảng, sưng mềm có mủ, tạo sẹo; thể <strong><em>Favus</em></strong> có vảy vàng, da dạng tàng ong.</li><li><strong>Móng:</strong> Móng dày lên, biến dạng, giòn dễ vỡ, đổi màu, tích tụ chất sừng/thải dưới móng.</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Các thuốc sử dụng trong điều trị",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><strong>Thuốc dùng tại chỗ</strong> <em>(cho nấm da khu trú)</em>: <strong>Miconazole, Clotrimazole, Econazole, Terbinafine</strong>...</li><li><strong>Thuốc đường uống</strong> <em>(cho nấm da đầu, nấm móng, nấm da lan rộng/kháng trị)</em>: <strong>Griseofulvin, Itraconazole, Terbinafine</strong> <em>(slide/đề cương cũ còn liệt kê </em>Ketoconazole<em> đường uống; <code><span class=\"tag-supplement\">[BỔ SUNG: hiện nay ít/không ưu tiên Ketoconazole uống do nguy cơ độc gan]</span></code>)</em>.</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Chỉ liệt kê tên 3 chi và vị trí bệnh mà <strong>quên mô tả hình thái đại bào tử / tiểu bào tử</strong> → mất trọn <strong>0,75 đ</strong> (3 ý vi học!)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Đảo nhầm <em>Microsporum</em> (thoi, có tiểu bào tử) với <em>Epidermophyton</em> (chùy, KHÔNG tiểu bào tử)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT:</strong> Bỏ quên tính chất <strong>kháng cycloheximide</strong>, thể <strong><em>Favus</em></strong>, và lược mất <em>Miconazole, Econazole, Itraconazole</em> có trong đề cương gốc."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q04",
+      "number": 4,
+      "title": "CÂU 4. DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN THUỐC",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày yếu tố thuận lợi gây bệnh, đường lây truyền, biểu hiện lâm sàng, phương pháp chẩn đoán vi sinh và nguyên tắc lựa chọn thuốc điều trị bệnh do nhóm nấm <em>Dermatophytes</em>. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Bệnh sinh & yếu tố thuận lợi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Bệnh sinh &amp; yếu tố thuận lợi:</strong> Nấm tiết <strong>keratinase</strong> xâm nhập lớp sừng da, tóc, móng khi có tiếp xúc kèm tổn thương vi thể; thuận lợi bởi <strong>độ ẩm cao</strong>, môi trường <strong>đông người</strong>. Đáp ứng <strong>miễn dịch tế bào</strong> giữ vai trò kiểm soát bệnh: suy giảm miễn dịch tế bào dẫn đến bệnh <strong>mạn tính</strong>; khi tái phát thường có lượng vi nấm nhiễm lớn hơn và thời gian sinh bệnh ngắn hơn."
+        },
+        {
+          "index": 2,
+          "lead": "Đường lây truyền & phân loại vị trí lâm sàng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đường lây truyền &amp; phân loại vị trí lâm sàng:</strong> Lây qua tiếp xúc trực tiếp với người bệnh, tiếp xúc với động vật bị bệnh, hoặc gián tiếp qua đồ dùng chung (quần áo, lược, bàn chải, khăn tắm, ga trải giường). Phân loại lâm sàng theo vị trí: vùng râu, thân, đầu, vùng sinh dục (bẹn), chân, tay, móng."
+        },
+        {
+          "index": 3,
+          "lead": "Biểu hiện lâm sàng đặc trưng ở 3 cơ quan",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Biểu hiện lâm sàng đặc trưng ở 3 cơ quan:</strong><ul><li><strong>Da:</strong> Mảng tròn bờ rõ, màu hồng, khô, bong vảy, ngứa.</li><li><strong>Tóc/da đầu:</strong> Tóc gãy rụng, có thể viêm mủ tạo sẹo; thể <strong><em>Favus</em></strong> có vảy vàng, bề mặt da tàng ong.</li><li><strong>Móng:</strong> Móng dày, biến dạng, giòn, đổi màu, tích tụ vụn sừng dưới móng.</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "Chẩn đoán lâm sàng & soi vi học trực tiếp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán lâm sàng &amp; soi vi học trực tiếp:</strong><ul><li>Lâm sàng: Dựa vào tổn thương điển hình và soi <strong>đèn Wood (tia UV 365 nm)</strong> (hỗ trợ phát hiện phát quang ở một số chủng <em>Microsporum</em>/da đầu).</li><li>Soi trực tiếp bệnh phẩm (vảy da, sợi tóc, vụn móng) xử lý bằng <strong>KOH 10–25%</strong> để phân hủy mô keratin, quan sát sợi nấm và vị trí bào tử ở tóc (<strong>ectothrix</strong> ngoài thân tóc, <strong>endothrix</strong> trong thân tóc, <strong>favic hair</strong>).</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "Nuôi cấy & định danh 3 chi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nuôi cấy &amp; định danh 3 chi:</strong> Nuôi cấy trên môi trường <strong>SDA</strong> hoặc <strong>Mycobiotic agar</strong> <em>(có chứa cycloheximide vì </em>Dermatophytes<em> kháng cycloheximide, giúp ức chế nấm tạp)</em>; định danh dựa vào đặc điểm khuẩn lạc và hình thái bào tử đính của 3 chi (<em>Microsporum</em>: đại bào tử thoi, có tiểu bào tử; <em>Epidermophyton</em>: đại bào tử chùy, không tiểu bào tử; <em>Trichophyton</em>: đại bào tử ít hình trụ/chùy/thoi, có tiểu bào tử)."
+        },
+        {
+          "index": 6,
+          "lead": "Nguyên tắc chọn thuốc theo vị trí tổn thương",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc chọn thuốc theo vị trí tổn thương:</strong><ul><li>Nấm da thân, da chân khu trú: ưu tiên <strong>thuốc bôi tại chỗ</strong> (<em>Miconazole, Clotrimazole, Econazole, Terbinafine</em>).</li><li>Nấm da đầu/tóc và nấm móng (hoặc tổn thương lan rộng): cần <strong>thuốc đường uống toàn thân</strong> (<em>Griseofulvin, Terbinafine, Itraconazole</em>) để thấm vào nang tóc và bản móng.</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Quên ghi nồng độ <strong>KOH 10–25%</strong> và bước sóng <strong>đèn Wood 365 nm</strong> khi hỏi phương pháp chẩn đoán."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Quên giải thích lý do dùng <strong>Mycobiotic agar / cycloheximide</strong> (do <em>Dermatophytes</em> <strong>kháng cycloheximide</strong>)."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q05",
+      "number": 5,
+      "title": "CÂU 5. AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒNG TRÁNH (Đề K68, K69, K77)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày nguồn gốc, đặc tính lý hóa và ứng dụng, độc tính của aflatoxin và các biện pháp phòng tránh. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguồn gốc & cơ chất thuận lợi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn gốc &amp; cơ chất thuận lợi:</strong> Aflatoxin là độc tố vi nấm (<em>mycotoxin</em>) chủ yếu do 02 loài nấm mốc <strong><em>Aspergillus flavus</em></strong> và <strong><em>Aspergillus parasiticus</em></strong> sinh ra. Cơ chất thuận lợi là các loại củ, quả, hạt giàu dinh dưỡng và sản phẩm chế biến từ chúng: <strong>ngô, lạc, hạt sen, ý dĩ</strong>..."
+        },
+        {
+          "index": 2,
+          "lead": "Đặc tính lý hóa 1 & ứng dụng (Mở vòng lacton ở môi trường kiềm)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc tính lý hóa 1 &amp; ứng dụng (Mở vòng lacton ở môi trường kiềm):</strong> Phân tử aflatoxin có cấu trúc vòng lacton nội phân tử, <strong>bị mở vòng lacton trong môi trường kiềm (<code>pH &gt; 8,5</code>)</strong> làm mất/giảm độc tính → <strong>ứng dụng để giải độc</strong> aflatoxin."
+        },
+        {
+          "index": 3,
+          "lead": "Đặc tính lý hóa 2 & ứng dụng (Phát huỳnh quang UV)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc tính lý hóa 2 &amp; ứng dụng (Phát huỳnh quang UV):</strong> Aflatoxin có khả năng <strong>phát huỳnh quang dưới bức xạ tử ngoại (tia UV)</strong> → <strong>ứng dụng trong phân tích định tính và định lượng</strong> (kiểm nghiệm) độc tố trong thực phẩm, dược liệu."
+        },
+        {
+          "index": 4,
+          "lead": "Độc tính cấp tính",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Độc tính cấp tính:</strong> Phơi nhiễm liều cao trong thời gian ngắn gây <strong>tổn thương, phá hủy tế bào gan</strong> (hoại tử gan, có thể suy gan cấp, đe dọa tính mạng); gây thiệt hại lớn về sức khỏe người, vật nuôi và kinh tế."
+        },
+        {
+          "index": 5,
+          "lead": "Độc tính mạn tính & yếu tố thuận lợi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Độc tính mạn tính &amp; yếu tố thuận lợi:</strong> Phơi nhiễm liều nhỏ kéo dài gây ngộ độc mạn tính (tỷ lệ phơi nhiễm cao ở nhiều nước châu Á, châu Phi):<ul><li><strong>Gây quái thai</strong>; <strong>ức chế miễn dịch</strong>; <strong>gây ung thư</strong> (đặc biệt <strong>ung thư gan</strong>, ngoài ra còn phổi, tụy, đại tràng, buồng trứng...).</li><li><strong>Yếu tố thuận lợi làm tăng nguy cơ:</strong> Nhiễm virus <strong>viêm gan B và C</strong>, <strong>suy dinh dưỡng</strong>, <strong>bệnh gan do rượu</strong>.</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Các biện pháp phòng tránh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các biện pháp phòng tránh:</strong><ul><li><strong>Bảo quản tốt</strong> lương thực, thực phẩm, dược liệu (làm khô kỹ, giữ khô thoáng, tránh ẩm mốc).</li><li><strong>Không sử dụng</strong> lương thực, thực phẩm, dược liệu đã bị mốc (<strong>kể cả làm thức ăn cho động vật</strong> vì độc tố tồn dư qua chuỗi thức ăn).</li><li><strong>Kiểm soát, xử lý</strong> nấm mốc và độc tố nấm (ứng dụng phương pháp kiểm nghiệm UV và giải độc phù hợp).</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT cực nghiêm trọng:</strong> Bỏ sót hoàn toàn đặc tính <strong>mở vòng lacton trong môi trường kiềm (<code>pH &gt; 8,5</code>) → ứng dụng giải độc</strong>, làm mất chắc chắn <strong>0,25 đ</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Quên nêu tên đủ 2 loài (<strong><em>A. flavus</em></strong> và <strong><em>A. parasiticus</em></strong>) hoặc chỉ ghi \"gây ung thư gan\" mà thiếu <em>gây quái thai</em> và <em>ức chế miễn dịch</em>."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q06",
+      "number": 6,
+      "title": "CÂU 6. CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU TRỊ (Đề K68, K70 & ND_trong_tam.txt dòng 5)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày đặc điểm khuẩn lạc, đặc điểm vi học, khả năng gây bệnh và các thuốc sử dụng trong điều trị nhóm nấm <em>Candida</em>. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguồn lây, căn nguyên & đặc điểm khuẩn lạc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn lây, căn nguyên &amp; đặc điểm khuẩn lạc:</strong> <em>Candida</em> là tác nhân gây <strong>bệnh nấm cơ hội phổ biến nhất thế giới</strong>, nguồn lây chủ yếu <strong>nội sinh</strong> (sống hội sinh ở niêm mạc <strong>miệng, đường tiêu hóa, âm đạo...</strong>); căn nguyên phổ biến nhất là <strong><em>Candida albicans</em></strong>, <strong><em>C. tropicalis</em></strong>... Trên môi trường <strong>SDA</strong> (và môi trường vi khuẩn thông thường), khuẩn lạc màu <strong>trắng kem, trơn, nhẵn</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Đặc điểm vi học & bắt màu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm vi học &amp; bắt màu:</strong> Bắt màu <strong>Gram(+)</strong>; tế bào nấm men hình <strong>cầu hoặc gần cầu</strong>, kích thước <strong>2–7 × 3–8,5 µm</strong>; sinh sản bằng <strong>nảy chồi</strong>, có khả năng tạo **sợi giả (<em>pseudohyphae</em>)<strong> và </strong>sợi thật**. Riêng <strong><em>C. albicans</em></strong> (và <em>C. dubliniensis</em>) tạo **sợi mầm (<em>germ tube</em>)<strong> và </strong>bào tử vách dày (<em>chlamydospore</em>)** — dùng để định danh (cùng thử nghiệm lên men, đồng hóa đường)."
+        },
+        {
+          "index": 3,
+          "lead": "Cơ chế gây bệnh & các yếu tố nguy cơ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế gây bệnh &amp; các yếu tố nguy cơ:</strong><ul><li><em>Cơ chế:</em> Khả năng <strong>bám dính</strong> (tế bào nảy sợi bám dính tốt hơn, bám được trên bề mặt chất dẻo như ống thông, van nhân tạo) và tiết enzyme (<strong>protease, phospholipase</strong>...). Miễn dịch tế bào bảo vệ da–niêm mạc; bạch cầu trung tính chống bệnh xâm lấn.</li><li><em>Yếu tố rủi ro:</em> Sinh lý (phụ nữ có thai, người già, trẻ nhỏ), tổn thương (bỏng, nhiễm trùng), huyết học/SGMD (AIDS, giảm MD tế bào, leukemia, u lympho), nội tiết (thiểu năng cận giáp, bệnh Addison), dùng thuốc (kháng sinh phổ rộng, steroid, thuốc tránh thai uống, hóa trị, đặt ống thông).</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "Biểu hiện lâm sàng (Khả năng gây bệnh)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Biểu hiện lâm sàng (Khả năng gây bệnh):</strong><ul><li><strong>Bệnh ở da, niêm mạc và móng:</strong> Nấm da, nấm <strong>miệng–hầu (tưa miệng)</strong>, viêm âm hộ–âm đạo, viêm móng.</li><li><strong>Bệnh toàn thân (xâm lấn):</strong> Nhiễm nấm <strong>máu</strong> (<em>candidemia</em>), viêm thực quản, phổi, bàng quang...</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "Chẩn đoán vi sinh hỗ trợ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán vi sinh hỗ trợ:</strong> Soi trực tiếp tìm tế bào men nảy chồi/giả sợi/sợi thật; nuôi cấy trên SDA và làm test <em>germ tube</em>, đồng hóa đường; phát hiện kháng nguyên <strong>mannan</strong> (ELISA, ngưng kết latex, IF, RIA), <strong>β-D-glucan</strong>, chất chuyển hóa <strong>D-arabinitol</strong> trong huyết thanh/nước tiểu, hoặc PCR tìm DNA nấm (cần đối chiếu lâm sàng để phân biệt mang nấm hội sinh)."
+        },
+        {
+          "index": 6,
+          "lead": "Các thuốc sử dụng trong điều trị",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><strong>Bệnh ở da, niêm mạc:</strong> Dùng thuốc kháng nấm <strong>tại chỗ</strong> như <strong>Nystatin, Miconazole, Ketoconazole</strong>...</li><li><strong>Bệnh toàn thân và bệnh da–niêm mạc mạn tính:</strong> Dùng thuốc toàn thân như <strong>Amphotericin B, Fluconazole, Itraconazole</strong>...</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT nghiêm trọng:</strong> Bỏ trống hoàn toàn phần **thuốc điều trị *Candida*** (chỉ ôn chẩn đoán theo đề K70), trái với <code>ND_trong_tam.txt</code> dòng 5 của K80."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Nhầm <em>Candida</em> là nấm men không tạo giả sợi (đó là <em>C. neoformans</em>); quên nhắc <strong>Gram(+)</strong> và **sợi mầm (<em>germ tube</em>) / bào tử vách dày** của <em>C. albicans</em>."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q07",
+      "number": 7,
+      "title": "CÂU 7. CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU TRỊ ( ND_trong_tam.txt dòng 6)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Kể tên khoa học của 05 loài nấm thuộc chi <em>Aspergillus</em> thường gây bệnh cơ hội ở người; trình bày khả năng gây bệnh và các thuốc chủ yếu sử dụng trong điều trị. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "**Tên khoa học 05 loài Aspergillus gây bệnh cơ hội ở người (đều mọc ở 37°C)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Tên khoa học 05 loài <em>Aspergillus</em> gây bệnh cơ hội ở người (đều mọc ở 37°C):**<ul><li><strong><em>Aspergillus fumigatus</em></strong> <em>(phân lập nhiều nhất — ~90% ca bệnh ở người)</em>;</li><li><strong><em>Aspergillus flavus</em></strong> <em>(sinh aflatoxin)</em>;</li><li><strong><em>Aspergillus niger</em></strong> <em>(thường gây nấm tai)</em>;</li><li><strong><em>Aspergillus nidulans</em></strong> <em>(thường từ xoang mũi)</em>;</li><li><strong><em>Aspergillus terreus</em></strong> <em>(gặp ở BN bệnh máu, ghép cơ quan)</em>.</li></ul>"
+        },
+        {
+          "index": 2,
+          "lead": "Đường lây, 03 cơ chế & yếu tố thuận lợi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đường lây, 03 cơ chế &amp; yếu tố thuận lợi:</strong> Lây chủ yếu do <strong>hít phải bào tử</strong> (+++), ngoài ra qua dụng cụ phẫu thuật và tiếp xúc trực tiếp. Gây bệnh theo <strong>3 cơ chế</strong>: **xâm nhiễm cơ quan, gây dị ứng, sinh độc tố (<em>mycotoxin</em>)<strong>. Là nấm cơ hội, gây bệnh khi có yếu tố thuận lợi: </strong>giảm bạch cầu hạt (&lt; 500/ml)**, suy giảm miễn dịch, dùng corticoid, tổn thương phế quản, mật độ bào tử không khí cao."
+        },
+        {
+          "index": 3,
+          "lead": "**Bệnh do Aspergillus ở hệ hô hấp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Bệnh do <em>Aspergillus</em> ở hệ hô hấp:**<ul><li><em>Dị ứng miễn dịch:</em> Hen do <em>Aspergillus</em>; dị ứng phổi–phế quản (<strong>ABPA</strong>).</li><li><em>U nấm phổi (</em>Aspergilloma<em> / </em>Fungus ball<em>):</em> Khối sợi nấm trong hang lao, áp xe, giãn phế quản, ung thư → ho ra máu.</li><li><em>Dính màng phổi</em> (viêm màng phổi mủ sau dẫn lưu/ổ phổi) và <em>viêm xoang cấp</em>.</li><li><em>Viêm phổi xâm lấn (API):</em> Xâm nhiễm nhu mô phổi và mạch máu ở BN giảm BC trung tính/SGMD nặng, phát tán lên não, tim, da; tử vong rất cao (<strong>90%</strong> ghép xương, <strong>60–80%</strong> ghép cơ quan).</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "**Bệnh do Aspergillus ngoài hệ hô hấp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Bệnh do <em>Aspergillus</em> ngoài hệ hô hấp:**<ul><li><em>Các bộ phận sâu (sau phẫu thuật):</em> Viêm màng bụng, viêm xương–tủy, nhiễm <em>Aspergillus</em> não (sau PT thần kinh), viêm màng trong tim (sau PT tim).</li><li><em>Cơ quan bên ngoài (tiếp xúc bào tử):</em> Bệnh <strong>nấm tai</strong> (bội nhiễm viêm tai ngoài do kháng sinh/corticoid), <strong>viêm móng</strong>, <strong>nhiễm nấm da</strong> (BN bỏng), <strong>nhiễm nấm mắt</strong> (viêm giác mạc, viêm màng mạch–võng mạc sau chấn thương).</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "Thuốc điều trị — Nhóm Polyen & Triazol",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Thuốc điều trị — Nhóm Polyen &amp; Triazol:</strong><ul><li><strong>Amphotericin B</strong> <em>(từ </em>Streptomyces nodosus<em>)</em>: Tạo lỗ thủng ở màng TB nấm; tiêm TM 1 mg/kg/24h (dạng gắn lipid 3–5 mg/kg/24h giảm độc thận, tăng hiệu quả).</li><li><strong>Itraconazol</strong> <em>(triazol)</em>: Ức chế tổng hợp ergosterol; uống 200–400 mg/24h.</li><li><strong>Voriconazol</strong> <em>(triazol)</em>: Ức chế tổng hợp ergosterol; uống 400 mg/24h hoặc IV (ngày 1: 6 mg/kg × 2; ngày tiếp: 4 mg/kg × 2).</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Thuốc điều trị — Nhóm Echinocandin, phẫu thuật & dự phòng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Thuốc điều trị — Nhóm Echinocandin, phẫu thuật &amp; dự phòng:</strong><ul><li><strong>Caspofungin</strong> <em>(echinocandin từ </em>A. terreus<em>)</em>: Ức chế tổng hợp <strong>glucan</strong> (thành phần làm cứng thành tế bào nấm); IV ngày 1: 70 mg, ngày tiếp: 50 mg/24h.</li><li>Kết hợp <strong>phẫu thuật</strong> khi có chỉ định (viêm xoang, <em>aspergilloma</em>, viêm màng trong tim, nấm da bỏng/chấn thương, API) và <strong>dự phòng môi trường</strong> (phòng đối lưu tốt, không trồng cây/hoa, kiểm soát thức ăn dạng bột).</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT:</strong> Không liệt kê tên 05 loài và bỏ trống hoàn toàn 04 thuốc điều trị <em>Aspergillus</em>."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Viết sai chính tả tên khoa học (VD: viết nhầm <em>A. terrens</em> thay vì <strong><em>A. terreus</em></strong>, <em>A. nidulan</em> thiếu <code>s</code>, hoặc quên viết hoa tên chi/viết thường tên loài)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Quên <strong>Caspofungin</strong> hoặc nhầm cơ chế Caspofungin sang ức chế ergosterol (đúng phải là <strong>ức chế tổng hợp glucan</strong> thành tế bào)."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q08",
+      "number": 8,
+      "title": "CÂU 8. ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS ( ND_trong_tam.txt dòng 7)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày đặc điểm nuôi cấy chung, đặc điểm khuẩn lạc và đặc điểm vi học chủ yếu của 05 loài <em>Aspergillus fumigatus</em>, <em>A. flavus</em>, <em>A. niger</em>, <em>A. nidulans</em> và <em>A. terreus</em>. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Đặc điểm nuôi cấy & soi trực tiếp chung",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm nuôi cấy &amp; soi trực tiếp chung:</strong> Nuôi cấy trên <strong>SDA ở 27°C và 37°C</strong>, mọc nhanh sau <strong>1–3 ngày</strong>, <strong>nhạy cảm với actidione</strong> (môi trường chuẩn định màu bào tử: <strong>Czapek</strong>; mới mọc trắng, ngày 3–4 lên màu). <em>A. fumigatus</em> chịu nhiệt tới <strong>55–57°C</strong>, <em>A. flavus</em> mọc tới <strong>42°C</strong>. Soi trực tiếp bệnh phẩm thấy sợi nấm Ø <strong>2–4 µm phân nhánh góc nhọn (45°)</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "***Aspergillus fumigatus*",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "***Aspergillus fumigatus*:**<ul><li><em>Khuẩn lạc:</em> Mượt dạng nhung hoặc bột; màu <strong>xanh lục ngả xám hơi nâu</strong>; mặt trái không màu → đỏ nâu.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột dài</strong>; <em>conidiophore</em> ngắn (300 µm), nhẵn, không màu; bọng <strong>bán cầu</strong>; <em>phialide</em> (1 hàng) chiếm <strong>2/3 trên bọng</strong>; <em>conidi</em> xù xì, xanh lục, Ø <strong>2–3 µm</strong>.</li></ul>"
+        },
+        {
+          "index": 3,
+          "lead": "***Aspergillus flavus*",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "***Aspergillus flavus*:**<ul><li><em>Khuẩn lạc:</em> Xốp bông, dạng bột; màu <strong>vàng lục đến vàng ô-liu</strong>; mặt trái không màu → đỏ nâu.</li><li><em>Vi học:</em> Khối conidi <strong>kiểu phóng xạ</strong>; <em>conidiophore</em> <strong>ráp</strong>, không màu, dài (400–1000 µm); bọng <strong>hình cầu</strong> kích thước thay đổi; <em>phialide</em> sinh trực tiếp từ bọng hoặc qua <em>metula</em>; <em>conidi</em> xù xì, <strong>xanh hơi vàng</strong>, Ø <strong>3–5 µm</strong>.</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "***Aspergillus niger*",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "***Aspergillus niger*:**<ul><li><em>Khuẩn lạc:</em> Xốp, dạng bột; màu <strong>đen</strong>; mặt trái không màu hoặc vàng nhạt.</li><li><em>Vi học:</em> Khối conidi <strong>kiểu phóng xạ</strong>; <em>conidiophore</em> không màu → nâu, nhẵn, dài; bọng <strong>hình cầu</strong>; <em>phialide</em> sinh từ <em>metula</em> hoặc trực tiếp từ bọng; <em>conidi</em> <strong>có gai, màu đen</strong>, Ø <strong>3–5 µm</strong>.</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "***Aspergillus nidulans* (Teleomorph",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "***Aspergillus nidulans<em> (Teleomorph: </em>Emericella nidulans*):**<ul><li><em>Khuẩn lạc:</em> Dạng bột, phẳng; màu <strong>xanh lá cải</strong>; mặt trái <strong>đỏ tối</strong>.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột ngắn</strong>; <em>conidiophore</em> ngắn (50–100 µm), <strong>gấp khúc</strong>, màu nâu, nhẵn; bọng <strong>hình chùy màu nâu</strong>; <em>phialide</em> có <em>metula</em> ở <strong>nửa trên bọng</strong>; <em>conidi</em> xù xì màu nâu, Ø <strong>3–4 µm</strong>; đặc biệt có sinh sản hữu tính (**thể quả kín <em>cleistothecium</em><strong> 130 µm chứa túi 8 bào tử đỏ và </strong>tế bào Hülle** thành dày 20 µm).</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "***Aspergillus terreus*",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "***Aspergillus terreus*:**<ul><li><em>Khuẩn lạc:</em> Dạng bột, phẳng; màu <strong>be đến nâu đậm</strong>; mặt trái vàng nâu, có <strong>giọt tiết màu hổ phách</strong>.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột dài</strong>; <em>conidiophore</em> nhẵn, không màu, ngắn (<strong>100–250 µm</strong>); bọng <strong>hình bán cầu</strong>; <em>phialide</em> sinh từ <em>metula</em> ở phần trên bọng; <em>conidi</em> <strong>nhẵn, nhỏ</strong> (Ø <strong>1,5–2,5 µm</strong>).</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Mẹo nhớ siêu tốc để không lẫn 5 loài:</strong>"
+        },
+        {
+          "kind": "trap",
+          "html": "<em>Kiểu khối conidi:</em> <strong>2 Phóng xạ</strong> (<em>flavus, niger</em> — đều bọng cầu) vs <strong>3 Hình cột</strong> (<em>fumigatus</em> cột dài 1 hàng 2/3 trên; <em>terreus</em> cột dài có <em>metula</em> + giọt hổ phách + conidi nhỏ nhất 1,5–2,5 µm; <em>nidulans</em> cột ngắn + cuống nâu gấp khúc + bọng chùy + tế bào Hülle)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT:</strong> Bỏ trống hoàn toàn bảng 5 loài này."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q09",
+      "number": 9,
+      "title": "CÂU 9. TALAROMYCES MARNEFFEI ( PENICILLIUM MARNEFFEI ) — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ (Đề K75 & ND_trong_tam.txt dòng 8)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày đặc điểm nuôi cấy (môi trường, nhiệt độ, khuẩn lạc và vi học chủ yếu), khả năng gây bệnh và các thuốc sử dụng trong điều trị nấm <em>Talaromyces marneffei</em> (<em>Penicillium marneffei</em>). <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Tính lưỡng hình, môi trường & điều kiện nuôi cấy",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tính lưỡng hình, môi trường &amp; điều kiện nuôi cấy:</strong> <em>Talaromyces marneffei</em> (<em>Penicillium marneffei</em>) là **nấm lưỡng hình (<em>dimorphic</em>)<strong>: dạng nấm sợi (hoại sinh) ở </strong>25°C<strong> và dạng nấm men (ký sinh) ở </strong>37°C<strong>. Mọc sau </strong>2–5 ngày<strong> trên các môi trường thông thường (</strong>SDA<strong>, </strong>thạch tim–não–máu<strong>); </strong>nhạy cảm với actidion (cycloheximide)**."
+        },
+        {
+          "index": 2,
+          "lead": "Khuẩn lạc & vi học ở 25–27°C (Dạng nấm sợi)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khuẩn lạc &amp; vi học ở 25–27°C (Dạng nấm sợi):</strong><ul><li><em>Đại thể (SDA 25–27°C):</em> Khuẩn lạc dạng <strong>tơ mịn, màu vàng nhạt</strong>; mặt trái từ vàng–nâu xanh → đỏ nhạt → <strong>đỏ tươi</strong>, tiết <strong>sắc tố đỏ lan tỏa (khuếch tán) khắp môi trường nuôi cấy</strong>.</li><li><em>Vi thể:</em> <em>Conidiophore</em> nhẵn, gấp khúc; **3–5 <em>metulae</em><strong> chiều dài không đều; </strong>4–6 *phialide*** ngắn, rộng, thẳng đứng; <em>conidi</em> nhẵn, hình oval tạo chuỗi ngắn.</li></ul>"
+        },
+        {
+          "index": 3,
+          "lead": "Khuẩn lạc & vi học ở 37°C và soi trực tiếp (Dạng nấm men)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khuẩn lạc &amp; vi học ở 37°C và soi trực tiếp (Dạng nấm men):</strong><ul><li><em>Chuyển dạng &amp; đại thể:</em> Trên <strong>SDA ở 37°C</strong> chuyển sang nấm men sau <strong>2 tuần</strong> (trên <strong>thạch tim–não–máu 37°C</strong> chỉ sau <strong>4 ngày</strong>); khuẩn lạc <strong>trắng đục, trơn</strong>.</li><li><em>Vi thể:</em> Tế bào tròn hoặc oval (3–7 µm nuôi cấy; soi trực tiếp nhuộm <strong>MGG</strong> kích thước <strong>3 × 2–5 µm</strong>, thường nằm trong đại thực bào), <strong>nhân lên bằng phân đôi có vách ngăn ngang ở giữa tế bào, KHÔNG nảy chồi</strong>. Mô học bắt màu <strong>PAS, GMS</strong>; <strong>không bắt màu HES</strong>.</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "Dịch tễ, đường lây & cơ địa gây bệnh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Dịch tễ, đường lây &amp; cơ địa gây bệnh:</strong> Gây bệnh địa phương ở <strong>Đông Nam Á</strong> (bắc Thái Lan, nam Trung Quốc, Việt Nam...); vật chủ tự nhiên là **chuột tre (<em>Rhizomys sinensis</em>)<strong> và đất hang chuột tre. Lây qua </strong>đường hô hấp (hàng không)<strong> hoặc </strong>qua da<strong> (chấn thương, tai nạn PTN). Cơ địa: </strong>HIV+<strong> (xuất hiện muộn khi </strong>CD4 ~ 50 tb/ml**) hoặc không HIV+ (dùng corticoid, bệnh tự miễn, bệnh máu ác tính)."
+        },
+        {
+          "index": 5,
+          "lead": "Khả năng gây bệnh & biểu hiện lâm sàng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khả năng gây bệnh &amp; biểu hiện lâm sàng:</strong> Nấm phát tán toàn bộ <strong>hệ lưới nội mô</strong>; thời kỳ ủ bệnh vài tuần đến 11 năm (tái hoạt động).<ul><li><em>Giai đoạn đầu:</em> Sốt, ho dai dẳng, sút cân, nổi hạch, phì đại lách.</li><li><em>Giai đoạn kế tiếp:</em> Tổn thương da, dưới da (nốt nhú, mụn, hạch dạng trứng cá ở mặt, thân, đầu chi), loét hệ tiêu hóa, tổn thương nội tạng (viêm màng ngoài tim, màng bụng, màng phổi); thiếu máu, giảm BC trung tính, giảm tiểu cầu, tăng men gan, tăng bilirubin. Không điều trị sẽ tử vong; điều trị sớm 80% sống.</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Thuốc điều trị & dự phòng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Thuốc điều trị &amp; dự phòng:</strong><ul><li><strong>Điều trị tấn công (2–4 tuần):</strong> <strong>Amphotericin B</strong> (0,6 mg/kg/24h) <strong>kết hợp 5-Fluorocytosin</strong> (100 mg/kg/24h); có thể dùng <strong>Voriconazol</strong>.</li><li><strong>Điều trị duy trì (2–6 tháng):</strong> <strong>Itraconazol</strong> 400 mg/24h <em>(hoặc </em>Ketoconazol<em> / </em>Fluconazol<em> 400 mg/24h)</em>.</li><li><strong>Dự phòng tái phát</strong> <em>(tái phát 25% ở BN AIDS)</em>: <strong>Itraconazol 200 mg/24h suốt đời</strong>.</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Quên chi tiết <strong>\"phân đôi có vách ngăn ngang ở giữa, KHÔNG nảy chồi\"</strong> (từ khóa vàng để chấm điểm vi học dạng men)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Nhầm nhiệt độ dạng sợi theo lỗi đánh máy <code>25–37°C</code> của <code>Ch9_van_tat_K79.txt</code> (đúng phải là <strong>25–27°C</strong> dạng sợi và <strong>37°C</strong> dạng men)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT:</strong> Thiếu môi trường thạch tim–não–máu (4 ngày), thiếu nhạy actidion, thiếu vi thể dạng sợi, thiếu <strong>5-Fluorocytosin</strong>, <strong>Voriconazol</strong> và phác đồ dự phòng suốt đời."
+        }
+      ]
+    },
+    {
+      "id": "ch9-q10",
+      "number": 10,
+      "title": "CÂU 10. CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀU TRỊ (Mục mới bắt buộc — ND_trong_tam.txt dòng 9)",
+      "priority": 2,
+      "points": 1.5,
+      "badgeCount": 6,
+      "targetMinutes": 9,
+      "promptHtml": "Trình bày đặc điểm khuẩn lạc, đặc điểm vi học (kèm xét nghiệm sinh hóa/chẩn đoán nhanh), khả năng gây bệnh của loài <em>Cryptococcus neoformans</em> và các thuốc sử dụng trong điều trị. <em>(1,50 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nuôi cấy & đặc điểm khuẩn lạc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nuôi cấy &amp; đặc điểm khuẩn lạc:</strong> Nuôi cấy bệnh phẩm (dịch não tủy, đờm, mô) trên môi trường <strong>SDA (Sabouraud Dextrose Agar)</strong>; mọc nhanh trong <strong>48–72 giờ</strong>, phát triển tốt ở <strong>cả 25°C và 37°C</strong>. Khuẩn lạc <strong>mềm, trơn, lấp lánh, thường bóng nhầy</strong> (do lớp vỏ dày), màu <strong>kem tới nâu hơi vàng</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Đặc điểm vi học & kỹ thuật nhuộm soi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm vi học &amp; kỹ thuật nhuộm soi:</strong> Là <strong>nấm men hiếu khí bắt buộc</strong>, tế bào hình cầu/bầu dục Ø <strong>2,5–10 µm</strong>, sinh sản vô tính bằng <strong>nảy chồi</strong>, **KHÔNG tạo sợi nấm giả (<em>pseudohyphae</em>)<strong>; đặc trưng bởi </strong>vỏ nang (<em>capsule</em>) polysaccharide dày 1–30 µm<strong> (dày hơn trong mô động vật). Soi trực tiếp với </strong>KOH 10%<strong> hoặc </strong>nhuộm mực tàu (<em>India ink</em>)<strong> thấy quầng sáng trong suốt của vỏ nang; nhuộm </strong>Mucicarmine của Meyer<strong> vỏ bắt màu </strong>hồng<strong>; nhuộm mô bằng </strong>PAS**."
+        },
+        {
+          "index": 3,
+          "lead": "Thử nghiệm sinh hóa & huyết thanh học định danh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Thử nghiệm sinh hóa &amp; huyết thanh học định danh:</strong><ul><li><strong>Test Urease (+):</strong> Thủy phân ure <em>(giúp phân biệt với </em>Candida<em> có Urease âm tính và có giả sợi)</em>.</li><li><strong>Test Phenoloxidase (+):</strong> Tổng hợp <strong>melanin</strong>, làm khuẩn lạc chuyển màu <strong>từ nâu sang đen</strong> trên môi trường <strong>thạch acid caffeic</strong> hoặc <strong>Bird Seed Agar (thạch hạt chim)</strong>.</li><li><strong>Huyết thanh học nhanh:</strong> <strong>Phản ứng ngưng kết latex</strong> phát hiện <strong>kháng nguyên vỏ polysaccharide</strong> trong <strong>dịch não tủy (CSF), máu và nước tiểu</strong>.</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "Nguồn lây, đường lây & yếu tố độc lực",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn lây, đường lây &amp; yếu tố độc lực:</strong> Sống trong đất nhiễm <strong>phân chim bồ câu</strong> (typ huyết thanh A, D — chim không mắc bệnh do thân nhiệt cao) và hoa cây **bạch đàn (<em>Eucalyptus camaldulensis</em>)<strong> (typ B, C). Lây do </strong>hít phải bào tử đảm (<em>basidiospore</em>)<strong> từ môi trường, </strong>không lây từ người sang người<strong>. Độc lực nhờ: </strong>vỏ polysaccharide<strong>, </strong>melanin<strong>, </strong>D-mannitol<strong> (gây phù não ở TKTW, chống gốc hydroxyl oxy hóa), khả năng mọc ở </strong>37°C** và các enzyme (<em>urease, phenoloxidase, phospholipase B, protease, superoxide dismutase</em>)."
+        },
+        {
+          "index": 5,
+          "lead": "Khả năng gây bệnh & nhóm nguy cơ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khả năng gây bệnh &amp; nhóm nguy cơ:</strong> Bệnh cơ hội (trước gọi <em>European blastomycosis</em>), gặp ở người <strong>AIDS</strong>, ung thư biểu mô, <em>leukemia</em>, bệnh Hodgkin, bệnh mạch máu collagen, <em>sarcoidosis</em>, dùng thuốc ức chế miễn dịch. Gồm <strong>05 thể lâm sàng</strong>:<ul><li><strong>Phổi:</strong> Bán cấp/mạn tính, người bình thường thường không triệu chứng, tự giới hạn, có thể tạo nốt <strong><em>Cryptococcoma</em></strong> (mọi BN bệnh phổi phải <strong>xét nghiệm CSF</strong> loại trừ viêm màng não).</li><li><strong>Hệ TKTW:</strong> Lan đường máu gây <strong>viêm màng não, viêm não–màng não</strong> bán cấp hoặc mạn tính.</li><li><strong>Phát tán khác:</strong> <strong>Da và niêm mạc da</strong>; <strong>xương</strong> (xương sọ, cột sống); <strong>nội tạng</strong> (tim, tinh hoàn, tiền liệt tuyến, mắt).</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Các thuốc sử dụng trong điều trị",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><strong>Amphotericin B kết hợp với 5-Fluorocytosine</strong>;</li><li><strong>Fluconazole</strong>.</li><li><em>(Lưu ý: </em>C. neoformans<em> <strong>kháng nguyên phát với Caspofungin / nhóm Echinocandin</strong> nên không dùng nhóm này.)</em></li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Lỗi ChatGPT nghiêm trọng nhất:</strong> Bỏ quên 100% loài <em>Cryptococcus neoformans</em> dù đây là mục trọng tâm mới bắt buộc trong <code>ND_trong_tam.txt</code> dòng 9 của K80."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 1:</strong> Quên ghi <strong>KHÔNG tạo sợi nấm giả</strong> và <strong>Urease(+)</strong> — hai từ khóa bắt buộc để phân biệt với <em>Candida</em>."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 2:</strong> Nhầm <em>C. neoformans</em> là nấm lưỡng hình như <em>T. marneffei</em> (sai! <em>C. neoformans</em> là <strong>nấm men ở cả 25°C và 37°C</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "<strong>Bẫy 3:</strong> Ghi nhầm <em>Caspofungin</em> vào thuốc điều trị <em>C. neoformans</em> (thực tế kháng nguyên phát theo Slide 85 bài <em>Aspergillus</em>)."
+        }
+      ]
+    }
+  ],
+  "clozeCards": [
+    {
+      "id": "ch9-cloze-001",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "Dạng 1 — Bệnh dị ứng do hít phải bào tử hoặc mảnh sợi nấm",
+      "priority": 1,
+      "promptHtml": "<strong>Dạng 1 — Bệnh dị ứng do hít phải bào tử hoặc mảnh sợi nấm:</strong> Thành phần của nấm phát tán trong không khí (nhà ở ẩm mốc, môi trường ngoài) đóng vai trò dị nguyên gây quá mẫn đường hô hấp (viêm mũi dị ứng, hen suyễn, dị ứng phế quản–phổi, viêm phổi quá mẫn). <strong>Ví dụ:</strong> Hít phải bào tử <span class=\"cloze-blank\" data-idx=\"0\"></span> (hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Stachybotrys</em>, <em>Alternaria</em>) gây viêm mũi dị ứng hoặc khởi phát cơn hen.",
+      "answers": ["Cladosporium", "Aspergillus", "Penicillium"]
+    },
+    {
+      "id": "ch9-cloze-002",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "Dạng 2 — Ngộ độc do ăn nhầm nấm độc (nấm lớn)",
+      "priority": 1,
+      "promptHtml": "<strong>Dạng 2 — Ngộ độc do ăn nhầm nấm độc (nấm lớn):</strong> Xảy ra khi con người ăn phải quả thể của các loài nấm lớn có sẵn chất độc (nhóm <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>). <strong>Ví dụ:</strong> Ăn nhầm <strong><em>Amanita phalloides</em></strong> (hoặc <em>A. verna</em>) chứa <em>amatoxin</em> (5 mg có thể gây tử vong) gây nôn, tiêu chảy sau 8–24h rồi tổn thương gan, thận nặng dẫn đến tử vong; hoặc ăn <strong><em>Amanita muscaria</em></strong> chứa <em>muscarine</em> gây ngộ độc.",
+      "answers": ["Amatoxins", "Phallotoxins", "Muscarine"]
+    },
+    {
+      "id": "ch9-cloze-003",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "**Dạng 3 — Bệnh do độc tố vi nấm ( Mycotoxicosis )",
+      "priority": 1,
+      "promptHtml": "**Dạng 3 — Bệnh do độc tố vi nấm (<span class=\"cloze-blank\" data-idx=\"0\"></span>):<strong> Xảy ra khi ăn phải lương thực, thực phẩm, dược liệu bị nhiễm độc tố do vi nấm mốc sinh ra trong quá trình bảo quản. </strong>Ví dụ:<strong> Ăn lạc, ngô, hạt sen mốc nhiễm </strong>aflatoxin** (do <span class=\"cloze-blank\" data-idx=\"1\"></span> và <span class=\"cloze-blank\" data-idx=\"2\"></span> sinh ra) gây ngộ độc gan cấp tính; phơi nhiễm kéo dài gây ung thư gan, quái thai, ức chế miễn dịch.",
+      "answers": ["Mycotoxicosis", "Aspergillus flavus", "A. parasiticus"]
+    },
+    {
+      "id": "ch9-cloze-004",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "**Dạng 4 — Bệnh do nấm ký sinh ( Mycosis ) — Khái niệm & nhóm bệnh nấm nông",
+      "priority": 1,
+      "promptHtml": "**Dạng 4 — Bệnh do nấm ký sinh (<span class=\"cloze-blank\" data-idx=\"0\"></span>) — Khái niệm &amp; nhóm bệnh nấm nông/da:<strong> Vi nấm trực tiếp xâm nhập, phát triển trên bề mặt hoặc trong mô cơ thể người gây tổn thương; gồm nhóm nấm nông/da–tóc–móng. </strong>Ví dụ:** Nhóm nấm <span class=\"cloze-blank\" data-idx=\"1\"></span> gồm <span class=\"cloze-blank\" data-idx=\"2\"></span> gây nấm da chân/móng, <strong><em>Microsporum canis</em></strong> gây nấm da đầu/tóc, <strong><em>Epidermophyton floccosum</em></strong> gây nấm da bẹn/móng.",
+      "answers": ["Mycosis", "Dermatophytes", "Trichophyton rubrum"]
+    },
+    {
+      "id": "ch9-cloze-005",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "Dạng 4 (tiếp) — Bệnh do nấm ký sinh cơ hội / hệ thống",
+      "priority": 1,
+      "promptHtml": "<strong>Dạng 4 (tiếp) — Bệnh do nấm ký sinh cơ hội / hệ thống:</strong> Nấm hoại sinh hoặc nấm hội sinh bình thường gây bệnh xâm lấn, lan tỏa khi cơ thể suy giảm miễn dịch hoặc có yếu tố thuận lợi. <strong>Ví dụ:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> gây tưa miệng, viêm âm đạo, nhiễm nấm huyết; <span class=\"cloze-blank\" data-idx=\"1\"></span> gây viêm phổi xâm lấn/u nấm phổi; <span class=\"cloze-blank\" data-idx=\"2\"></span> gây viêm màng não; <strong><em>Talaromyces marneffei</em></strong> gây nhiễm nấm lan tỏa ở bệnh nhân HIV/AIDS.",
+      "answers": [
+        "Candida albicans",
+        "Aspergillus fumigatus",
+        "Cryptococcus neoformans"
+      ]
+    },
+    {
+      "id": "ch9-cloze-006",
+      "topic": "Câu 1: CÁC DẠNG BỆNH DO NẤM GÂY RA VÀ VÍ DỤ MINH HỌA",
+      "lead": "Phân biệt cơ chế dễ nhầm & nguyên tắc ví dụ",
+      "priority": 1,
+      "promptHtml": "<strong>Phân biệt cơ chế dễ nhầm &amp; nguyên tắc ví dụ:</strong> Cần tách rõ <span class=\"cloze-blank\" data-idx=\"0\"></span> (ăn trực tiếp quả thể nấm lớn có độc) với <span class=\"cloze-blank\" data-idx=\"1\"></span> (ăn thực phẩm nhiễm độc tố của nấm mốc); đồng thời cùng một chi nấm (như <span class=\"cloze-blank\" data-idx=\"2\"></span>) có thể gây nhiều dạng khác nhau (hít bào tử → dị ứng; nhiễm phổi → nấm ký sinh; aflatoxin trong lạc → độc tố vi nấm) nên ví dụ phải gắn <strong>tác nhân/nguồn phơi nhiễm + bệnh cảnh cụ thể</strong>.",
+      "answers": ["ngộ độc nấm ăn", "bệnh do độc tố vi nấm", "Aspergillus"]
+    },
+    {
+      "id": "ch9-cloze-007",
+      "topic": "Câu 2: CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ C",
+      "lead": "Các chi nấm gây dị ứng thường gặp",
+      "priority": 2,
+      "promptHtml": "<strong>Các chi nấm gây dị ứng thường gặp:</strong> Khoảng 70 loài nấm sinh bào tử gây dị ứng, tiêu biểu 4 chi thường gặp trong nhà/ngoài trời: <span class=\"cloze-blank\" data-idx=\"0\"></span> (phổ biến nhất cả trong nhà và ngoài môi trường), <span class=\"cloze-blank\" data-idx=\"1\"></span> và <span class=\"cloze-blank\" data-idx=\"2\"></span> (bào tử nhỏ dễ lơ lửng trong không khí, một số sinh độc tố), <strong><em>Stachybotrys</em></strong> (phát triển trên vật liệu cellulose ẩm ướt trong nhà, bào tử khối nhầy, sinh độc tố mạnh).",
+      "answers": ["Cladosporium", "Aspergillus", "Penicillium"]
+    },
+    {
+      "id": "ch9-cloze-008",
+      "topic": "Câu 2: CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ C",
+      "lead": "**Ngộ độc nấm ăn — Nhóm Amatoxins",
+      "priority": 2,
+      "promptHtml": "**Ngộ độc nấm ăn — Nhóm <span class=\"cloze-blank\" data-idx=\"0\"></span>:<span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>...; độc lực cực mạnh (chỉ </strong>5 mg<strong> có thể gây tử vong); triệu chứng khởi phát muộn </strong>8–24 giờ sau ăn** gồm nôn, tiêu chảy, sau đó tổn thương gan, thận nặng và tử vong trong vài ngày.",
+      "answers": ["Amatoxins", "Gặp ở Amanita phalloides", "A. verna"]
+    },
+    {
+      "id": "ch9-cloze-009",
+      "topic": "Câu 2: CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ C",
+      "lead": "**Ngộ độc nấm ăn — Nhóm Phallotoxins và Muscarine",
+      "priority": 2,
+      "promptHtml": "**Ngộ độc nấm ăn — Nhóm <span class=\"cloze-blank\" data-idx=\"0\"></span> và <span class=\"cloze-blank\" data-idx=\"1\"></span>:**<ul><li>***Phallotoxins*:** Heptapeptide vòng (trong <em>A. phalloides</em>...), ít độc hơn <em>amatoxin</em>, gây triệu chứng sớm trong vòng <span class=\"cloze-blank\" data-idx=\"2\"></span> (yếu mệt, nôn, tiêu chảy nặng, thoái hóa tế bào gan, có thể chết).</li><li>***Muscarine*:** Dẫn chất amonium bậc 4 (gặp ở <strong><em>Amanita muscaria</em></strong>), gây ngộ độc và có thể gây tử vong ở người.</li></ul>",
+      "answers": ["Phallotoxins", "Muscarine", "2 giờ sau ăn"]
+    },
+    {
+      "id": "ch9-cloze-010",
+      "topic": "Câu 2: CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ C",
+      "lead": "Phân loại 03 bệnh cảnh theo cơ chế",
+      "priority": 2,
+      "promptHtml": "<strong>Phân loại 03 bệnh cảnh theo cơ chế:</strong><ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span> → thuộc nhóm <strong>dị ứng do hít bào tử/sợi nấm</strong> (dị nguyên kích hoạt quá mẫn đường hô hấp).</li><li><em>Tổn thương gan do ăn lạc mốc chứa aflatoxin</em> → thuộc nhóm **bệnh do độc tố vi nấm (<span class=\"cloze-blank\" data-idx=\"1\"></span>)** (ngộ độc hóa chất do nấm mốc sinh ra trong thực phẩm).</li><li><em>Viêm phổi xâm lấn do Aspergillus</em> → thuộc nhóm **bệnh do nấm ký sinh (<span class=\"cloze-blank\" data-idx=\"2\"></span>)** (sợi nấm trực tiếp phát triển, xâm nhập nhu mô phổi và mạch máu).</li></ul>",
+      "answers": ["Viêm mũi sau hít bào tử", "mycotoxicosis", "mycosis"]
+    },
+    {
+      "id": "ch9-cloze-011",
+      "topic": "Câu 2: CHI TIẾT DỊ ỨNG NẤM ĐƯỜNG HÔ HẤP, NGỘ ĐỘC NẤM ĂN & PHÂN BIỆT CƠ C",
+      "lead": "Chốt phân biệt tiêu chí then chốt",
+      "priority": 2,
+      "promptHtml": "<strong>Chốt phân biệt tiêu chí then chốt:</strong> Trong 03 bệnh cảnh trên, nhóm còn thiếu là <strong>ngộ độc do ăn nhầm nấm độc lớn</strong> (VD: <span class=\"cloze-blank\" data-idx=\"0\"></span>); tiêu chí phân loại chuẩn là <strong>tác nhân trực tiếp gây hại</strong> (dị nguyên vs độc tố trong quả thể nấm lớn vs độc tố vi nấm mốc trong thực phẩm vs nấm sống ký sinh trong mô), không căn cứ đơn thuần vào cơ quan tổn thương (cả <span class=\"cloze-blank\" data-idx=\"1\"></span> và <span class=\"cloze-blank\" data-idx=\"2\"></span> đều hại gan).",
+      "answers": ["Amanita phalloides", "amatoxin", "aflatoxin"]
+    },
+    {
+      "id": "ch9-cloze-012",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Đặc điểm chung, các chi & ví dụ loài",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm chung, các chi &amp; ví dụ loài:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> là nhóm nấm sợi <strong>ưa keratin</strong>, có enzyme <strong>keratinase</strong> tiêu hóa keratin để gây bệnh ở lớp sừng của da, tóc, móng; <strong>kháng cycloheximide</strong> (ứng dụng để phân lập chọn lọc); phân thành 3 nhóm sinh thái (<strong>ưa người, ưa đất, ưa thú</strong>). Gồm <span class=\"cloze-blank\" data-idx=\"1\"></span>: <span class=\"cloze-blank\" data-idx=\"2\"></span> (VD: <em>M. canis</em>), <strong><em>Epidermophyton</em></strong> (VD: <em>E. floccosum</em>), <strong><em>Trichophyton</em></strong> (VD: <em>T. rubrum</em>).",
+      "answers": ["Dermatophytes", "03 chi", "Microsporum"]
+    },
+    {
+      "id": "ch9-cloze-013",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "**Đặc điểm vi học chi Microsporum",
+      "priority": 2,
+      "promptHtml": "**Đặc điểm vi học chi <span class=\"cloze-blank\" data-idx=\"0\"></span>:<strong> Có </strong>đại bào tử đính (<span class=\"cloze-blank\" data-idx=\"1\"></span>) hình thoi<strong>; </strong>có** tiểu bào tử đính (<span class=\"cloze-blank\" data-idx=\"2\"></span>); vị trí gây bệnh thường gặp: <strong>da và tóc</strong>.",
+      "answers": ["Microsporum", "macroconidia", "microconidia"]
+    },
+    {
+      "id": "ch9-cloze-014",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "**Đặc điểm vi học chi Epidermophyton",
+      "priority": 2,
+      "promptHtml": "**Đặc điểm vi học chi <span class=\"cloze-blank\" data-idx=\"0\"></span>:<span class=\"cloze-blank\" data-idx=\"1\"></span>đại bào tử đính hình chùy<strong>; </strong>KHÔNG có<strong> tiểu bào tử đính; vị trí gây bệnh thường gặp: </strong>da và móng** (không gây bệnh ở tóc).",
+      "answers": ["Epidermophyton", "Có"]
+    },
+    {
+      "id": "ch9-cloze-015",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "**Đặc điểm vi học chi Trichophyton",
+      "priority": 2,
+      "promptHtml": "**Đặc điểm vi học chi <span class=\"cloze-blank\" data-idx=\"0\"></span>:<strong> </strong>Đại bào tử đính thường ít<strong> (hình trụ, hình chùy hoặc hình thoi tùy loài); </strong>có nhiều<span class=\"cloze-blank\" data-idx=\"1\"></span>da, tóc và móng**.",
+      "answers": ["Trichophyton", "tiểu bào tử đính; có thể gây bệnh ở cả"]
+    },
+    {
+      "id": "ch9-cloze-016",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Khả năng gây bệnh & biểu hiện lâm sàng",
+      "priority": 2,
+      "promptHtml": "<strong>Khả năng gây bệnh &amp; biểu hiện lâm sàng:</strong> Lây qua tiếp xúc trực tiếp với người/động vật bệnh hoặc gián tiếp qua vật dụng (quần áo, lược, khăn tắm, ga giường); thuận lợi khi ẩm ướt, đông người, suy giảm miễn dịch tế bào (dễ mạn tính).<ul><li><strong>Da:</strong> Tổn thương hình tròn/vòng, bờ rõ, màu hồng, khô, có vảy, ngứa (vùng thân, râu, bẹn, chân, tay).</li><li><strong>Tóc/da đầu:</strong> Tóc gãy/rụng từng mảng, sưng mềm có mủ, tạo sẹo; thể <span class=\"cloze-blank\" data-idx=\"0\"></span> có vảy vàng, da dạng tàng ong.</li><li><strong>Móng:</strong> Móng dày lên, biến dạng, giòn dễ vỡ, đổi màu, tích tụ chất sừng/thải dưới móng.</li></ul>",
+      "answers": ["Favus"]
+    },
+    {
+      "id": "ch9-cloze-017",
+      "topic": "Câu 3: NHÓM NẤM DERMATOPHYTES — VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Các thuốc sử dụng trong điều trị",
+      "priority": 2,
+      "promptHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span> <span class=\"cloze-blank\" data-idx=\"1\"></span>: <strong>Miconazole, Clotrimazole, Econazole, Terbinafine</strong>...</li><li><strong>Thuốc đường uống</strong> <em>(cho nấm da đầu, nấm móng, nấm da lan rộng/kháng trị)</em>: <strong>Griseofulvin, Itraconazole, Terbinafine</strong> <span class=\"cloze-blank\" data-idx=\"2\"></span>Ketoconazole<em> đường uống; <code><span class=\"tag-supplement\">[BỔ SUNG: hiện nay ít/không ưu tiên Ketoconazole uống do nguy cơ độc gan]</span></code>)</em>.</li></ul>",
+      "answers": [
+        "Thuốc dùng tại chỗ",
+        "(cho nấm da khu trú)",
+        "(slide/đề cương cũ còn liệt kê"
+      ]
+    },
+    {
+      "id": "ch9-cloze-018",
+      "topic": "Câu 4: DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN TH",
+      "lead": "Bệnh sinh & yếu tố thuận lợi",
+      "priority": 2,
+      "promptHtml": "<strong>Bệnh sinh &amp; yếu tố thuận lợi:</strong> Nấm tiết <span class=\"cloze-blank\" data-idx=\"0\"></span> xâm nhập lớp sừng da, tóc, móng khi có tiếp xúc kèm tổn thương vi thể; thuận lợi bởi <span class=\"cloze-blank\" data-idx=\"1\"></span>, môi trường <span class=\"cloze-blank\" data-idx=\"2\"></span>. Đáp ứng <strong>miễn dịch tế bào</strong> giữ vai trò kiểm soát bệnh: suy giảm miễn dịch tế bào dẫn đến bệnh <strong>mạn tính</strong>; khi tái phát thường có lượng vi nấm nhiễm lớn hơn và thời gian sinh bệnh ngắn hơn.",
+      "answers": ["keratinase", "độ ẩm cao", "đông người"]
+    },
+    {
+      "id": "ch9-cloze-019",
+      "topic": "Câu 4: DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN TH",
+      "lead": "Biểu hiện lâm sàng đặc trưng ở 3 cơ quan",
+      "priority": 2,
+      "promptHtml": "<strong>Biểu hiện lâm sàng đặc trưng ở 3 cơ quan:</strong><ul><li><strong>Da:</strong> Mảng tròn bờ rõ, màu hồng, khô, bong vảy, ngứa.</li><li><strong>Tóc/da đầu:</strong> Tóc gãy rụng, có thể viêm mủ tạo sẹo; thể <span class=\"cloze-blank\" data-idx=\"0\"></span> có vảy vàng, bề mặt da tàng ong.</li><li><strong>Móng:</strong> Móng dày, biến dạng, giòn, đổi màu, tích tụ vụn sừng dưới móng.</li></ul>",
+      "answers": ["Favus"]
+    },
+    {
+      "id": "ch9-cloze-020",
+      "topic": "Câu 4: DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN TH",
+      "lead": "Chẩn đoán lâm sàng & soi vi học trực tiếp",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán lâm sàng &amp; soi vi học trực tiếp:</strong><ul><li>Lâm sàng: Dựa vào tổn thương điển hình và soi <span class=\"cloze-blank\" data-idx=\"0\"></span> (hỗ trợ phát hiện phát quang ở một số chủng <span class=\"cloze-blank\" data-idx=\"1\"></span>/da đầu).</li><li>Soi trực tiếp bệnh phẩm (vảy da, sợi tóc, vụn móng) xử lý bằng <span class=\"cloze-blank\" data-idx=\"2\"></span> để phân hủy mô keratin, quan sát sợi nấm và vị trí bào tử ở tóc (<strong>ectothrix</strong> ngoài thân tóc, <strong>endothrix</strong> trong thân tóc, <strong>favic hair</strong>).</li></ul>",
+      "answers": ["đèn Wood (tia UV 365 nm)", "Microsporum", "KOH 10–25%"]
+    },
+    {
+      "id": "ch9-cloze-021",
+      "topic": "Câu 4: DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN TH",
+      "lead": "Nuôi cấy & định danh 3 chi",
+      "priority": 2,
+      "promptHtml": "<strong>Nuôi cấy &amp; định danh 3 chi:</strong> Nuôi cấy trên môi trường <strong>SDA</strong> hoặc <strong>Mycobiotic agar</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span>Dermatophytes<em> kháng cycloheximide, giúp ức chế nấm tạp)</em>; định danh dựa vào đặc điểm khuẩn lạc và hình thái bào tử đính của 3 chi (<span class=\"cloze-blank\" data-idx=\"1\"></span>: đại bào tử thoi, có tiểu bào tử; <span class=\"cloze-blank\" data-idx=\"2\"></span>: đại bào tử chùy, không tiểu bào tử; <em>Trichophyton</em>: đại bào tử ít hình trụ/chùy/thoi, có tiểu bào tử).",
+      "answers": ["(có chứa cycloheximide vì", "Microsporum", "Epidermophyton"]
+    },
+    {
+      "id": "ch9-cloze-022",
+      "topic": "Câu 4: DERMATOPHYTES — BỆNH SINH, CHẨN ĐOÁN VI SINH & NGUYÊN TẮC CHỌN TH",
+      "lead": "Nguyên tắc chọn thuốc theo vị trí tổn thương",
+      "priority": 2,
+      "promptHtml": "<strong>Nguyên tắc chọn thuốc theo vị trí tổn thương:</strong><ul><li>Nấm da thân, da chân khu trú: ưu tiên <span class=\"cloze-blank\" data-idx=\"0\"></span> (<em>Miconazole, Clotrimazole, Econazole, Terbinafine</em>).</li><li>Nấm da đầu/tóc và nấm móng (hoặc tổn thương lan rộng): cần <span class=\"cloze-blank\" data-idx=\"1\"></span> (<span class=\"cloze-blank\" data-idx=\"2\"></span>) để thấm vào nang tóc và bản móng.</li></ul>",
+      "answers": [
+        "thuốc bôi tại chỗ",
+        "thuốc đường uống toàn thân",
+        "Griseofulvin, Terbinafine, Itraconazole"
+      ]
+    },
+    {
+      "id": "ch9-cloze-023",
+      "topic": "Câu 5: AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒ",
+      "lead": "Nguồn gốc & cơ chất thuận lợi",
+      "priority": 2,
+      "promptHtml": "<strong>Nguồn gốc &amp; cơ chất thuận lợi:</strong> Aflatoxin là độc tố vi nấm (<span class=\"cloze-blank\" data-idx=\"0\"></span>) chủ yếu do 02 loài nấm mốc <span class=\"cloze-blank\" data-idx=\"1\"></span> và <span class=\"cloze-blank\" data-idx=\"2\"></span> sinh ra. Cơ chất thuận lợi là các loại củ, quả, hạt giàu dinh dưỡng và sản phẩm chế biến từ chúng: <strong>ngô, lạc, hạt sen, ý dĩ</strong>...",
+      "answers": ["mycotoxin", "Aspergillus flavus", "Aspergillus parasiticus"]
+    },
+    {
+      "id": "ch9-cloze-024",
+      "topic": "Câu 5: AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒ",
+      "lead": "Đặc tính lý hóa 1 & ứng dụng (Mở vòng lacton ở môi trường kiềm)",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc tính lý hóa 1 &amp; ứng dụng (Mở vòng lacton ở môi trường kiềm):</strong> Phân tử aflatoxin có cấu trúc vòng lacton nội phân tử, <strong>bị mở vòng lacton trong môi trường kiềm (<code>pH &gt; 8,5</code>)</strong> làm mất/giảm độc tính → <span class=\"cloze-blank\" data-idx=\"0\"></span> aflatoxin.",
+      "answers": ["ứng dụng để giải độc"]
+    },
+    {
+      "id": "ch9-cloze-025",
+      "topic": "Câu 5: AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒ",
+      "lead": "Độc tính cấp tính",
+      "priority": 2,
+      "promptHtml": "<strong>Độc tính cấp tính:</strong> Phơi nhiễm liều cao trong thời gian ngắn gây <span class=\"cloze-blank\" data-idx=\"0\"></span> (hoại tử gan, có thể suy gan cấp, đe dọa tính mạng); gây thiệt hại lớn về sức khỏe người, vật nuôi và kinh tế.",
+      "answers": ["tổn thương, phá hủy tế bào gan"]
+    },
+    {
+      "id": "ch9-cloze-026",
+      "topic": "Câu 5: AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒ",
+      "lead": "Độc tính mạn tính & yếu tố thuận lợi",
+      "priority": 2,
+      "promptHtml": "<strong>Độc tính mạn tính &amp; yếu tố thuận lợi:</strong> Phơi nhiễm liều nhỏ kéo dài gây ngộ độc mạn tính (tỷ lệ phơi nhiễm cao ở nhiều nước châu Á, châu Phi):<ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span>; <span class=\"cloze-blank\" data-idx=\"1\"></span>; <span class=\"cloze-blank\" data-idx=\"2\"></span> (đặc biệt <strong>ung thư gan</strong>, ngoài ra còn phổi, tụy, đại tràng, buồng trứng...).</li><li><strong>Yếu tố thuận lợi làm tăng nguy cơ:</strong> Nhiễm virus <strong>viêm gan B và C</strong>, <strong>suy dinh dưỡng</strong>, <strong>bệnh gan do rượu</strong>.</li></ul>",
+      "answers": ["Gây quái thai", "ức chế miễn dịch", "gây ung thư"]
+    },
+    {
+      "id": "ch9-cloze-027",
+      "topic": "Câu 5: AFLATOXIN — NGUỒN GỐC, TÍNH CHẤT LÝ HÓA & ỨNG DỤNG, ĐỘC TÍNH, PHÒ",
+      "lead": "Các biện pháp phòng tránh",
+      "priority": 2,
+      "promptHtml": "<strong>Các biện pháp phòng tránh:</strong><ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span> lương thực, thực phẩm, dược liệu (làm khô kỹ, giữ khô thoáng, tránh ẩm mốc).</li><li><span class=\"cloze-blank\" data-idx=\"1\"></span> lương thực, thực phẩm, dược liệu đã bị mốc (<strong>kể cả làm thức ăn cho động vật</strong> vì độc tố tồn dư qua chuỗi thức ăn).</li><li><span class=\"cloze-blank\" data-idx=\"2\"></span> nấm mốc và độc tố nấm (ứng dụng phương pháp kiểm nghiệm UV và giải độc phù hợp).</li></ul>",
+      "answers": ["Bảo quản tốt", "Không sử dụng", "Kiểm soát, xử lý"]
+    },
+    {
+      "id": "ch9-cloze-028",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Nguồn lây, căn nguyên & đặc điểm khuẩn lạc",
+      "priority": 2,
+      "promptHtml": "<strong>Nguồn lây, căn nguyên &amp; đặc điểm khuẩn lạc:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> là tác nhân gây <strong>bệnh nấm cơ hội phổ biến nhất thế giới</strong>, nguồn lây chủ yếu <strong>nội sinh</strong> (sống hội sinh ở niêm mạc <strong>miệng, đường tiêu hóa, âm đạo...</strong>); căn nguyên phổ biến nhất là <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>... Trên môi trường <strong>SDA</strong> (và môi trường vi khuẩn thông thường), khuẩn lạc màu <strong>trắng kem, trơn, nhẵn</strong>.",
+      "answers": ["Candida", "Candida albicans", "C. tropicalis"]
+    },
+    {
+      "id": "ch9-cloze-029",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Đặc điểm vi học & bắt màu",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm vi học &amp; bắt màu:</strong> Bắt màu <strong>Gram(+)</strong>; tế bào nấm men hình <strong>cầu hoặc gần cầu</strong>, kích thước <span class=\"cloze-blank\" data-idx=\"0\"></span>; sinh sản bằng <strong>nảy chồi</strong>, có khả năng tạo **sợi giả (<span class=\"cloze-blank\" data-idx=\"1\"></span>)<strong> và </strong>sợi thật**. Riêng <span class=\"cloze-blank\" data-idx=\"2\"></span> (và <em>C. dubliniensis</em>) tạo **sợi mầm (<em>germ tube</em>)<strong> và </strong>bào tử vách dày (<em>chlamydospore</em>)** — dùng để định danh (cùng thử nghiệm lên men, đồng hóa đường).",
+      "answers": ["2–7 × 3–8,5 µm", "pseudohyphae", "C. albicans"]
+    },
+    {
+      "id": "ch9-cloze-030",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Cơ chế gây bệnh & các yếu tố nguy cơ",
+      "priority": 2,
+      "promptHtml": "<strong>Cơ chế gây bệnh &amp; các yếu tố nguy cơ:</strong><ul><li><em>Cơ chế:</em> Khả năng <span class=\"cloze-blank\" data-idx=\"0\"></span> (tế bào nảy sợi bám dính tốt hơn, bám được trên bề mặt chất dẻo như ống thông, van nhân tạo) và tiết enzyme (<span class=\"cloze-blank\" data-idx=\"1\"></span>...). Miễn dịch tế bào bảo vệ da–niêm mạc; bạch cầu trung tính chống bệnh xâm lấn.</li><li><em>Yếu tố rủi ro:</em> Sinh lý (phụ nữ có thai, người già, trẻ nhỏ), tổn thương (bỏng, nhiễm trùng), huyết học/SGMD (AIDS, giảm MD tế bào, leukemia, u lympho), nội tiết (thiểu năng cận giáp, bệnh Addison), dùng thuốc (kháng sinh phổ rộng, steroid, thuốc tránh thai uống, hóa trị, đặt ống thông).</li></ul>",
+      "answers": ["bám dính", "protease, phospholipase"]
+    },
+    {
+      "id": "ch9-cloze-031",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Biểu hiện lâm sàng (Khả năng gây bệnh)",
+      "priority": 2,
+      "promptHtml": "<strong>Biểu hiện lâm sàng (Khả năng gây bệnh):</strong><ul><li><strong>Bệnh ở da, niêm mạc và móng:</strong> Nấm da, nấm <span class=\"cloze-blank\" data-idx=\"0\"></span>, viêm âm hộ–âm đạo, viêm móng.</li><li><strong>Bệnh toàn thân (xâm lấn):</strong> Nhiễm nấm <span class=\"cloze-blank\" data-idx=\"1\"></span> (<span class=\"cloze-blank\" data-idx=\"2\"></span>), viêm thực quản, phổi, bàng quang...</li></ul>",
+      "answers": ["miệng–hầu (tưa miệng)", "máu", "candidemia"]
+    },
+    {
+      "id": "ch9-cloze-032",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Chẩn đoán vi sinh hỗ trợ",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán vi sinh hỗ trợ:</strong> Soi trực tiếp tìm tế bào men nảy chồi/giả sợi/sợi thật; nuôi cấy trên SDA và làm test <span class=\"cloze-blank\" data-idx=\"0\"></span>, đồng hóa đường; phát hiện kháng nguyên <span class=\"cloze-blank\" data-idx=\"1\"></span> (ELISA, ngưng kết latex, IF, RIA), <span class=\"cloze-blank\" data-idx=\"2\"></span>, chất chuyển hóa <strong>D-arabinitol</strong> trong huyết thanh/nước tiểu, hoặc PCR tìm DNA nấm (cần đối chiếu lâm sàng để phân biệt mang nấm hội sinh).",
+      "answers": ["germ tube", "mannan", "β-D-glucan"]
+    },
+    {
+      "id": "ch9-cloze-033",
+      "topic": "Câu 6: CHI CANDIDA — KHUẨN LẠC, VI HỌC, KHẢ NĂNG GÂY BỆNH & THUỐC ĐIỀU T",
+      "lead": "Các thuốc sử dụng trong điều trị",
+      "priority": 2,
+      "promptHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><strong>Bệnh ở da, niêm mạc:</strong> Dùng thuốc kháng nấm <span class=\"cloze-blank\" data-idx=\"0\"></span> như <span class=\"cloze-blank\" data-idx=\"1\"></span>...</li><li><strong>Bệnh toàn thân và bệnh da–niêm mạc mạn tính:</strong> Dùng thuốc toàn thân như <span class=\"cloze-blank\" data-idx=\"2\"></span>...</li></ul>",
+      "answers": [
+        "tại chỗ",
+        "Nystatin, Miconazole, Ketoconazole",
+        "Amphotericin B, Fluconazole, Itraconazole"
+      ]
+    },
+    {
+      "id": "ch9-cloze-034",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "**Tên khoa học 05 loài Aspergillus gây bệnh cơ hội ở người (đều mọc ở 37°C)",
+      "priority": 2,
+      "promptHtml": "**Tên khoa học 05 loài <span class=\"cloze-blank\" data-idx=\"0\"></span> gây bệnh cơ hội ở người (đều mọc ở 37°C):**<ul><li><span class=\"cloze-blank\" data-idx=\"1\"></span> <em>(phân lập nhiều nhất — ~90% ca bệnh ở người)</em>;</li><li><span class=\"cloze-blank\" data-idx=\"2\"></span> <em>(sinh aflatoxin)</em>;</li><li><strong><em>Aspergillus niger</em></strong> <em>(thường gây nấm tai)</em>;</li><li><strong><em>Aspergillus nidulans</em></strong> <em>(thường từ xoang mũi)</em>;</li><li><strong><em>Aspergillus terreus</em></strong> <em>(gặp ở BN bệnh máu, ghép cơ quan)</em>.</li></ul>",
+      "answers": ["Aspergillus", "Aspergillus fumigatus", "Aspergillus flavus"]
+    },
+    {
+      "id": "ch9-cloze-035",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "Đường lây, 03 cơ chế & yếu tố thuận lợi",
+      "priority": 2,
+      "promptHtml": "<strong>Đường lây, 03 cơ chế &amp; yếu tố thuận lợi:</strong> Lây chủ yếu do <span class=\"cloze-blank\" data-idx=\"0\"></span> (+++), ngoài ra qua dụng cụ phẫu thuật và tiếp xúc trực tiếp. Gây bệnh theo <span class=\"cloze-blank\" data-idx=\"1\"></span>: **xâm nhiễm cơ quan, gây dị ứng, sinh độc tố (<span class=\"cloze-blank\" data-idx=\"2\"></span>)<strong>. Là nấm cơ hội, gây bệnh khi có yếu tố thuận lợi: </strong>giảm bạch cầu hạt (&lt; 500/ml)**, suy giảm miễn dịch, dùng corticoid, tổn thương phế quản, mật độ bào tử không khí cao.",
+      "answers": ["hít phải bào tử", "3 cơ chế", "mycotoxin"]
+    },
+    {
+      "id": "ch9-cloze-036",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "**Bệnh do Aspergillus ở hệ hô hấp",
+      "priority": 2,
+      "promptHtml": "**Bệnh do <span class=\"cloze-blank\" data-idx=\"0\"></span> ở hệ hô hấp:**<ul><li><em>Dị ứng miễn dịch:</em> Hen do <em>Aspergillus</em>; dị ứng phổi–phế quản (<strong>ABPA</strong>).</li><li><span class=\"cloze-blank\" data-idx=\"1\"></span>Aspergilloma<em> / </em>Fungus ball<em>):</em> Khối sợi nấm trong hang lao, áp xe, giãn phế quản, ung thư → ho ra máu.</li><li><em>Dính màng phổi</em> (viêm màng phổi mủ sau dẫn lưu/ổ phổi) và <em>viêm xoang cấp</em>.</li><li><em>Viêm phổi xâm lấn (API):</em> Xâm nhiễm nhu mô phổi và mạch máu ở BN giảm BC trung tính/SGMD nặng, phát tán lên não, tim, da; tử vong rất cao (<strong>90%</strong> ghép xương, <span class=\"cloze-blank\" data-idx=\"2\"></span> ghép cơ quan).</li></ul>",
+      "answers": ["Aspergillus", "U nấm phổi (", "60–80%"]
+    },
+    {
+      "id": "ch9-cloze-037",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "**Bệnh do Aspergillus ngoài hệ hô hấp",
+      "priority": 2,
+      "promptHtml": "**Bệnh do <span class=\"cloze-blank\" data-idx=\"0\"></span> ngoài hệ hô hấp:**<ul><li><em>Các bộ phận sâu (sau phẫu thuật):</em> Viêm màng bụng, viêm xương–tủy, nhiễm <em>Aspergillus</em> não (sau PT thần kinh), viêm màng trong tim (sau PT tim).</li><li><em>Cơ quan bên ngoài (tiếp xúc bào tử):</em> Bệnh <span class=\"cloze-blank\" data-idx=\"1\"></span> (bội nhiễm viêm tai ngoài do kháng sinh/corticoid), <span class=\"cloze-blank\" data-idx=\"2\"></span>, <strong>nhiễm nấm da</strong> (BN bỏng), <strong>nhiễm nấm mắt</strong> (viêm giác mạc, viêm màng mạch–võng mạc sau chấn thương).</li></ul>",
+      "answers": ["Aspergillus", "nấm tai", "viêm móng"]
+    },
+    {
+      "id": "ch9-cloze-038",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "Thuốc điều trị — Nhóm Polyen & Triazol",
+      "priority": 2,
+      "promptHtml": "<strong>Thuốc điều trị — Nhóm Polyen &amp; Triazol:</strong><ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span> <span class=\"cloze-blank\" data-idx=\"1\"></span>Streptomyces nodosus<em>)</em>: Tạo lỗ thủng ở màng TB nấm; tiêm TM 1 mg/kg/24h (dạng gắn lipid 3–5 mg/kg/24h giảm độc thận, tăng hiệu quả).</li><li><strong>Itraconazol</strong> <span class=\"cloze-blank\" data-idx=\"2\"></span>: Ức chế tổng hợp ergosterol; uống 200–400 mg/24h.</li><li><strong>Voriconazol</strong> <em>(triazol)</em>: Ức chế tổng hợp ergosterol; uống 400 mg/24h hoặc IV (ngày 1: 6 mg/kg × 2; ngày tiếp: 4 mg/kg × 2).</li></ul>",
+      "answers": ["Amphotericin B", "(từ", "(triazol)"]
+    },
+    {
+      "id": "ch9-cloze-039",
+      "topic": "Câu 7: CHI ASPERGILLUS — 05 LOÀI GÂY BỆNH CƠ HỘI, KHẢ NĂNG GÂY BỆNH & TH",
+      "lead": "Thuốc điều trị — Nhóm Echinocandin, phẫu thuật & dự phòng",
+      "priority": 2,
+      "promptHtml": "<strong>Thuốc điều trị — Nhóm Echinocandin, phẫu thuật &amp; dự phòng:</strong><ul><li><span class=\"cloze-blank\" data-idx=\"0\"></span> <span class=\"cloze-blank\" data-idx=\"1\"></span>A. terreus<em>)</em>: Ức chế tổng hợp <strong>glucan</strong> (thành phần làm cứng thành tế bào nấm); IV ngày 1: 70 mg, ngày tiếp: 50 mg/24h.</li><li>Kết hợp <strong>phẫu thuật</strong> khi có chỉ định (viêm xoang, <span class=\"cloze-blank\" data-idx=\"2\"></span>, viêm màng trong tim, nấm da bỏng/chấn thương, API) và <strong>dự phòng môi trường</strong> (phòng đối lưu tốt, không trồng cây/hoa, kiểm soát thức ăn dạng bột).</li></ul>",
+      "answers": ["Caspofungin", "(echinocandin từ", "aspergilloma"]
+    },
+    {
+      "id": "ch9-cloze-040",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "Đặc điểm nuôi cấy & soi trực tiếp chung",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm nuôi cấy &amp; soi trực tiếp chung:</strong> Nuôi cấy trên <span class=\"cloze-blank\" data-idx=\"0\"></span>, mọc nhanh sau <span class=\"cloze-blank\" data-idx=\"1\"></span>, <strong>nhạy cảm với actidione</strong> (môi trường chuẩn định màu bào tử: <strong>Czapek</strong>; mới mọc trắng, ngày 3–4 lên màu). <em>A. fumigatus</em> chịu nhiệt tới <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>A. flavus</em> mọc tới <strong>42°C</strong>. Soi trực tiếp bệnh phẩm thấy sợi nấm Ø <strong>2–4 µm phân nhánh góc nhọn (45°)</strong>.",
+      "answers": ["SDA ở 27°C và 37°C", "1–3 ngày", "55–57°C"]
+    },
+    {
+      "id": "ch9-cloze-041",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "***Aspergillus fumigatus*",
+      "priority": 2,
+      "promptHtml": "***Aspergillus fumigatus*:**<ul><li><em>Khuẩn lạc:</em> Mượt dạng nhung hoặc bột; màu <strong>xanh lục ngả xám hơi nâu</strong>; mặt trái không màu → đỏ nâu.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột dài</strong>; <span class=\"cloze-blank\" data-idx=\"0\"></span> ngắn (300 µm), nhẵn, không màu; bọng <strong>bán cầu</strong>; <em>phialide</em> (1 hàng) chiếm <span class=\"cloze-blank\" data-idx=\"1\"></span>; <em>conidi</em> xù xì, xanh lục, Ø <span class=\"cloze-blank\" data-idx=\"2\"></span>.</li></ul>",
+      "answers": ["conidiophore", "2/3 trên bọng", "2–3 µm"]
+    },
+    {
+      "id": "ch9-cloze-042",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "***Aspergillus flavus*",
+      "priority": 2,
+      "promptHtml": "***Aspergillus flavus*:**<ul><li><em>Khuẩn lạc:</em> Xốp bông, dạng bột; màu <strong>vàng lục đến vàng ô-liu</strong>; mặt trái không màu → đỏ nâu.</li><li><em>Vi học:</em> Khối conidi <strong>kiểu phóng xạ</strong>; <span class=\"cloze-blank\" data-idx=\"0\"></span> <strong>ráp</strong>, không màu, dài (400–1000 µm); bọng <strong>hình cầu</strong> kích thước thay đổi; <span class=\"cloze-blank\" data-idx=\"1\"></span> sinh trực tiếp từ bọng hoặc qua <em>metula</em>; <em>conidi</em> xù xì, <strong>xanh hơi vàng</strong>, Ø <span class=\"cloze-blank\" data-idx=\"2\"></span>.</li></ul>",
+      "answers": ["conidiophore", "phialide", "3–5 µm"]
+    },
+    {
+      "id": "ch9-cloze-043",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "***Aspergillus niger*",
+      "priority": 2,
+      "promptHtml": "***Aspergillus niger*:**<ul><li><em>Khuẩn lạc:</em> Xốp, dạng bột; màu <strong>đen</strong>; mặt trái không màu hoặc vàng nhạt.</li><li><em>Vi học:</em> Khối conidi <strong>kiểu phóng xạ</strong>; <span class=\"cloze-blank\" data-idx=\"0\"></span> không màu → nâu, nhẵn, dài; bọng <strong>hình cầu</strong>; <span class=\"cloze-blank\" data-idx=\"1\"></span> sinh từ <em>metula</em> hoặc trực tiếp từ bọng; <em>conidi</em> <strong>có gai, màu đen</strong>, Ø <span class=\"cloze-blank\" data-idx=\"2\"></span>.</li></ul>",
+      "answers": ["conidiophore", "phialide", "3–5 µm"]
+    },
+    {
+      "id": "ch9-cloze-044",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "***Aspergillus nidulans* (Teleomorph",
+      "priority": 2,
+      "promptHtml": "***Aspergillus nidulans<em> (Teleomorph: </em>Emericella nidulans*):**<ul><li><em>Khuẩn lạc:</em> Dạng bột, phẳng; màu <strong>xanh lá cải</strong>; mặt trái <strong>đỏ tối</strong>.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột ngắn</strong>; <span class=\"cloze-blank\" data-idx=\"0\"></span> ngắn (50–100 µm), <strong>gấp khúc</strong>, màu nâu, nhẵn; bọng <strong>hình chùy màu nâu</strong>; <span class=\"cloze-blank\" data-idx=\"1\"></span> có <em>metula</em> ở <strong>nửa trên bọng</strong>; <em>conidi</em> xù xì màu nâu, Ø <span class=\"cloze-blank\" data-idx=\"2\"></span>; đặc biệt có sinh sản hữu tính (**thể quả kín <em>cleistothecium</em><strong> 130 µm chứa túi 8 bào tử đỏ và </strong>tế bào Hülle** thành dày 20 µm).</li></ul>",
+      "answers": ["conidiophore", "phialide", "3–4 µm"]
+    },
+    {
+      "id": "ch9-cloze-045",
+      "topic": "Câu 8: ĐẶC ĐIỂM KHUẨN LẠC & VI HỌC CHỦ YẾU CỦA 05 LOÀI ASPERGILLUS",
+      "lead": "***Aspergillus terreus*",
+      "priority": 2,
+      "promptHtml": "***Aspergillus terreus*:**<ul><li><em>Khuẩn lạc:</em> Dạng bột, phẳng; màu <strong>be đến nâu đậm</strong>; mặt trái vàng nâu, có <strong>giọt tiết màu hổ phách</strong>.</li><li><em>Vi học:</em> Khối conidi <strong>hình cột dài</strong>; <span class=\"cloze-blank\" data-idx=\"0\"></span> nhẵn, không màu, ngắn (<span class=\"cloze-blank\" data-idx=\"1\"></span>); bọng <strong>hình bán cầu</strong>; <em>phialide</em> sinh từ <em>metula</em> ở phần trên bọng; <em>conidi</em> <strong>nhẵn, nhỏ</strong> (Ø <span class=\"cloze-blank\" data-idx=\"2\"></span>).</li></ul>",
+      "answers": ["conidiophore", "100–250 µm", "1,5–2,5 µm"]
+    },
+    {
+      "id": "ch9-cloze-046",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Tính lưỡng hình, môi trường & điều kiện nuôi cấy",
+      "priority": 2,
+      "promptHtml": "<strong>Tính lưỡng hình, môi trường &amp; điều kiện nuôi cấy:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> (<span class=\"cloze-blank\" data-idx=\"1\"></span>) là **nấm lưỡng hình (<span class=\"cloze-blank\" data-idx=\"2\"></span>)<strong>: dạng nấm sợi (hoại sinh) ở </strong>25°C<strong> và dạng nấm men (ký sinh) ở </strong>37°C<strong>. Mọc sau </strong>2–5 ngày<strong> trên các môi trường thông thường (</strong>SDA<strong>, </strong>thạch tim–não–máu<strong>); </strong>nhạy cảm với actidion (cycloheximide)**.",
+      "answers": ["Talaromyces marneffei", "Penicillium marneffei", "dimorphic"]
+    },
+    {
+      "id": "ch9-cloze-047",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Khuẩn lạc & vi học ở 25–27°C (Dạng nấm sợi)",
+      "priority": 2,
+      "promptHtml": "<strong>Khuẩn lạc &amp; vi học ở 25–27°C (Dạng nấm sợi):</strong><ul><li><em>Đại thể (SDA 25–27°C):</em> Khuẩn lạc dạng <strong>tơ mịn, màu vàng nhạt</strong>; mặt trái từ vàng–nâu xanh → đỏ nhạt → <strong>đỏ tươi</strong>, tiết <strong>sắc tố đỏ lan tỏa (khuếch tán) khắp môi trường nuôi cấy</strong>.</li><li><em>Vi thể:</em> <span class=\"cloze-blank\" data-idx=\"0\"></span> nhẵn, gấp khúc; **3–5 <span class=\"cloze-blank\" data-idx=\"1\"></span><strong> chiều dài không đều; </strong>4–6 *phialide*** ngắn, rộng, thẳng đứng; <span class=\"cloze-blank\" data-idx=\"2\"></span> nhẵn, hình oval tạo chuỗi ngắn.</li></ul>",
+      "answers": ["Conidiophore", "metulae", "conidi"]
+    },
+    {
+      "id": "ch9-cloze-048",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Khuẩn lạc & vi học ở 37°C và soi trực tiếp (Dạng nấm men)",
+      "priority": 2,
+      "promptHtml": "<strong>Khuẩn lạc &amp; vi học ở 37°C và soi trực tiếp (Dạng nấm men):</strong><ul><li><em>Chuyển dạng &amp; đại thể:</em> Trên <span class=\"cloze-blank\" data-idx=\"0\"></span> chuyển sang nấm men sau <span class=\"cloze-blank\" data-idx=\"1\"></span> (trên <span class=\"cloze-blank\" data-idx=\"2\"></span> chỉ sau <strong>4 ngày</strong>); khuẩn lạc <strong>trắng đục, trơn</strong>.</li><li><em>Vi thể:</em> Tế bào tròn hoặc oval (3–7 µm nuôi cấy; soi trực tiếp nhuộm <strong>MGG</strong> kích thước <strong>3 × 2–5 µm</strong>, thường nằm trong đại thực bào), <strong>nhân lên bằng phân đôi có vách ngăn ngang ở giữa tế bào, KHÔNG nảy chồi</strong>. Mô học bắt màu <strong>PAS, GMS</strong>; <strong>không bắt màu HES</strong>.</li></ul>",
+      "answers": ["SDA ở 37°C", "2 tuần", "thạch tim–não–máu 37°C"]
+    },
+    {
+      "id": "ch9-cloze-049",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Dịch tễ, đường lây & cơ địa gây bệnh",
+      "priority": 2,
+      "promptHtml": "<strong>Dịch tễ, đường lây &amp; cơ địa gây bệnh:</strong> Gây bệnh địa phương ở <span class=\"cloze-blank\" data-idx=\"0\"></span> (bắc Thái Lan, nam Trung Quốc, Việt Nam...); vật chủ tự nhiên là **chuột tre (<span class=\"cloze-blank\" data-idx=\"1\"></span>)<strong> và đất hang chuột tre. Lây qua </strong>đường hô hấp (hàng không)<span class=\"cloze-blank\" data-idx=\"2\"></span>qua da<strong> (chấn thương, tai nạn PTN). Cơ địa: </strong>HIV+<strong> (xuất hiện muộn khi </strong>CD4 ~ 50 tb/ml**) hoặc không HIV+ (dùng corticoid, bệnh tự miễn, bệnh máu ác tính).",
+      "answers": ["Đông Nam Á", "Rhizomys sinensis", "hoặc"]
+    },
+    {
+      "id": "ch9-cloze-050",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Khả năng gây bệnh & biểu hiện lâm sàng",
+      "priority": 2,
+      "promptHtml": "<strong>Khả năng gây bệnh &amp; biểu hiện lâm sàng:</strong> Nấm phát tán toàn bộ <span class=\"cloze-blank\" data-idx=\"0\"></span>; thời kỳ ủ bệnh vài tuần đến 11 năm (tái hoạt động).<ul><li><em>Giai đoạn đầu:</em> Sốt, ho dai dẳng, sút cân, nổi hạch, phì đại lách.</li><li><em>Giai đoạn kế tiếp:</em> Tổn thương da, dưới da (nốt nhú, mụn, hạch dạng trứng cá ở mặt, thân, đầu chi), loét hệ tiêu hóa, tổn thương nội tạng (viêm màng ngoài tim, màng bụng, màng phổi); thiếu máu, giảm BC trung tính, giảm tiểu cầu, tăng men gan, tăng bilirubin. Không điều trị sẽ tử vong; điều trị sớm 80% sống.</li></ul>",
+      "answers": ["hệ lưới nội mô"]
+    },
+    {
+      "id": "ch9-cloze-051",
+      "topic": "Câu 9: TALAROMYCES MARNEFFEI — NUÔI CẤY, GÂY BỆNH & ĐIỀU TRỊ",
+      "lead": "Thuốc điều trị & dự phòng",
+      "priority": 2,
+      "promptHtml": "<strong>Thuốc điều trị &amp; dự phòng:</strong><ul><li><strong>Điều trị tấn công (2–4 tuần):</strong> <strong>Amphotericin B</strong> (0,6 mg/kg/24h) <span class=\"cloze-blank\" data-idx=\"0\"></span> (100 mg/kg/24h); có thể dùng <strong>Voriconazol</strong>.</li><li><strong>Điều trị duy trì (2–6 tháng):</strong> <strong>Itraconazol</strong> 400 mg/24h <em>(hoặc </em>Ketoconazol<em> / </em>Fluconazol<span class=\"cloze-blank\" data-idx=\"1\"></span>.</li><li><strong>Dự phòng tái phát</strong> <span class=\"cloze-blank\" data-idx=\"2\"></span>: <strong>Itraconazol 200 mg/24h suốt đời</strong>.</li></ul>",
+      "answers": [
+        "kết hợp 5-Fluorocytosin",
+        "400 mg/24h)",
+        "(tái phát 25% ở BN AIDS)"
+      ]
+    },
+    {
+      "id": "ch9-cloze-052",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Nuôi cấy & đặc điểm khuẩn lạc",
+      "priority": 2,
+      "promptHtml": "<strong>Nuôi cấy &amp; đặc điểm khuẩn lạc:</strong> Nuôi cấy bệnh phẩm (dịch não tủy, đờm, mô) trên môi trường <strong>SDA (Sabouraud Dextrose Agar)</strong>; mọc nhanh trong <span class=\"cloze-blank\" data-idx=\"0\"></span>, phát triển tốt ở <span class=\"cloze-blank\" data-idx=\"1\"></span>. Khuẩn lạc <strong>mềm, trơn, lấp lánh, thường bóng nhầy</strong> (do lớp vỏ dày), màu <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": ["48–72 giờ", "cả 25°C và 37°C", "kem tới nâu hơi vàng"]
+    },
+    {
+      "id": "ch9-cloze-053",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Đặc điểm vi học & kỹ thuật nhuộm soi",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm vi học &amp; kỹ thuật nhuộm soi:</strong> Là <strong>nấm men hiếu khí bắt buộc</strong>, tế bào hình cầu/bầu dục Ø <span class=\"cloze-blank\" data-idx=\"0\"></span>, sinh sản vô tính bằng <strong>nảy chồi</strong>, **KHÔNG tạo sợi nấm giả (<span class=\"cloze-blank\" data-idx=\"1\"></span>)<strong>; đặc trưng bởi </strong>vỏ nang (<span class=\"cloze-blank\" data-idx=\"2\"></span>) polysaccharide dày 1–30 µm<strong> (dày hơn trong mô động vật). Soi trực tiếp với </strong>KOH 10%<strong> hoặc </strong>nhuộm mực tàu (<em>India ink</em>)<strong> thấy quầng sáng trong suốt của vỏ nang; nhuộm </strong>Mucicarmine của Meyer<strong> vỏ bắt màu </strong>hồng<strong>; nhuộm mô bằng </strong>PAS**.",
+      "answers": ["2,5–10 µm", "pseudohyphae", "capsule"]
+    },
+    {
+      "id": "ch9-cloze-054",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Thử nghiệm sinh hóa & huyết thanh học định danh",
+      "priority": 2,
+      "promptHtml": "<strong>Thử nghiệm sinh hóa &amp; huyết thanh học định danh:</strong><ul><li><strong>Test Urease (+):</strong> Thủy phân ure <span class=\"cloze-blank\" data-idx=\"0\"></span>Candida<span class=\"cloze-blank\" data-idx=\"1\"></span>.</li><li><strong>Test Phenoloxidase (+):</strong> Tổng hợp <span class=\"cloze-blank\" data-idx=\"2\"></span>, làm khuẩn lạc chuyển màu <strong>từ nâu sang đen</strong> trên môi trường <strong>thạch acid caffeic</strong> hoặc <strong>Bird Seed Agar (thạch hạt chim)</strong>.</li><li><strong>Huyết thanh học nhanh:</strong> <strong>Phản ứng ngưng kết latex</strong> phát hiện <strong>kháng nguyên vỏ polysaccharide</strong> trong <strong>dịch não tủy (CSF), máu và nước tiểu</strong>.</li></ul>",
+      "answers": [
+        "(giúp phân biệt với",
+        "có Urease âm tính và có giả sợi)",
+        "melanin"
+      ]
+    },
+    {
+      "id": "ch9-cloze-055",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Nguồn lây, đường lây & yếu tố độc lực",
+      "priority": 2,
+      "promptHtml": "<strong>Nguồn lây, đường lây &amp; yếu tố độc lực:</strong> Sống trong đất nhiễm <span class=\"cloze-blank\" data-idx=\"0\"></span> (typ huyết thanh A, D — chim không mắc bệnh do thân nhiệt cao) và hoa cây **bạch đàn (<span class=\"cloze-blank\" data-idx=\"1\"></span>)<strong> (typ B, C). Lây do </strong>hít phải bào tử đảm (<span class=\"cloze-blank\" data-idx=\"2\"></span>)<strong> từ môi trường, </strong>không lây từ người sang người<strong>. Độc lực nhờ: </strong>vỏ polysaccharide<strong>, </strong>melanin<strong>, </strong>D-mannitol<strong> (gây phù não ở TKTW, chống gốc hydroxyl oxy hóa), khả năng mọc ở </strong>37°C** và các enzyme (<em>urease, phenoloxidase, phospholipase B, protease, superoxide dismutase</em>).",
+      "answers": [
+        "phân chim bồ câu",
+        "Eucalyptus camaldulensis",
+        "basidiospore"
+      ]
+    },
+    {
+      "id": "ch9-cloze-056",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Khả năng gây bệnh & nhóm nguy cơ",
+      "priority": 2,
+      "promptHtml": "<strong>Khả năng gây bệnh &amp; nhóm nguy cơ:</strong> Bệnh cơ hội (trước gọi <span class=\"cloze-blank\" data-idx=\"0\"></span>), gặp ở người <strong>AIDS</strong>, ung thư biểu mô, <span class=\"cloze-blank\" data-idx=\"1\"></span>, bệnh Hodgkin, bệnh mạch máu collagen, <em>sarcoidosis</em>, dùng thuốc ức chế miễn dịch. Gồm <span class=\"cloze-blank\" data-idx=\"2\"></span>:<ul><li><strong>Phổi:</strong> Bán cấp/mạn tính, người bình thường thường không triệu chứng, tự giới hạn, có thể tạo nốt <strong><em>Cryptococcoma</em></strong> (mọi BN bệnh phổi phải <strong>xét nghiệm CSF</strong> loại trừ viêm màng não).</li><li><strong>Hệ TKTW:</strong> Lan đường máu gây <strong>viêm màng não, viêm não–màng não</strong> bán cấp hoặc mạn tính.</li><li><strong>Phát tán khác:</strong> <strong>Da và niêm mạc da</strong>; <strong>xương</strong> (xương sọ, cột sống); <strong>nội tạng</strong> (tim, tinh hoàn, tiền liệt tuyến, mắt).</li></ul>",
+      "answers": ["European blastomycosis", "leukemia", "05 thể lâm sàng"]
+    },
+    {
+      "id": "ch9-cloze-057",
+      "topic": "Câu 10: CRYPTOCOCCUS NEOFORMANS — KHUẨN LẠC, VI HỌC, GÂY BỆNH & THUỐC ĐIỀ",
+      "lead": "Các thuốc sử dụng trong điều trị",
+      "priority": 2,
+      "promptHtml": "<strong>Các thuốc sử dụng trong điều trị:</strong><ul><li><strong>Amphotericin B kết hợp với 5-Fluorocytosine</strong>;</li><li><span class=\"cloze-blank\" data-idx=\"0\"></span>.</li><li><em>(Lưu ý: </em>C. neoformans<em> <strong>kháng nguyên phát với Caspofungin / nhóm Echinocandin</strong> nên không dùng nhóm này.)</em></li></ul>",
+      "answers": ["Fluconazole"]
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "title": "1.2. Ngộ độc nấm ăn ( Mycetism / Mycetismus )",
+      "headers": [
+        "Độc tố",
+        "Bản chất hóa học",
+        "Loài nấm điển hình",
+        "Thời gian khởi phát &amp; Triệu chứng đặc trưng"
+      ],
+      "rows": [
+        [
+          "<strong>Amatoxins</strong> <em>(độc nhất)</em>",
+          "Peptide vòng (<strong>độc hơn phallotoxins</strong>)",
+          "<strong><em>Amanita phalloides</em></strong>, <strong><em>Amanita verna</em></strong>...",
+          "<strong>Khởi phát muộn (8–24 giờ sau ăn):</strong> nôn, tiêu chảy ban đầu → tổn thương gan, thận... → tử vong sau vài ngày. Chỉ lượng rất nhỏ (<strong>~5 mg</strong>) có thể gây tử vong."
+        ],
+        [
+          "<strong>Phallotoxins</strong>",
+          "Heptapeptide vòng (ít độc hơn amatoxins)",
+          "<strong><em>Amanita phalloides</em></strong>, <strong><em>Amanita verna</em></strong>",
+          "<strong>Khởi phát sớm (trong vòng 2 giờ sau ăn):</strong> yếu mệt, nôn, tiêu chảy nặng (có thể tử vong); gây tổn thương, thoái hóa tế bào gan..."
+        ],
+        [
+          "<strong>Muscarine</strong> <em>(muscarin)</em>",
+          "Dẫn chất <strong>ammonium bậc 4 của tetrahydrofuran</strong>",
+          "Nấm đảm <strong><em>Amanita muscaria</em></strong>",
+          "Gây ngộ độc cấp, có thể gây tử vong ở người."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-2",
+      "title": "1.4. Nấm ký sinh gây bệnh ( Mycoses )",
+      "headers": [
+        "Dạng bệnh (<em>Type of mycosis</em>)",
+        "Bệnh (<em>Mycosis</em>)",
+        "Vi nấm gây bệnh (<em>Causative fungal agents</em>)"
+      ],
+      "rows": [
+        [
+          "**Bề mặt (<em>Superficial</em>)**",
+          "Lang ben (<em>Pityriasis versicolor</em>), Nấm đen lòng bàn tay (<em>Tinea nigra</em>), Trứng tóc trắng (<em>White piedra</em>), Trứng tóc đen (<em>Black piedra</em>)",
+          "<em>Malassezia</em> spp. (<em>M. furfur</em>), <em>Hortaea werneckii</em>, <em>Trichosporon</em> spp., <em>Piedraia hortae</em>"
+        ],
+        [
+          "**Da (<em>Cutaneous</em>)**",
+          "Bệnh do <em>dermatophytes</em> (<em>Dermatophytosis</em>), Bệnh do <em>Candida</em> ở da, niêm mạc, móng",
+          "<em>Microsporum</em> spp., <em>Trichophyton</em> spp., <em>Epidermophyton floccosum</em>, <em>Candida albicans</em> và các loài khác"
+        ],
+        [
+          "**Dưới da (<em>Subcutaneous</em>)**",
+          "Bệnh do <em>Sporothrix</em> (<em>Sporotrichosis</em>), <em>Chromoblastomycosis</em>, U nấm (<em>Mycetoma</em>), <em>Phaeohyphomycosis</em>",
+          "<em>Sporothrix schenckii</em>, <em>Phialophora verrucosa</em>, <em>Pseudallescheria boydii</em>, <em>Exophiala bipolaris</em>..."
+        ],
+        [
+          "**Toàn thân nguyên phát &amp; vùng địa lý (<em>Primary, endemic</em>)**",
+          "<em>Coccidioidomycosis</em>, <em>Histoplasmosis</em>, <em>Blastomycosis</em>, <em>Paracoccidioidomycosis</em>",
+          "<em>Coccidioides immitis</em>, <em>C. posadasii</em>, <em>Histoplasma capsulatum</em>, <em>Blastomyces dermatitidis</em>, <em>Paracoccidioides brasiliensis</em>"
+        ],
+        [
+          "**Cơ hội (<em>Opportunistic</em>)**",
+          "<em>Candida</em> toàn thân, <em>Cryptococcosis</em>, <em>Aspergillosis</em>, <em>Mucormycosis</em> (<em>Zygomycosis</em>), <em>Penicilliosis</em>",
+          "<em>Candida albicans</em>..., <em>Cryptococcus neoformans</em>, <em>Aspergillus fumigatus</em>..., <em>Mucor/Absidia/Rhizopus</em> spp., <em>Penicillium marneffei</em> (<em>Talaromyces marneffei</em>)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-3",
+      "title": "3.2. Đặc điểm vi học phân biệt 3 chi Dermatophytes (CỰC TRỌNG TÂM)",
+      "headers": [
+        "Chi nấm",
+        "Sợi nấm",
+        "Bào tử đính lớn / Đại bào tử (<em>Macroconidia</em>)",
+        "Bào tử đính nhỏ / Tiểu bào tử (<em>Microconidia</em>)",
+        "Vị trí gây bệnh"
+      ],
+      "rows": [
+        [
+          "<strong><em>Microsporum</em></strong>",
+          "Sợi có vách ngăn, phân nhánh",
+          "<strong>Dạng thoi</strong> <em>(nhiều)</em> <code><span class=\"tag-supplement\">[BỔ SUNG: vách dày, bề mặt xù xì, nhiều ngăn]</span></code>",
+          "<strong>Có (+)</strong> <em>(ít)</em>",
+          "<strong>Tóc, da</strong> <em>(không móng)</em>"
+        ],
+        [
+          "<strong><em>Epidermophyton</em></strong>",
+          "Sợi có vách ngăn, phân nhánh",
+          "<strong>Dạng chùy</strong> <code><span class=\"tag-supplement\">[BỔ SUNG: vách mỏng, nhẵn, hay xếp thành chùm 2–3 cái]</span></code>",
+          "<strong>Không (-)</strong> <em>(điểm nhận diện vàng!)</em>",
+          "<strong>Da, móng</strong> <em>(không tóc)</em>"
+        ],
+        [
+          "<strong><em>Trichophyton</em></strong>",
+          "Sợi có vách ngăn, phân nhánh",
+          "<strong>Ít</strong>, dạng <strong>trụ / chùy / thoi</strong> <code><span class=\"tag-supplement\">[BỔ SUNG: vách mỏng, nhẵn]</span></code>",
+          "<strong>Có (+)</strong> <em>(rất nhiều, đứng <strong>đơn lẻ hoặc thành cụm</strong>)</em>",
+          "<strong>Tóc, da, móng</strong> <em>(cả 3!)</em>"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-4",
+      "title": "B. Bảng so sánh đặc điểm khuẩn lạc & vi học chủ yếu của 05 loài Aspergillus",
+      "headers": [
+        "Loài <em>Aspergillus</em>",
+        "Đặc điểm dịch tễ / bệnh cảnh nổi bật",
+        "Đại thể (Khuẩn lạc mặt phải &amp; mặt trái)",
+        "Vi học chủ yếu (Khối conidi, <em>conidiophore</em>, bọng, thể bình, <em>conidi</em>)"
+      ],
+      "rows": [
+        [
+          "<strong><em>A. fumigatus</em></strong>",
+          "Gây <strong>90%</strong> ca bệnh ở người; phân bố khắp nơi, nhiều trong đất; chịu nhiệt tới <strong>55–57°C</strong>.",
+          "- <strong>Bề mặt:</strong> Mượt dạng nhung hoặc bột.<br>- <strong>Màu:</strong> Xanh lục ngả sang xám hơi nâu.<br>- <strong>Mặt trái:</strong> Không màu → đỏ nâu.",
+          "- <strong>Khối conidi:</strong> Hình <strong>cột dài</strong>.<br>- ***Conidiophore<em>:<strong> Ngắn (</strong>~300 µm<strong>), nhẵn, không màu.<br>- </strong>Bọng (</em>vesicle<em>):<strong> Hình </strong>bán cầu<strong>.<br>- </strong>Thể bình (</em>phialide<em>):<strong> Một hàng trực tiếp, chiếm </strong>2/3 trên bọng<strong>.<br>- </strong></em>Conidi*:<strong> Xù xì, xanh lục, Ø </strong>2–3 µm**."
+        ],
+        [
+          "<strong><em>A. flavus</em></strong>",
+          "Phổ biến tự nhiên, nhất là <strong>vùng nhiệt đới</strong>; mọc tới <strong>42°C</strong>; sinh <strong>aflatoxin</strong>; gây dị ứng/ký sinh.",
+          "- <strong>Bề mặt:</strong> Xốp bông, dạng bột.<br>- <strong>Màu:</strong> <strong>Vàng lục → vàng ô-liu</strong>.<br>- <strong>Mặt trái:</strong> Không màu → đỏ nâu.",
+          "- <strong>Khối conidi:</strong> Kiểu <strong>phóng xạ</strong>.<br>- ***Conidiophore<em>:<strong> </strong>Ráp<strong>, không màu, dài (</strong>400–1000 µm<strong>).<br>- </strong>Bọng:<strong> Hình </strong>cầu<strong>, kích thước thay đổi.<br>- </strong>Thể bình:<strong> Sinh </strong>trực tiếp từ bọng hoặc qua </em>metula<strong><em> (1 hoặc 2 hàng).<br>- </em></strong>Conidi*:<strong> Xù xì, </strong>xanh hơi vàng<strong>, Ø </strong>3–5 µm**. <code><span class=\"tag-conflict\">[MÂU THUẪN: Ch9_van_tat_K79.txt ghi nhầm \"xanh sẫm\"; Slide 49 (2026) ghi \"xanh hơi vàng\".]</span></code>"
+        ],
+        [
+          "<strong><em>A. niger</em></strong>",
+          "Phổ biến trên ngũ cốc, thực vật; <strong>hiếm gây bệnh phổi</strong>, <strong>thường gặp ở tai</strong> (nấm tai ngoài).",
+          "- <strong>Bề mặt:</strong> Xốp, dạng bột.<br>- <strong>Màu:</strong> <strong>Đen</strong>.<br>- <strong>Mặt trái:</strong> Không màu hoặc vàng nhạt.",
+          "- <strong>Khối conidi:</strong> Kiểu <strong>phóng xạ</strong>.<br>- ***Conidiophore<em>:<strong> Không màu → nâu, nhẵn, dài.<br>- </strong>Bọng:<strong> Hình </strong>cầu<strong>.<br>- </strong>Thể bình:<strong> Sinh từ </strong></em>metula<em> hoặc trực tiếp từ bọng<strong>.<br>- </strong></em>Conidi*:<strong> </strong>Có gai<strong>, màu </strong>đen<strong>, Ø </strong>3–5 µm**."
+        ],
+        [
+          "<strong><em>A. nidulans</em></strong> <em>(Teleomorph: </em>Emericella nidulans<em>)</em>",
+          "Phân lập từ đất, thực vật chết; trên người chủ yếu từ <strong>xoang mũi</strong>; có giai đoạn hữu tính (<em>cleistothecium</em>, TB Hülle).",
+          "- <strong>Bề mặt:</strong> Dạng bột, phẳng.<br>- <strong>Màu:</strong> <strong>Xanh lá cải</strong>.<br>- <strong>Mặt trái:</strong> <strong>Đỏ tối</strong>.",
+          "- <strong>Khối conidi:</strong> Hình <strong>cột ngắn</strong>.<br>- ***Conidiophore<em>:<strong> Ngắn (</strong>50–100 µm<strong>), </strong>gấp khúc<strong>, màu </strong>nâu<strong>, nhẵn.<br>- </strong>Bọng:<strong> Hình </strong>chùy<strong>, màu </strong>nâu<strong>.<br>- </strong>Thể bình:<strong> Có cuống thể bình (<strong><em>metula</em></strong>), nằm ở </strong>nửa trên bọng<strong>.<br>- </strong></em>Conidi*:<strong> Xù xì, màu </strong>nâu<strong>, Ø </strong>3–4 µm**."
+        ],
+        [
+          "<strong><em>A. terreus</em></strong>",
+          "Từ đất, ngũ cốc, bông; hiếm gặp ở người (<strong>chỉ gặp ở bệnh nhân bệnh máu hoặc ghép cơ quan</strong>).",
+          "- <strong>Bề mặt:</strong> Dạng bột, phẳng.<br>- <strong>Màu:</strong> <strong>Be → nâu đậm</strong>.<br>- <strong>Mặt trái:</strong> Vàng nâu.<br>- <strong>Đặc trưng:</strong> <strong>Giọt tiết màu hổ phách</strong>.",
+          "- <strong>Khối conidi:</strong> Hình <strong>cột dài</strong>.<br>- ***Conidiophore<em>:<strong> Nhẵn, không màu, ngắn (</strong>100–250 µm<strong>). <code><span class=\"tag-conflict\">[MÂU THUẪN: Ch9_van_tat_K79.txt ghi \"25–100 µm\"; Slide 68 (2026) ghi \"100–250 µm\".]</span></code><br>- </strong>Bọng:<strong> Hình </strong>bán cầu<strong>.<br>- </strong>Thể bình:<strong> Sinh từ <strong><em>metula</em></strong> ở </strong>phần trên bọng<strong>.<br>- </strong></em>Conidi*:<strong> </strong>Nhẵn, nhỏ nhất<strong> (Ø </strong>1,5–2,5 µm**)."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-5",
+      "title": "C. Các thuốc chủ yếu sử dụng trong điều trị (04 thuốc trọng tâm — Slides 78–86)",
+      "headers": [
+        "Thuốc",
+        "Nhóm / Nguồn gốc",
+        "Cơ chế tác dụng",
+        "Đường dùng &amp; Liều dùng",
+        "Lưu ý dung nạp &amp; Tương tác"
+      ],
+      "rows": [
+        [
+          "<strong>Amphotericin B</strong>",
+          "Polyen (từ <em>Streptomyces nodosus</em>)",
+          "<strong>Tạo các lỗ thủng ở màng tế bào nấm</strong>; phổ rộng.",
+          "<strong>IV:</strong> 1 mg/kg/24h.<br><strong>Dạng gắn lipid:</strong> 3–5 mg/kg/24h (giảm độc tính, tăng hiệu quả).",
+          "Phản ứng tức thời (ớn lạnh, sốt), viêm tĩnh mạch huyết khối, thiếu máu, <strong>độc thận (tổn thương ống xa)</strong>."
+        ],
+        [
+          "<strong>Itraconazol</strong>",
+          "Triazol",
+          "<strong>Ức chế tổng hợp ergosterol</strong> màng tế bào; phổ rất rộng.",
+          "<strong>Uống:</strong> 200–400 mg/24h <em>(hấp thu thay đổi theo liều)</em>.",
+          "Dung nạp tốt (rối loạn tiêu hóa 1–4%, ngoại ban, ngứa); <strong>tương tác nhiều thuốc</strong>."
+        ],
+        [
+          "<strong>Voriconazol</strong>",
+          "Triazol",
+          "<strong>Ức chế tổng hợp ergosterol</strong>; phổ rất rộng.",
+          "<strong>Uống:</strong> 400 mg/24h (chia 2).<br><strong>IV:</strong> Ngày 1: 6 mg/kg × 2 lần; ngày tiếp: 4 mg/kg × 2 lần.",
+          "Rối loạn thị giác/tác dụng phụ rõ rệt (30%), tăng men gan (10%), ban đỏ (5%); tương tác <em>cyclosporin, rifampicin, phenytoin, barbituric</em>."
+        ],
+        [
+          "<strong>Caspofungin</strong>",
+          "<strong>Echinocandin</strong> <em>(nguồn gốc từ </em>A. terreus<em>)</em>",
+          "<strong>Ức chế tổng hợp glucan</strong> (thành phần làm cứng thành TB nấm — chất đầu tiên có cơ chế này).",
+          "<strong>IV:</strong> Ngày 1: 70 mg; ngày tiếp: 50 mg/24h.",
+          "Dung nạp tốt (12% TDP: viêm TM, sốt, nhức đầu, tăng men gan). **Kháng nguyên phát: <em>Cryptococcus</em> và *Trichosporon***."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-6",
+      "title": "7.2. Đặc điểm nuôi cấy, khuẩn lạc & vi học (Nấm lưỡng hình điển hình)",
+      "headers": [
+        "Tiêu chí",
+        "Dạng nấm sợi (Hoại sinh) — <strong>25–27°C</strong>",
+        "Dạng nấm men (Ký sinh) — <strong>37°C</strong> &amp; trong mô"
+      ],
+      "rows": [
+        [
+          "<strong>Môi trường &amp; thời gian chuyển dạng</strong>",
+          "<strong>SDA ở 25–27°C</strong> <code><span class=\"tag-conflict\">[MÂU THUẪN: Ch9_van_tat_K79.txt in nhầm \"SDA ở 25–37°C\" cho dạng sợi; Slide 30 (2026) là 25–27°C.]</span></code>",
+          "- <strong>SDA ở 37°C:</strong> Chuyển sợi → men trong <strong>2 tuần</strong>.<br>- <strong>Thạch tim–não–máu ở 37°C:</strong> Chuyển dạng men nhanh sau <strong>4 ngày</strong>."
+        ],
+        [
+          "<strong>Đặc điểm khuẩn lạc (Đại thể)</strong>",
+          "- <strong>Mặt phải:</strong> Khuẩn lạc dạng <strong>tơ mịn, màu vàng nhạt</strong>.<br>- <strong>Mặt trái:</strong> Lúc đầu vàng–nâu xanh → đỏ nhạt → <strong>đỏ tươi</strong>, <strong>sắc tố đỏ lan tỏa (khuếch tán) khắp môi trường nuôi cấy</strong>.",
+          "- Khuẩn lạc biến đổi sang màu <strong>trắng đục, trơn</strong> <em>(không còn dạng tơ sợi)</em>."
+        ],
+        [
+          "<strong>Đặc điểm vi học (Vi thể)</strong>",
+          "- ***Conidiophore<em>:<strong> Nhẵn và gấp khúc.<br>- </strong></em>Metulae<em>:<strong> </strong>3–5 </em>metulae<strong><em> chiều dài không đều nhau.<br>- </em></strong>Phialide<em>:<strong> </strong>4–6 </em>phialide<strong><em> ngắn, rộng, thẳng đứng.<br>- </em></strong>Conidi*:<strong> Nhẵn, hình oval, xếp thành </strong>chuỗi ngắn**.",
+          "- <strong>Nuôi cấy 37°C:</strong> Tế bào tròn hoặc oval, dài <strong>3–7 µm</strong>, nhân lên bằng <strong>phân đôi có vách ngăn ngang ở giữa tế bào</strong>.<br>- <strong>Soi trực tiếp bệnh phẩm (nhuộm MGG):</strong> Tế bào men tròn/dài <strong>3 × 2–5 µm</strong>, <strong>có vách ngăn giữa tế bào, KHÔNG nảy chồi</strong>, thường nằm <strong>trong đại thực bào</strong>."
+        ],
+        [
+          "<strong>Mô học (tổ chức)</strong>",
+          "—",
+          "Tế bào men nhỏ có vách ngăn, gây phản ứng viêm mô và u hạt; <strong>bắt màu PAS và Gomori–Grocott (GMS)</strong>; <strong>KHÔNG bắt màu HES</strong>."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-7",
+      "title": "BẢNG TỔNG HỢP ÔN CẤP TỐC CHƯƠNG 9 (07 NHÓM VI NẤM TRỌNG TÂM)",
+      "headers": [
+        "Tên nấm",
+        "Khuẩn lạc / Nhiệt độ nuôi cấy",
+        "Vi học đặc trưng",
+        "Bệnh chính",
+        "Thuốc điều trị chủ yếu"
+      ],
+      "rows": [
+        [
+          "<strong><em>Microsporum</em></strong> spp. <em>(nhóm </em>Dermatophytes<em>, VD: </em>M. canis<em>)</em>",
+          "SDA / Mycobiotic agar (<strong>kháng cycloheximide</strong>); mọc chậm ở 25–30°C.",
+          "Sợi nấm ưa keratin (keratinase); <strong>đại bào tử hình thoi</strong>, <strong>có</strong> tiểu bào tử; soi KOH 10–25%, đèn Wood 365 nm.",
+          "Nấm <strong>da</strong> (mảng vòng ngứa có vảy) và <strong>tóc/da đầu</strong> (rụng tóc, <em>ectothrix</em>).",
+          "<strong>Tại chỗ:</strong> <em>Miconazole, Clotrimazole, Econazole, Terbinafine</em>.<br><strong>Uống (da đầu):</strong> <em>Griseofulvin, Terbinafine, Itraconazole</em>."
+        ],
+        [
+          "<strong><em>Epidermophyton</em></strong> spp. <em>(nhóm </em>Dermatophytes<em>, VD: </em>E. floccosum<em>)</em>",
+          "SDA / Mycobiotic agar (<strong>kháng cycloheximide</strong>).",
+          "Sợi nấm ưa keratin; <strong>đại bào tử hình chùy</strong>, <strong>KHÔNG có</strong> tiểu bào tử.",
+          "Nấm <strong>da</strong> (bẹn, thân, chân) và <strong>móng</strong> (dày, giòn, đổi màu); không xâm nhập tóc.",
+          "<strong>Tại chỗ:</strong> <em>Clotrimazole, Miconazole, Terbinafine</em>.<br><strong>Uống (móng/lan rộng):</strong> <em>Terbinafine, Itraconazole</em>."
+        ],
+        [
+          "<strong><em>Trichophyton</em></strong> spp. <em>(nhóm </em>Dermatophytes<em>, VD: </em>T. rubrum<em>)</em>",
+          "SDA / Mycobiotic agar (<strong>kháng cycloheximide</strong>).",
+          "Sợi nấm ưa keratin; <strong>đại bào tử ít</strong> (hình trụ, chùy hoặc thoi), <strong>có nhiều</strong> tiểu bào tử.",
+          "Nấm cả <strong>da, tóc</strong> (gồm <em>Favus</em> vảy vàng da tàng ong) và <strong>móng</strong>.",
+          "<strong>Tại chỗ:</strong> Azol tại chỗ, <em>Terbinafine</em>.<br><strong>Uống:</strong> <em>Griseofulvin, Terbinafine, Itraconazole</em> <em>(slide có </em>Ketoconazole<em> — lưu ý độc gan)</em>."
+        ],
+        [
+          "<strong><em>Candida</em></strong> spp. <em>(phổ biến: </em>C. albicans<em>, </em>C. tropicalis<em>)</em>",
+          "SDA &amp; MT vi khuẩn thông thường; KL <strong>trắng kem, trơn, nhẵn</strong>.",
+          "<strong>Gram(+)</strong>; nấm men cầu/gần cầu (2–7 × 3–8,5 µm), <strong>nảy chồi</strong>, có <strong>giả sợi &amp; sợi thật</strong>; <em>C. albicans</em> tạo **sợi mầm (<em>germ tube</em>)<strong> &amp; </strong>bào tử vách dày**; Urease(–).",
+          "Nhiễm nội sinh cơ hội: <strong>da–niêm mạc</strong> (tưa miệng, viêm âm đạo, móng) &amp; <strong>toàn thân</strong> (nhiễm nấm huyết, thực quản, phổi, bàng quang).",
+          "<strong>Tại chỗ:</strong> <em>Nystatin, Miconazole, Ketoconazole</em>.<br><strong>Toàn thân/mạn:</strong> <em>Amphotericin B, Fluconazole, Itraconazole</em>."
+        ],
+        [
+          "<strong><em>Aspergillus</em></strong> spp. <em>(05 loài cơ hội: </em>A. fumigatus, A. flavus, A. niger, A. nidulans, A. terreus<em>)</em>",
+          "SDA 27°C &amp; 37°C (1–3 ngày), <strong>nhạy actidione</strong>; Czapek định màu: xanh xám (<em>fumigatus</em>), vàng ô-liu (<em>flavus</em>), đen (<em>niger</em>), xanh lá cải (<em>nidulans</em>), nâu + giọt hổ phách (<em>terreus</em>).",
+          "Sợi Ø 2–4 µm <strong>phân nhánh góc nhọn 45°</strong>; đầu sinh bào tử hình cột (<em>fumigatus, nidulans, terreus</em>) hoặc phóng xạ (<em>flavus, niger</em>); <em>A. nidulans</em> có <em>cleistothecium</em> &amp; TB Hülle.",
+          "<strong>Hô hấp</strong> (hen/ABPA, <em>aspergilloma</em>, viêm phổi xâm lấn API, viêm xoang), <strong>sâu sau phẫu thuật</strong>, <strong>ngoài da</strong> (tai, móng, mắt); <em>A. flavus</em> sinh <strong>aflatoxin</strong>.",
+          "<strong>Amphotericin B</strong> (IV/lipid), <strong>Itraconazol</strong> (uống), <strong>Voriconazol</strong> (uống/IV), <strong>Caspofungin</strong> (IV) + phẫu thuật khi có chỉ định."
+        ],
+        [
+          "<strong><em>Talaromyces marneffei</em></strong> <em>(</em>Penicillium marneffei<em>)</em>",
+          "<strong>Lưỡng hình</strong>, mọc 2–5 ngày, <strong>nhạy actidione</strong>:<br>- <strong>25–27°C (SDA):</strong> KL tơ mịn vàng nhạt, <strong>sắc tố đỏ khuếch tán</strong>.<br>- <strong>37°C (SDA 2 tuần / BHI-máu 4 ngày):</strong> KL trắng đục, trơn.",
+          "- <strong>25–27°C:</strong> <em>Conidiophore</em> nhẵn gấp khúc, 3–5 <em>metulae</em>, 4–6 <em>phialide</em>, <em>conidi</em> oval chuỗi ngắn.<br>- <strong>37°C/mô (MGG):</strong> Men nội bào đại thực bào (3×2–5 µm), <strong>phân đôi có vách ngăn ngang, KHÔNG nảy chồi</strong>; PAS/GMS(+), HES(–).",
+          "Bệnh cơ hội vùng Đông Nam Á (HIV+ CD4 ~50, chuột tre): phát tán hệ lưới nội mô, sốt, sút cân, hạch, lách to, <strong>sẩn da dạng trứng cá</strong>, loét tiêu hóa.",
+          "<strong>Tấn công (2–4 tuần):</strong> <em>Amphotericin B</em> + <em>5-Fluorocytosin</em> (hoặc <em>Voriconazol</em>).<br><strong>Duy trì (2–6 tháng):</strong> <em>Itraconazol</em> 400 mg/ngày.<br><strong>Dự phòng AIDS:</strong> <em>Itraconazol</em> 200 mg/ngày suốt đời."
+        ],
+        [
+          "<strong><em>Cryptococcus neoformans</em></strong>",
+          "<strong>SDA ở 25°C &amp; 37°C</strong> (48–72h): KL <strong>mềm, trơn, lấp lánh, bóng nhầy</strong>, màu kem → nâu hơi vàng.",
+          "Nấm men cầu (2,5–10 µm), <strong>nảy chồi</strong>, <strong>KHÔNG giả sợi</strong>, <strong>vỏ nang polysaccharide dày (1–30 µm)</strong> (mực tàu <em>India ink</em>, <em>Mucicarmine</em> hồng); <strong>Urease(+)</strong>, <strong>Phenoloxidase(+)</strong> → melanin nâu đen trên Bird Seed Agar / acid caffeic.",
+          "Cơ hội (AIDS, SGMD; phân chim bồ câu/bạch đàn, hít bào tử đảm): <strong>phổi</strong> (<em>Cryptococcoma</em>), <strong>viêm màng não / não–màng não</strong>, phát tán da, xương, nội tạng.",
+          "<strong>Amphotericin B + 5-Fluorocytosine</strong>; <strong>Fluconazole</strong>.<br><em>(<strong>Kháng nguyên phát Caspofungin</strong>.)</em>"
+        ]
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ch9-mcq-01",
+      "topic": "4 dạng bệnh do nấm & Barème K79",
+      "priority": 1,
+      "question": "Theo đối chiếu barème chấm thi K79 cho câu 'Các dạng bệnh do nấm gây ra' (1,50 điểm), thí sinh cần lưu ý điều gì ở nhóm bệnh do độc tố vi nấm để đạt trọn điểm?",
+      "options": [
+        "Chỉ cần nêu ví dụ Aflatoxin là đủ ăn trọn điểm của nhóm độc tố vi nấm",
+        "Chỉ liệt kê tên chi nấm như Aspergillus, Candida mà không cần gắn bệnh cảnh hay đường phơi nhiễm",
+        "Gộp chung ngộ độc nấm ăn lớn và bệnh do độc tố vi nấm mốc thành một nhóm duy nhất",
+        "Tách riêng 2 ý điểm: gây bệnh do độc tố Aflatoxin và gây bệnh do các độc tố nấm khác (Ochratoxin, Trichothecen, Zearalenon)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Barème thật K79 tách nhóm độc tố vi nấm thành 2 ô điểm riêng (0,25 đ cho Aflatoxin và 0,25 đ cho các độc tố khác như Ochratoxin, Trichothecen, Zearalenon), đồng thời ví dụ phải gắn rõ tác nhân và bệnh cảnh."
+    },
+    {
+      "id": "ch9-mcq-02",
+      "topic": "Phân loại cơ chế 4 dạng bệnh do nấm",
+      "priority": 1,
+      "question": "Cặp bệnh cảnh nào sau đây thuộc đúng nhóm 'Ngộ độc do ăn nhầm nấm độc (nấm lớn)' thay vì 'Bệnh do độc tố vi nấm (Mycotoxicosis)'?",
+      "options": [
+        "Khởi phát cơn hen suyễn sau khi hít bào tử Cladosporium trong nhà ẩm mốc",
+        "Tổn thương gan thận nặng sau ăn nhầm quả thể Amanita phalloides chứa amatoxin",
+        "Ung thư gan mạn tính do ăn lạc, ngô mốc nhiễm aflatoxin của Aspergillus flavus",
+        "Viêm phổi xâm lấn do sợi nấm Aspergillus fumigatus phát triển trong nhu mô phổi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ăn trực tiếp quả thể nấm lớn có độc (Amanita phalloides, A. muscaria) thuộc dạng ngộ độc nấm ăn; còn ăn thực phẩm mốc chứa độc tố do vi nấm mốc tiết ra (aflatoxin) mới là mycotoxicosis."
+    },
+    {
+      "id": "ch9-mcq-03",
+      "topic": "Dị ứng nấm đường hô hấp",
+      "priority": 2,
+      "question": "Trong 4 chi nấm gây dị ứng đường hô hấp thường gặp, nhận định nào sau đây là CHÍNH XÁC theo bài giảng?",
+      "options": [
+        "Aspergillus chỉ gây bệnh nấm ký sinh xâm lấn, không tham gia gây dị ứng đường hô hấp",
+        "Cladosporium phổ biến nhất cả trong nhà lẫn ngoài môi trường; Stachybotrys mọc trên vật liệu cellulose ẩm ướt, bào tử khối nhầy và sinh độc tố mạnh",
+        "Phơi nhiễm không khí nhiễm nấm chỉ gây viêm mũi nhẹ, không gây xuất huyết phổi ở trẻ em",
+        "Stachybotrys là chi nấm phổ biến nhất ở cả môi trường trong nhà và ngoài trời"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cladosporium là chi nấm gây dị ứng phổ biến nhất trong nhà và ngoài trời; Stachybotrys phát triển trên vật liệu cellulose ẩm ướt, bào tử dạng khối nhầy, sinh độc tố mạnh; phơi nhiễm không khí nhiễm nấm còn có thể gây xuất huyết phổi ở trẻ em."
+    },
+    {
+      "id": "ch9-mcq-04",
+      "topic": "Ngộ độc nấm ăn — Amatoxin vs Phallotoxin",
+      "priority": 1,
+      "question": "Đặc điểm nào giúp phân biệt chính xác ngộ độc nhóm Amatoxins với nhóm Phallotoxins khi ăn nhầm nấm độc?",
+      "options": [
+        "Phallotoxins độc hơn Amatoxins và chỉ cần 5 mg đã có thể gây tử vong ở người",
+        "Amatoxins khởi phát triệu chứng sớm trong vòng 2 giờ; Phallotoxins khởi phát muộn sau 8–24 giờ",
+        "Amatoxins có bản chất dẫn chất amonium bậc 4, chỉ gặp riêng ở loài Amanita muscaria",
+        "Amatoxins độc cực mạnh (5 mg có thể gây tử vong) và khởi phát muộn sau 8–24 giờ; Phallotoxins ít độc hơn và gây triệu chứng sớm trong vòng 2 giờ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Amatoxins (Amanita phalloides, A. verna) có liều tử vong chỉ khoảng 5 mg, khởi phát muộn 8–24 giờ sau ăn rồi tổn thương gan thận nặng; còn Phallotoxins (heptapeptide vòng) ít độc hơn và gây triệu chứng sớm trong vòng 2 giờ."
+    },
+    {
+      "id": "ch9-mcq-05",
+      "topic": "Ngộ độc nấm ăn — Muscarine & Phallotoxins",
+      "priority": 2,
+      "question": "Bản chất hóa học và loài nấm lớn điển hình của độc tố Muscarine là gì?",
+      "options": [
+        "Heptapeptide vòng, gặp điển hình ở loài Amanita phalloides",
+        "Dẫn chất amonium bậc 4, gặp điển hình ở loài Amanita muscaria",
+        "Polysaccharide vỏ nang, gặp ở loài Cryptococcus neoformans",
+        "Vòng lacton nội phân tử, do Aspergillus parasiticus sinh ra trên lạc mốc"
+      ],
+      "correctIndex": 1,
+      "explanation": "Muscarine là dẫn chất amonium bậc 4 gặp ở nấm độc Amanita muscaria, gây ngộ độc và có thể gây tử vong ở người; còn Phallotoxins mới có bản chất heptapeptide vòng."
+    },
+    {
+      "id": "ch9-mcq-06",
+      "topic": "Aflatoxin — Nguồn gốc & cơ chất",
+      "priority": 1,
+      "question": "Aflatoxin chủ yếu do hai loài vi nấm mốc nào sinh ra và thường gặp trên những cơ chất nào?",
+      "options": [
+        "Aspergillus fumigatus và Aspergillus niger; thường gặp trên thịt cá tươi sống",
+        "Aspergillus terreus và Aspergillus nidulans; thường gặp trên phân chim bồ câu",
+        "Aspergillus flavus và Aspergillus parasiticus; thường gặp trên ngô, lạc, hạt sen, ý dĩ",
+        "Penicillium marneffei và Cladosporium spp.; thường gặp trên vật liệu gỗ ẩm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aflatoxin là mycotoxin chủ yếu do Aspergillus flavus và Aspergillus parasiticus sinh ra trên các hạt, củ, quả giàu dinh dưỡng như ngô, lạc, hạt sen, ý dĩ."
+    },
+    {
+      "id": "ch9-mcq-07",
+      "topic": "Aflatoxin — Lý hóa & ứng dụng",
+      "priority": 1,
+      "question": "Hai đặc tính lý hóa trọng tâm của Aflatoxin và ứng dụng tương ứng trong thực tiễn là gì?",
+      "options": [
+        "Bị phá hủy hoàn toàn khi đun sôi 100°C/5 phút (ứng dụng nấu chín) và bắt màu Gram(+) (ứng dụng soi tươi)",
+        "Kết tủa ở pH < 4,0 (ứng dụng tách chiết) và hấp thụ tia hồng ngoại (ứng dụng giải độc)",
+        "Tan hoàn toàn trong nước lạnh (ứng dụng rửa trôi) và phát sáng dưới đèn thường (ứng dụng sàng lọc)",
+        "Mở vòng lacton trong môi trường kiềm (pH > 8,5) để giải độc và phát huỳnh quang dưới tia UV để định tính, định lượng"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aflatoxin có vòng lacton bị mở trong môi trường kiềm (pH > 8,5) làm mất/giảm độc tính (ứng dụng giải độc) và phát huỳnh quang dưới tia UV (ứng dụng kiểm nghiệm định tính, định lượng)."
+    },
+    {
+      "id": "ch9-mcq-08",
+      "topic": "Aflatoxin — Độc tính & phòng tránh",
+      "priority": 1,
+      "question": "Phát biểu nào sau đây SAI về độc tính mạn tính và biện pháp phòng tránh Aflatoxin?",
+      "options": [
+        "Lương thực, ngũ cốc đã bị mốc không dùng cho người nhưng vẫn có thể tận dụng làm thức ăn cho gia súc",
+        "Phơi nhiễm liều nhỏ kéo dài gây ung thư (đặc biệt ung thư gan), gây quái thai và ức chế miễn dịch",
+        "Nhiễm virus viêm gan B, C, suy dinh dưỡng và bệnh gan do rượu là yếu tố thuận lợi làm tăng nguy cơ ung thư gan do Aflatoxin",
+        "Cần phơi sấy, bảo quản khô thoáng lương thực, thực phẩm và dược liệu để tránh ẩm mốc"
+      ],
+      "correctIndex": 0,
+      "explanation": "Biện pháp phòng tránh bắt buộc là không sử dụng lương thực, thực phẩm, dược liệu bị mốc kể cả làm thức ăn cho động vật vì độc tố tồn dư qua chuỗi thức ăn và gây thiệt hại cho vật nuôi."
+    },
+    {
+      "id": "ch9-mcq-09",
+      "topic": "Dermatophytes — Đặc điểm chung & phân lập",
+      "priority": 1,
+      "question": "Vì sao môi trường Mycobiotic agar (có bổ sung cycloheximide) được dùng để phân lập chọn lọc nhóm nấm Dermatophytes?",
+      "options": [
+        "Vì cycloheximide giúp Dermatophytes chuyển từ dạng sợi sang dạng nấm men ở 37°C",
+        "Vì cycloheximide là cơ chất kích thích Dermatophytes tiết sắc tố đỏ khuếch tán ra thạch",
+        "Vì Dermatophytes kháng cycloheximide, nên cycloheximide ức chế nấm tạp mọc lẫn mà vẫn cho Dermatophytes phát triển",
+        "Vì Dermatophytes nhạy cảm mạnh với cycloheximide, giúp tạo vòng vô khuẩn để định danh"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dermatophytes là nhóm nấm sợi ưa keratin (tiết keratinase) và có tính chất kháng cycloheximide (khác với Aspergillus và T. marneffei vốn nhạy cảm actidione/cycloheximide)."
+    },
+    {
+      "id": "ch9-mcq-10",
+      "topic": "Dermatophytes — Phân biệt 3 chi (Epidermophyton)",
+      "priority": 1,
+      "question": "Chi nấm nào thuộc nhóm Dermatophytes có đặc điểm đại bào tử đính hình chùy, KHÔNG có tiểu bào tử đính và gây bệnh ở da, móng (không xâm nhập tóc)?",
+      "options": [
+        "Malassezia",
+        "Epidermophyton",
+        "Microsporum",
+        "Trichophyton"
+      ],
+      "correctIndex": 1,
+      "explanation": "Epidermophyton (VD: E. floccosum) có điểm nhận diện vàng là đại bào tử đính (macroconidia) hình chùy, hoàn toàn không có tiểu bào tử đính (microconidia) và chỉ gây bệnh ở da và móng."
+    },
+    {
+      "id": "ch9-mcq-11",
+      "topic": "Dermatophytes — Microsporum vs Trichophyton",
+      "priority": 1,
+      "question": "So sánh đặc điểm vi học và vị trí gây bệnh giữa Microsporum và Trichophyton, nhận định nào ĐÚNG?",
+      "options": [
+        "Microsporum không có tiểu bào tử đính; Trichophyton có đại bào tử hình thoi rất nhiều",
+        "Microsporum gây bệnh ở cả da, tóc, móng; Trichophyton chỉ gây bệnh ở da và tóc",
+        "Cả Microsporum và Trichophyton đều không bao giờ gây bệnh ở tóc hay thể Favus",
+        "Microsporum có đại bào tử hình thoi, có tiểu bào tử, gây bệnh da và tóc; Trichophyton đại bào tử ít, có nhiều tiểu bào tử, gây bệnh cả da, tóc và móng"
+      ],
+      "correctIndex": 3,
+      "explanation": "Microsporum (VD: M. canis) có đại bào tử hình thoi, có tiểu bào tử, gây bệnh da và tóc (không móng); Trichophyton (VD: T. rubrum) đại bào tử ít (trụ/chùy/thoi), nhiều tiểu bào tử, gây bệnh cả da, tóc (gồm thể Favus vảy vàng da tàng ong) và móng."
+    },
+    {
+      "id": "ch9-mcq-12",
+      "topic": "Dermatophytes — Chẩn đoán vi sinh",
+      "priority": 2,
+      "question": "Trong chẩn đoán bệnh do Dermatophytes, thông số hóa chất soi trực tiếp và bước sóng đèn Wood nào sau đây là chuẩn xác?",
+      "options": [
+        "Xử lý bệnh phẩm (vảy da, tóc, vụn móng) bằng KOH 10–25% và soi lâm sàng bằng đèn Wood tia UV 365 nm",
+        "Nhuộm MGG tìm tế bào phân đôi trong đại thực bào và soi đèn Wood 450 nm",
+        "Nhuộm mực tàu (India ink) và soi đèn Wood tia hồng ngoại 700 nm",
+        "Xử lý bệnh phẩm bằng NaOH 1% và soi đèn Wood tia UV 254 nm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chẩn đoán Dermatophytes dùng đèn Wood (tia UV 365 nm) phát hiện phát quang ở một số chủng Microsporum/da đầu và xử lý bệnh phẩm bằng KOH 10–25% để phân hủy keratin, quan sát sợi nấm cùng vị trí bào tử ở tóc (ectothrix, endothrix, favic hair)."
+    },
+    {
+      "id": "ch9-mcq-13",
+      "topic": "Dermatophytes — Nguyên tắc chọn thuốc",
+      "priority": 1,
+      "question": "Bệnh nhân bị nấm móng hoặc nấm da đầu do Dermatophytes nên lựa chọn nhóm thuốc đường dùng nào là phù hợp nhất?",
+      "options": [
+        "Dùng Nystatin bôi tại chỗ kết hợp kháng sinh phổ rộng",
+        "Chỉ dùng thuốc bôi tại chỗ như Clotrimazole hoặc Econazole là đủ thấm sâu vào bản móng và nang tóc",
+        "Tiêm tĩnh mạch Caspofungin kết hợp 5-Fluorocytosine ngay từ đầu",
+        "Thuốc đường uống toàn thân như Griseofulvin, Terbinafine hoặc Itraconazole (hiện ít ưu tiên Ketoconazole uống do độc gan)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thuốc bôi tại chỗ (Miconazole, Clotrimazole, Econazole, Terbinafine) dùng cho nấm da khu trú; còn nấm da đầu/tóc và nấm móng cần thuốc đường uống (Griseofulvin, Terbinafine, Itraconazole) để thấm vào nang tóc và bản móng."
+    },
+    {
+      "id": "ch9-mcq-14",
+      "topic": "Candida albicans — Vi học & định danh",
+      "priority": 1,
+      "question": "Tập hợp đặc điểm nào sau đây mô tả ĐÚNG về Candida albicans?",
+      "options": [
+        "Nấm men Gram(−), không tạo sợi nấm giả, có vỏ nang polysaccharide dày và Urease(+)",
+        "Nấm lưỡng hình, phân đôi có vách ngăn ngang ở giữa tế bào, không nảy chồi",
+        "Nấm men Gram(+), sinh sản nảy chồi, tạo sợi giả và sợi thật, tạo sợi mầm (germ tube) và bào tử vách dày (chlamydospore), Urease(−)",
+        "Nấm sợi phân nhánh góc nhọn 45°, nhạy cảm actidione và tạo đầu sinh bào tử hình cột"
+      ],
+      "correctIndex": 2,
+      "explanation": "Candida albicans bắt màu Gram(+), khuẩn lạc trắng kem trơn nhẵn trên SDA, tế bào men cầu/gần cầu (2–7 × 3–8,5 µm) nảy chồi, tạo giả sợi và sợi thật; riêng C. albicans (và C. dubliniensis) tạo sợi mầm (germ tube) và bào tử vách dày (chlamydospore), Urease(−)."
+    },
+    {
+      "id": "ch9-mcq-15",
+      "topic": "Candida — Nguồn lây, chẩn đoán & điều trị",
+      "priority": 1,
+      "question": "Nhận định nào sau đây ĐÚNG về nguồn lây, dấu ấn chẩn đoán và thuốc điều trị bệnh do Candida?",
+      "options": [
+        "Nguồn lây chủ yếu nội sinh; có thể tìm kháng nguyên mannan, β-D-glucan hoặc D-arabinitol; điều trị tại chỗ bằng Nystatin/Miconazole/Ketoconazole và toàn thân bằng Amphotericin B/Fluconazole/Itraconazole",
+        "Không có khả năng bám lên bề mặt chất dẻo như ống thông, van tim nhân tạo",
+        "Chỉ lây qua dụng cụ phẫu thuật; phát hiện bằng test Phenoloxidase trên Bird Seed Agar",
+        "Nguồn lây chủ yếu ngoại sinh qua hít bào tử từ phân chim; điều trị toàn thân bằng Griseofulvin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Candida gây bệnh nấm cơ hội phổ biến nhất thế giới với nguồn lây chủ yếu nội sinh (bám tốt trên chất dẻo); chẩn đoán hỗ trợ bằng mannan, β-D-glucan, D-arabinitol; điều trị tại chỗ (Nystatin, Miconazole, Ketoconazole) và toàn thân/mạn (Amphotericin B, Fluconazole, Itraconazole)."
+    },
+    {
+      "id": "ch9-mcq-16",
+      "topic": "Aspergillus — 05 loài gây bệnh cơ hội",
+      "priority": 1,
+      "question": "Danh sách nào liệt kê ĐÚNG và ĐỦ 05 loài Aspergillus thường gây bệnh cơ hội ở người (đều mọc ở 37°C) trong bài giảng?",
+      "options": [
+        "A. fumigatus, A. flavus, A. niger, A. nidulans, A. terreus",
+        "A. fumigatus, A. parasiticus, A. nidulans, A. terreus, A. oryzae",
+        "A. fumigatus, A. flavus, A. parasiticus, A. niger, A. clavatus",
+        "A. fumigatus, A. flavus, A. niger, A. candidus, A. versicolor"
+      ],
+      "correctIndex": 0,
+      "explanation": "05 loài Aspergillus gây bệnh cơ hội ở người là A. fumigatus (~90% ca bệnh, chịu nhiệt 55–57°C), A. flavus (mọc tới 42°C, sinh aflatoxin), A. niger (hay gây nấm tai), A. nidulans (xoang mũi) và A. terreus (bệnh máu, ghép cơ quan)."
+    },
+    {
+      "id": "ch9-mcq-17",
+      "topic": "Aspergillus — So sánh vi học 5 loài (Bẫy Slide 2026)",
+      "priority": 2,
+      "question": "Theo bảng so sánh 05 loài Aspergillus (Slide 2026), cặp loài nào có khối conidi kiểu PHÓNG XẠ (bọng hình cầu) và màu conidi chuẩn của A. flavus là gì?",
+      "options": [
+        "A. niger và A. terreus có khối conidi phóng xạ; conidi A. flavus màu trắng nhẵn",
+        "A. fumigatus và A. terreus có khối conidi phóng xạ; conidi A. flavus màu xanh sẫm",
+        "A. flavus và A. niger có khối conidi phóng xạ; conidi A. flavus màu xanh hơi vàng (cuống conidiophore ráp)",
+        "A. flavus và A. nidulans có khối conidi phóng xạ; conidi A. flavus màu đen có gai"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong 5 loài Aspergillus, chỉ có A. flavus và A. niger có khối conidi phóng xạ và bọng hình cầu; theo Slide 49 (2026), conidi A. flavus có màu xanh hơi vàng (bản K79 cũ ghi nhầm là 'xanh sẫm')."
+    },
+    {
+      "id": "ch9-mcq-18",
+      "topic": "Aspergillus — Đặc trưng A. nidulans & A. terreus",
+      "priority": 2,
+      "question": "Chi tiết nào giúp nhận diện chính xác loài Aspergillus nidulans và Aspergillus terreus theo chuẩn Slide 2026?",
+      "options": [
+        "Cả A. nidulans và A. terreus đều kháng cycloheximide và phân nhánh góc vuông 90°",
+        "A. nidulans có khối conidi cột ngắn, cuống nâu gấp khúc, bọng chùy, thể quả kín cleistothecium và tế bào Hülle; A. terreus có giọt tiết màu hổ phách, conidi nhẵn nhỏ nhất (1,5–2,5 µm) và conidiophore dài 100–250 µm",
+        "A. nidulans có giọt tiết màu hổ phách và conidi nhỏ nhất; A. terreus có tế bào Hülle",
+        "A. fumigatus là loài duy nhất có khối conidi hình cột dài; A. terreus có conidiophore dài 25–100 µm"
+      ],
+      "correctIndex": 1,
+      "explanation": "A. nidulans đặc trưng bởi cleistothecium và tế bào Hülle, cuống nâu gấp khúc; A. terreus có giọt tiết màu hổ phách, conidi nhỏ nhất 1,5–2,5 µm và cuống dài 100–250 µm theo Slide 68 năm 2026 (khác với bản K79 ghi 25–100 µm)."
+    },
+    {
+      "id": "ch9-mcq-19",
+      "topic": "Aspergillus — Bệnh cảnh & thuốc điều trị",
+      "priority": 1,
+      "question": "Trong 04 thuốc chủ yếu điều trị bệnh do Aspergillus, thuốc nào thuộc nhóm Echinocandin (nguồn gốc từ A. terreus) và có cơ chế ức chế tổng hợp glucan thành tế bào nấm?",
+      "options": [
+        "Itraconazol",
+        "Amphotericin B",
+        "Caspofungin",
+        "Voriconazol"
+      ],
+      "correctIndex": 2,
+      "explanation": "Caspofungin (nhóm Echinocandin, nguồn gốc từ A. terreus, IV ngày 1: 70 mg, ngày tiếp: 50 mg/24h) ức chế tổng hợp glucan làm cứng thành tế bào nấm; còn Itraconazol và Voriconazol ức chế ergosterol, Amphotericin B tạo lỗ thủng màng tế bào."
+    },
+    {
+      "id": "ch9-mcq-20",
+      "topic": "Talaromyces marneffei — Tính lưỡng hình (Bẫy Slide 2026)",
+      "priority": 1,
+      "question": "Đặc điểm nuôi cấy lưỡng hình CHUẨN Slide 2026 của Talaromyces (Penicillium) marneffei là gì?",
+      "options": [
+        "Nhạy cảm actidione; ở 25–27°C là dạng nấm sợi tơ mịn vàng nhạt tiết sắc tố đỏ khuếch tán khắp môi trường; ở 37°C chuyển sang dạng nấm men trắng đục trơn (SDA sau 2 tuần, thạch tim–não–máu sau 4 ngày)",
+        "Là nấm men ở cả 25°C và 37°C, khuẩn lạc bóng nhầy màu kem đến nâu vàng",
+        "Dạng nấm sợi ở 37°C tiết sắc tố xanh lục; dạng nấm men ở 25°C chuyển dạng trên SDA sau 4 ngày",
+        "Dạng nấm sợi ở 25–37°C không tiết sắc tố; dạng nấm men chỉ mọc ở 42°C và kháng cycloheximide"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo Slide 30 (2026), T. marneffei là nấm lưỡng hình nhạy actidione: dạng sợi ở 25–27°C (tránh bẫy đánh máy nhầm '25–37°C' ở tài liệu K79) tiết sắc tố đỏ lan tỏa; dạng men ở 37°C chuyển sau 2 tuần trên SDA hoặc nhanh sau 4 ngày trên thạch tim–não–máu."
+    },
+    {
+      "id": "ch9-mcq-21",
+      "topic": "Talaromyces marneffei — Vi học dạng men & nhuộm mô",
+      "priority": 1,
+      "question": "Từ khóa vi học nào giúp phân biệt tế bào dạng nấm men của Talaromyces marneffei trong đại thực bào (nhuộm MGG) với các nấm men khác?",
+      "options": [
+        "Bắt màu rất đậm với thuốc nhuộm HES và không bắt màu PAS hay GMS",
+        "Nhân lên bằng phân đôi có vách ngăn ngang ở giữa tế bào, KHÔNG nảy chồi; mô học bắt màu PAS và GMS, không bắt màu HES",
+        "Nảy chồi có vỏ nang polysaccharide dày 1–30 µm tạo quầng sáng khi nhuộm mực tàu",
+        "Sinh sản bằng nảy chồi có sợi nấm giả và tạo sợi mầm (germ tube)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dạng nấm men của T. marneffei (3 × 2–5 µm trên tiêu bản MGG, thường nằm trong đại thực bào) nhân lên bằng phân đôi có vách ngăn ngang ở giữa tế bào, KHÔNG nảy chồi; mô học bắt màu PAS và GMS, không bắt màu HES."
+    },
+    {
+      "id": "ch9-mcq-22",
+      "topic": "Talaromyces marneffei — Dịch tễ & phác đồ điều trị",
+      "priority": 2,
+      "question": "Vật chủ tự nhiên và phác đồ điều trị tấn công – duy trì – dự phòng ở bệnh nhân AIDS nhiễm Talaromyces marneffei là gì?",
+      "options": [
+        "Chuột tre (Rhizomys sinensis); tấn công 2–4 tuần bằng Amphotericin B + 5-Fluorocytosin (hoặc Voriconazol), duy trì 2–6 tháng bằng Itraconazol 400 mg/ngày và dự phòng suốt đời ở BN AIDS bằng Itraconazol 200 mg/ngày",
+        "Muỗi Aedes aegypti; điều trị tấn công bằng Griseofulvin uống 4 tuần",
+        "Động vật gặm nhấm vùng ôn đới; chỉ cần bôi Nystatin tại chỗ các sẩn da dạng trứng cá",
+        "Chim bồ câu; điều trị bằng Caspofungin đơn trị 14 ngày rồi ngừng hẳn không cần dự phòng"
+      ],
+      "correctIndex": 0,
+      "explanation": "T. marneffei lưu hành ở Đông Nam Á với vật chủ tự nhiên là chuột tre (Rhizomys sinensis), hay gặp ở BN HIV+ có CD4 ~ 50 tb/ml; tấn công Amphotericin B + 5-FC (hoặc Voriconazol), duy trì Itraconazol 400 mg/ngày, dự phòng suốt đời ở BN AIDS bằng Itraconazol 200 mg/ngày."
+    },
+    {
+      "id": "ch9-mcq-23",
+      "topic": "Cryptococcus neoformans — Hình thái & bẫy lưỡng hình",
+      "priority": 1,
+      "question": "Nhận định nào sau đây là ĐÚNG về đặc điểm nuôi cấy và vi học của Cryptococcus neoformans?",
+      "options": [
+        "Tạo nhiều sợi nấm giả (pseudohyphae) và sợi mầm tương tự Candida albicans",
+        "Là nấm lưỡng hình: dạng sợi ở 25°C và dạng men ở 37°C",
+        "Là nấm men hiếu khí bắt buộc ở cả 25°C và 37°C, nảy chồi, KHÔNG tạo sợi nấm giả, có vỏ nang polysaccharide dày 1–30 µm (nhuộm mực tàu thấy quầng sáng, Mucicarmine vỏ màu hồng)",
+        "Khuẩn lạc khô dạng bột màu đen trên SDA và không mọc được ở 37°C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tránh bẫy nhầm C. neoformans là nấm lưỡng hình: loài này phát triển dạng nấm men ở cả 25°C và 37°C (khuẩn lạc mềm, trơn, bóng nhầy), nảy chồi, KHÔNG tạo giả sợi, đặc trưng bởi vỏ nang polysaccharide dày 1–30 µm (mực tàu India ink thấy quầng sáng, Mucicarmine của Meyer bắt màu hồng)."
+    },
+    {
+      "id": "ch9-mcq-24",
+      "topic": "Cryptococcus neoformans — Sinh hóa & chẩn đoán nhanh",
+      "priority": 1,
+      "question": "Bộ xét nghiệm sinh hóa và huyết thanh học đặc trưng dùng để định danh nhanh Cryptococcus neoformans (và phân biệt với Candida) là gì?",
+      "options": [
+        "Urease(−), Germ tube(+), không sinh melanin trên Bird Seed Agar",
+        "Kháng cycloheximide trên Mycobiotic agar và soi đèn Wood phát quang 365 nm",
+        "Urease(+), Phenoloxidase(−) tạo khuẩn lạc trắng đục trên thạch acid caffeic",
+        "Urease(+), Phenoloxidase(+) tổng hợp melanin làm khuẩn lạc chuyển nâu–đen trên Bird Seed Agar / thạch acid caffeic, và ngưng kết latex tìm kháng nguyên vỏ polysaccharide trong CSF/máu/nước tiểu"
+      ],
+      "correctIndex": 3,
+      "explanation": "C. neoformans có Urease(+) (phân biệt Candida Urease âm tính), Phenoloxidase(+) sinh melanin nâu–đen trên Bird Seed Agar hoặc thạch acid caffeic, và chẩn đoán nhanh bằng ngưng kết latex tìm kháng nguyên vỏ polysaccharide."
+    },
+    {
+      "id": "ch9-mcq-25",
+      "topic": "Cryptococcus neoformans — Nguồn lây & điều trị (Bẫy thuốc)",
+      "priority": 1,
+      "question": "Về nguồn lây, bệnh sinh và điều trị Cryptococcus neoformans, phát biểu nào sau đây SAI?",
+      "options": [
+        "Caspofungin (nhóm Echinocandin) là thuốc đầu tay có hiệu quả cao nhất điều trị viêm màng não do C. neoformans",
+        "D-mannitol là một yếu tố độc lực góp phần gây phù não ở hệ thần kinh trung ương; mọi bệnh nhân bệnh phổi (Cryptococcoma) cần xét nghiệm dịch não tủy loại trừ viêm màng não",
+        "Các thuốc điều trị chủ yếu gồm Amphotericin B kết hợp 5-Fluorocytosine, và Fluconazole",
+        "Nguồn lây trong tự nhiên là đất nhiễm phân chim bồ câu (typ A, D) và hoa cây bạch đàn (typ B, C); lây qua hít bào tử đảm, không lây từ người sang người"
+      ],
+      "correctIndex": 0,
+      "explanation": "C. neoformans kháng nguyên phát với Caspofungin (nhóm Echinocandin) theo Slide 85 bài Aspergillus nên tuyệt đối không dùng nhóm này; thuốc điều trị chuẩn là Amphotericin B + 5-Fluorocytosine và Fluconazole."
+    }
+  ]
+}
