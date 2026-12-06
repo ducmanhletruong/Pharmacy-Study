@@ -327,7 +327,11 @@ export function Practice({
   const hasCurriculumBanks = subjects.some((item) => item.code !== 'synthetic')
   return (
     <>
-      <SiteHeader member={member} canSignOut={canSignOut} />
+      <SiteHeader
+        member={member}
+        canSignOut={canSignOut}
+        onBrandClick={reset}
+      />
       <main id="main-content" className="workspace">
         <section className="intro">
           <p className="eyebrow">HỌC TỪNG CHÚT · HIỂU THÊM MỖI NGÀY</p>
