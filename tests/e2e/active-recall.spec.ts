@@ -28,10 +28,18 @@ test('Active Recall chapters, self grading, exam and mobile theme', async ({
   await page
     .getByRole('button', { name: '02 · Điền khuyết', exact: true })
     .click()
-  await page.getByRole('button', { name: 'Chạm để lật', exact: true }).click()
+  await page.getByRole('button', { name: 'Lật tất cả ô', exact: true }).click()
   await expect(
     page.getByText('Human Immunodeficiency Virus', { exact: true }),
   ).toBeVisible()
+  await page.getByRole('button', { name: 'Gõ kiểm tra', exact: true }).click()
+  const inlineInput = page
+    .locator('.cloze-body input.cloze-inline-input')
+    .first()
+  await expect(inlineInput).toBeVisible()
+  await inlineInput.fill('Human Immunodeficiency Virus')
+  await page.getByRole('button', { name: 'Kiểm tra', exact: true }).click()
+  await expect(inlineInput).toHaveClass(/is-correct/)
   await page
     .getByRole('button', { name: '03 · Trắc nghiệm', exact: true })
     .click()
