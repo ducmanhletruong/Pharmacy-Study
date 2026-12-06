@@ -1,10 +1,12 @@
 'use client'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import {
   sanitizeRecallHtml,
   type ActiveRecallChapter,
+  type ActiveRecallEssay,
 } from '../../data/active-recall/vsks1'
+import { normalizeClozeAnswer, parseClozeSegments } from './cloze-utils'
 import {
   computeChapterStats,
   getChapterProgress,
@@ -15,19 +17,16 @@ import { useProgress } from './use-progress'
 function Html({ value }: { value: string }) {
   return <div dangerouslySetInnerHTML={{ __html: sanitizeRecallHtml(value) }} />
 }
+
 const modes = [
   '01 · Tự luận Barème 0,25 đ',
   '02 · Điền khuyết',
   '03 · Trắc nghiệm',
   '04 · Bảng so sánh',
 ]
-function normalize(value: string) {
-  return value
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/đ/g, 'd')
-    .toLowerCase()
-    .replace(/[^a-z0-9]/g, '')
+
+function formatPoints(value: number) {
+  return value.toFixed(2).replace('.', ',')
 }
 
 export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
@@ -41,15 +40,33 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
   const [reveal, setReveal] = useState(0)
   const [seconds, setSeconds] = useState(0)
   const [running, setRunning] = useState(false)
+
+  // Cloze state (inline tap-to-flip & inline type-to-check)
+  const [clozeFilter, setClozeFilter] = useState<'all' | 'priority' | 'forgot'>(
+    'all',
+  )
   const [clozeIndex, setClozeIndex] = useState(0)
-  const [clozeOpen, setClozeOpen] = useState(false)
+  const [clozeMode, setClozeMode] = useState<'tap' | 'type'>('tap')
+  const [revealedBlanks, setRevealedBlanks] = useState<Record<number, boolean>>(
+    {},
+  )
   const [typed, setTyped] = useState<string[]>([])
   const [checked, setChecked] = useState(false)
+
   const [mcqIndex, setMcqIndex] = useState(0)
   const [wrongOnly, setWrongOnly] = useState(false)
   const [tableIndex, setTableIndex] = useState(0)
   const [hidden, setHidden] = useState(true)
   const [cells, setCells] = useState<Record<string, boolean>>({})
+
+  function essayScore(item: ActiveRecallEssay) {
+    return (
+      item.rubricItems.filter(
+        (_, i) => saved.rubric[`${item.id}:${i}`] === true,
+      ).length * 0.25
+    )
+  }
+
   const essays = order
     .map((id) => chapter.essays.find((essay) => essay.id === id)!)
     .filter(
@@ -61,15 +78,41 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
               (_, i) => saved.rubric[`${essay.id}:${i}`] === false,
             )),
     )
-  const essay = essays.find((item) => item.id === essayId) ?? essays[0]
-  const cloze = chapter.clozeCards[clozeIndex]
+  const currentEssayIdx = Math.max(
+    0,
+    essays.findIndex((item) => item.id === essayId),
+  )
+  const essay = essays[currentEssayIdx] ?? essays[0]
+
+  const filteredClozeCards = chapter.clozeCards.filter((card) => {
+    if (clozeFilter === 'priority') return card.priority === 1
+    if (clozeFilter === 'forgot') return saved.cloze[card.id] === false
+    return true
+  })
+  const safeClozeIndex =
+    filteredClozeCards.length > 0
+      ? Math.min(clozeIndex, filteredClozeCards.length - 1)
+      : 0
+  const cloze = filteredClozeCards[safeClozeIndex]
+  const clozeSegments = cloze
+    ? parseClozeSegments(sanitizeRecallHtml(cloze.promptHtml))
+    : []
+  const allClozeRevealed = Boolean(
+    cloze &&
+    cloze.answers.length > 0 &&
+    cloze.answers.every((_, idx) => Boolean(revealedBlanks[idx])),
+  )
+
   const questions = chapter.mcqs.filter(
     (q) =>
       !wrongOnly ||
       (saved.mcq[q.id] !== undefined && saved.mcq[q.id] !== q.correctIndex),
   )
-  const question = questions[mcqIndex] ?? questions[0]
+  const safeMcqIndex =
+    questions.length > 0 ? Math.min(mcqIndex, questions.length - 1) : 0
+  const question = questions[safeMcqIndex]
   const table = chapter.tables[tableIndex]
+
   function store(patch: Partial<ActiveRecallChapterProgress>) {
     update({
       ...progress,
@@ -79,6 +122,42 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
       },
     })
   }
+
+  function resetClozeCardState() {
+    setRevealedBlanks({})
+    setTyped([])
+    setChecked(false)
+  }
+
+  function selectClozeCard(nextIndex: number) {
+    if (!filteredClozeCards.length) return
+    const bounded =
+      (nextIndex + filteredClozeCards.length) % filteredClozeCards.length
+    setClozeIndex(bounded)
+    resetClozeCardState()
+  }
+
+  function selectEssayAt(nextIndex: number) {
+    if (!essays.length) return
+    const bounded = (nextIndex + essays.length) % essays.length
+    setEssayId(essays[bounded]!.id)
+    setReveal(0)
+    setRunning(false)
+  }
+
+  function toggleAllClozeBlanks() {
+    if (!cloze) return
+    if (allClozeRevealed) {
+      setRevealedBlanks({})
+      return
+    }
+    const next: Record<number, boolean> = {}
+    cloze.answers.forEach((_, idx) => {
+      next[idx] = true
+    })
+    setRevealedBlanks(next)
+  }
+
   useEffect(() => {
     if (!running) return
     const timer = setTimeout(() => {
@@ -87,8 +166,9 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
     }, 1000)
     return () => clearTimeout(timer)
   }, [running, seconds])
+
   useEffect(() => {
-    if (mode !== 2) return
+    if (mode !== 1 && mode !== 2) return
     function keydown(event: KeyboardEvent) {
       if (
         event.target instanceof HTMLElement &&
@@ -97,22 +177,43 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
       )
         return
       if (event.altKey || event.ctrlKey || event.metaKey) return
-      if (event.key === 'ArrowLeft') {
-        event.preventDefault()
-        setMcqIndex((value) => Math.max(0, value - 1))
+
+      if (mode === 1 && cloze) {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault()
+          selectClozeCard(safeClozeIndex - 1)
+        }
+        if (event.key === 'ArrowRight') {
+          event.preventDefault()
+          selectClozeCard(safeClozeIndex + 1)
+        }
+        if (event.key === ' ') {
+          event.preventDefault()
+          if (clozeMode === 'tap') toggleAllClozeBlanks()
+          else setChecked(true)
+        }
+        return
       }
-      if (event.key === 'ArrowRight') {
-        event.preventDefault()
-        setMcqIndex((value) => Math.min(questions.length - 1, value + 1))
-      }
-      if (/^[1-4]$/.test(event.key) && question && ready) {
-        event.preventDefault()
-        store({ mcq: { ...saved.mcq, [question.id]: Number(event.key) - 1 } })
+
+      if (mode === 2) {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault()
+          setMcqIndex((value) => Math.max(0, value - 1))
+        }
+        if (event.key === 'ArrowRight') {
+          event.preventDefault()
+          setMcqIndex((value) => Math.min(questions.length - 1, value + 1))
+        }
+        if (/^[1-4]$/.test(event.key) && question && ready) {
+          event.preventDefault()
+          store({ mcq: { ...saved.mcq, [question.id]: Number(event.key) - 1 } })
+        }
       }
     }
     window.addEventListener('keydown', keydown)
     return () => window.removeEventListener('keydown', keydown)
   })
+
   return (
     <main id="main-content" className="workspace recall-workspace">
       <Link className="back-link" href="/active-recall">
@@ -136,6 +237,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
         {modes.map((label, i) => (
           <button
             key={label}
+            type="button"
             aria-pressed={mode === i}
             onClick={() => setMode(i)}
           >
@@ -145,6 +247,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
       </div>
       <section className="panel recall-session" aria-label={modes[mode]}>
         <h2>{modes[mode]}</h2>
+
         {mode === 0 && (
           <>
             <div className="recall-toolbar">
@@ -164,6 +267,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                 </select>
               </label>
               <button
+                type="button"
                 onClick={() => {
                   const shuffled = [...order]
                   for (let i = shuffled.length - 1; i > 0; i--) {
@@ -181,7 +285,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
             </div>
             {essay ? (
               <>
-                <label>
+                <label className="recall-mobile-select">
                   Chọn câu tự luận
                   <select
                     value={essay.id}
@@ -193,201 +297,423 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                   >
                     {essays.map((item) => (
                       <option key={item.id} value={item.id}>
-                        {item.title}
+                        {item.title} · {formatPoints(essayScore(item))} /{' '}
+                        {formatPoints(item.points)} đ
                       </option>
                     ))}
                   </select>
                 </label>
-                <h3>{essay.title}</h3>
-                <Html value={essay.promptHtml} />
-                <div className="recall-toolbar">
-                  <span>Mục tiêu {essay.targetMinutes} phút</span>
-                  <span role="timer" aria-label="Đồng hồ mục tiêu">
-                    {String(Math.floor(seconds / 60)).padStart(2, '0')}:
-                    {String(seconds % 60).padStart(2, '0')}
-                  </span>
-                  <button
-                    onClick={() => {
-                      if (!running && !seconds)
-                        setSeconds(essay.targetMinutes * 60)
-                      setRunning(!running)
-                    }}
+
+                <div className="recall-essay-layout">
+                  <aside
+                    className="recall-sidebar"
+                    aria-label="Danh sách câu tự luận"
                   >
-                    {running ? 'Tạm dừng' : 'Bắt đầu đồng hồ'}
-                  </button>
-                </div>
-                <label>
-                  Nháp tự luận · tự lưu
-                  <textarea
-                    rows={8}
-                    disabled={!ready}
-                    value={saved.drafts[essay.id] ?? ''}
-                    onChange={(e) =>
-                      store({
-                        drafts: { ...saved.drafts, [essay.id]: e.target.value },
-                      })
-                    }
-                    placeholder="Viết những gì bạn nhớ trước khi mở đáp án…"
-                  />
-                </label>
-                <div className="actions">
-                  <button
-                    className="primary"
-                    onClick={() => setReveal(Math.min(2, reveal + 1))}
-                  >
-                    {reveal === 0 ? 'Lật gợi ý khung' : 'Mở đáp án chuẩn'}
-                  </button>
-                  {reveal > 0 && (
-                    <button onClick={() => setReveal(0)}>Che đáp án</button>
-                  )}
-                </div>
-                {reveal > 0 && (
-                  <div className="recall-rubric">
-                    <h3>
-                      {reveal === 1
-                        ? 'Khung trả lời'
-                        : 'Đáp án chuẩn · tự chấm từng ý'}
-                    </h3>
-                    {essay.rubricItems.map((item, i) => (
-                      <article className="rubric-item" key={i}>
-                        <strong>
-                          {i + 1}. {item.lead}
-                        </strong>
-                        {reveal === 2 && (
-                          <>
-                            <Html value={item.bodyHtml} />
-                            <div className="actions">
-                              <button
-                                disabled={!ready}
-                                aria-pressed={
-                                  saved.rubric[`${essay.id}:${i}`] === true
-                                }
-                                onClick={() =>
-                                  store({
-                                    rubric: {
-                                      ...saved.rubric,
-                                      [`${essay.id}:${i}`]: true,
-                                    },
-                                  })
-                                }
-                              >
-                                ✓ Đã nhớ (+0,25 đ)
-                              </button>
-                              <button
-                                disabled={!ready}
-                                aria-pressed={
-                                  saved.rubric[`${essay.id}:${i}`] === false
-                                }
-                                onClick={() =>
-                                  store({
-                                    rubric: {
-                                      ...saved.rubric,
-                                      [`${essay.id}:${i}`]: false,
-                                    },
-                                  })
-                                }
-                              >
-                                ✗ Quên
-                              </button>
-                            </div>
-                          </>
-                        )}
-                      </article>
-                    ))}
-                  </div>
-                )}
-                {reveal === 2 && essay.traps.length > 0 && (
-                  <aside className="recall-traps">
-                    <h3>(C) Bẫy mất điểm</h3>
-                    {essay.traps.map((trap, i) => (
-                      <Html key={i} value={trap.html} />
+                    {essays.map((item) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        aria-current={item.id === essay.id ? 'true' : undefined}
+                        onClick={() => {
+                          setEssayId(item.id)
+                          setReveal(0)
+                          setRunning(false)
+                        }}
+                      >
+                        {item.title}
+                        <small>
+                          {formatPoints(essayScore(item))} /{' '}
+                          {formatPoints(item.points)} đ
+                        </small>
+                      </button>
                     ))}
                   </aside>
-                )}
+
+                  <div className="recall-essay-main">
+                    <div className="recall-pager">
+                      <button
+                        type="button"
+                        onClick={() => selectEssayAt(currentEssayIdx - 1)}
+                      >
+                        ← Trước
+                      </button>
+                      <span className="recall-pager-counter">
+                        {currentEssayIdx + 1} / {essays.length}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => selectEssayAt(currentEssayIdx + 1)}
+                      >
+                        Sau →
+                      </button>
+                    </div>
+                    <p className="recall-badge">
+                      Ưu tiên {essay.priority} · {formatPoints(essay.points)} đ
+                    </p>
+                    <h3>{essay.title}</h3>
+                    <Html value={essay.promptHtml} />
+                    <div className="recall-toolbar">
+                      <span>Mục tiêu {essay.targetMinutes} phút</span>
+                      <span role="timer" aria-label="Đồng hồ mục tiêu">
+                        {String(Math.floor(seconds / 60)).padStart(2, '0')}:
+                        {String(seconds % 60).padStart(2, '0')}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (!running && !seconds)
+                            setSeconds(essay.targetMinutes * 60)
+                          setRunning(!running)
+                        }}
+                      >
+                        {running ? 'Tạm dừng' : 'Bắt đầu đồng hồ'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setRunning(false)
+                          setSeconds(essay.targetMinutes * 60)
+                        }}
+                      >
+                        Đặt lại
+                      </button>
+                    </div>
+                    <label>
+                      Nháp tự luận · tự lưu
+                      <textarea
+                        rows={7}
+                        disabled={!ready}
+                        value={saved.drafts[essay.id] ?? ''}
+                        onChange={(e) =>
+                          store({
+                            drafts: {
+                              ...saved.drafts,
+                              [essay.id]: e.target.value,
+                            },
+                          })
+                        }
+                        placeholder="Viết những gì bạn nhớ trước khi mở đáp án…"
+                      />
+                    </label>
+                    <div className="actions">
+                      <button
+                        type="button"
+                        className="primary"
+                        onClick={() => setReveal(Math.min(2, reveal + 1))}
+                      >
+                        {reveal === 0 ? 'Lật gợi ý khung' : 'Mở đáp án chuẩn'}
+                      </button>
+                      {reveal > 0 && (
+                        <button type="button" onClick={() => setReveal(0)}>
+                          Che đáp án
+                        </button>
+                      )}
+                    </div>
+                    <p>
+                      <strong>
+                        Điểm tự chấm: {formatPoints(essayScore(essay))} /{' '}
+                        {formatPoints(essay.points)} đ
+                      </strong>
+                    </p>
+                    {reveal > 0 && (
+                      <div className="recall-rubric">
+                        <h3>
+                          {reveal === 1
+                            ? 'Khung trả lời'
+                            : 'Đáp án chuẩn · tự chấm từng ý'}
+                        </h3>
+                        {essay.rubricItems.map((item, i) => (
+                          <article className="rubric-item" key={i}>
+                            <strong>
+                              {i + 1}. {item.lead}
+                            </strong>
+                            {reveal === 2 && (
+                              <>
+                                <Html value={item.bodyHtml} />
+                                <div className="actions">
+                                  <button
+                                    type="button"
+                                    className="btn-good"
+                                    disabled={!ready}
+                                    aria-pressed={
+                                      saved.rubric[`${essay.id}:${i}`] === true
+                                    }
+                                    onClick={() =>
+                                      store({
+                                        rubric: {
+                                          ...saved.rubric,
+                                          [`${essay.id}:${i}`]: true,
+                                        },
+                                      })
+                                    }
+                                  >
+                                    ✓ Đã nhớ (+0,25 đ)
+                                  </button>
+                                  <button
+                                    type="button"
+                                    className="btn-bad"
+                                    disabled={!ready}
+                                    aria-pressed={
+                                      saved.rubric[`${essay.id}:${i}`] === false
+                                    }
+                                    onClick={() =>
+                                      store({
+                                        rubric: {
+                                          ...saved.rubric,
+                                          [`${essay.id}:${i}`]: false,
+                                        },
+                                      })
+                                    }
+                                  >
+                                    ✗ Quên
+                                  </button>
+                                </div>
+                              </>
+                            )}
+                          </article>
+                        ))}
+                      </div>
+                    )}
+                    {reveal === 2 && essay.traps.length > 0 && (
+                      <aside className="recall-traps">
+                        <h3>(C) Bẫy mất điểm</h3>
+                        {essay.traps.map((trap, i) => (
+                          <Html key={i} value={trap.html} />
+                        ))}
+                      </aside>
+                    )}
+                  </div>
+                </div>
               </>
             ) : (
               <p>Chưa có câu trong bộ lọc này. Hãy chọn Tất cả để ôn tiếp.</p>
             )}
           </>
         )}
-        {mode === 1 && cloze && (
+
+        {mode === 1 && (
           <>
-            <label>
-              Chọn thẻ điền khuyết
-              <select
-                value={clozeIndex}
-                onChange={(e) => {
-                  setClozeIndex(Number(e.target.value))
-                  setClozeOpen(false)
-                  setTyped([])
-                  setChecked(false)
-                }}
-              >
-                {chapter.clozeCards.map((card, i) => (
-                  <option key={card.id} value={i}>
-                    {i + 1}. {card.lead}
+            <div className="cloze-card-jump">
+              <label>
+                Bộ lọc điền khuyết
+                <select
+                  value={clozeFilter}
+                  onChange={(e) => {
+                    setClozeFilter(
+                      e.target.value as 'all' | 'priority' | 'forgot',
+                    )
+                    setClozeIndex(0)
+                    resetClozeCardState()
+                  }}
+                >
+                  <option value="all">
+                    Tất cả ({chapter.clozeCards.length})
                   </option>
-                ))}
-              </select>
-            </label>
-            <h3>{cloze.lead}</h3>
-            <div className="cloze-prompt">
-              <Html value={cloze.promptHtml} />
-            </div>
-            <button
-              onClick={() => setClozeOpen(!clozeOpen)}
-              aria-expanded={clozeOpen}
-            >
-              Chạm để lật
-            </button>
-            {cloze.answers.map((answer, i) => (
-              <div key={i}>
+                  <option value="priority">Chỉ Ưu tiên 1</option>
+                  <option value="forgot">Chỉ thẻ đang Quên</option>
+                </select>
+              </label>
+              {filteredClozeCards.length > 0 && (
                 <label>
-                  Ô trống {i + 1}
-                  <input
-                    value={typed[i] ?? ''}
-                    onChange={(e) => {
-                      const next = [...typed]
-                      next[i] = e.target.value
-                      setTyped(next)
+                  Chọn nhanh thẻ điền khuyết
+                  <select
+                    value={safeClozeIndex}
+                    onChange={(e) => selectClozeCard(Number(e.target.value))}
+                  >
+                    {filteredClozeCards.map((card, i) => (
+                      <option key={card.id} value={i}>
+                        {i + 1}. {card.lead}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+            </div>
+
+            {cloze ? (
+              <>
+                <div className="recall-pager">
+                  <button
+                    type="button"
+                    onClick={() => selectClozeCard(safeClozeIndex - 1)}
+                  >
+                    ← Trước
+                  </button>
+                  <span className="recall-pager-counter">
+                    {safeClozeIndex + 1} / {filteredClozeCards.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => selectClozeCard(safeClozeIndex + 1)}
+                  >
+                    Sau →
+                  </button>
+                </div>
+
+                <p className="recall-badge">
+                  {cloze.topic} · Ưu tiên {cloze.priority}
+                </p>
+                <h3>{cloze.lead}</h3>
+
+                <div
+                  className="cloze-mode-row"
+                  role="group"
+                  aria-label="Chế độ điền khuyết"
+                >
+                  <button
+                    type="button"
+                    className="cloze-mode-btn"
+                    aria-pressed={clozeMode === 'tap'}
+                    onClick={() => {
+                      setClozeMode('tap')
                       setChecked(false)
                     }}
-                  />
-                </label>
-                {(checked || clozeOpen) && (
-                  <p>
-                    {checked &&
-                      (normalize(typed[i] ?? '') === normalize(answer)
-                        ? '✓ Khớp · '
-                        : 'Chưa khớp · ')}
-                    {answer}
-                  </p>
-                )}
-              </div>
-            ))}
-            <div className="actions">
-              <button onClick={() => setChecked(true)}>Gõ kiểm tra</button>
-              <button
-                disabled={!ready}
-                aria-pressed={saved.cloze[cloze.id] === true}
-                onClick={() =>
-                  store({ cloze: { ...saved.cloze, [cloze.id]: true } })
-                }
-              >
-                Nhớ
-              </button>
-              <button
-                disabled={!ready}
-                aria-pressed={saved.cloze[cloze.id] === false}
-                onClick={() =>
-                  store({ cloze: { ...saved.cloze, [cloze.id]: false } })
-                }
-              >
-                Quên
-              </button>
-            </div>
+                  >
+                    Chạm để lật
+                  </button>
+                  <button
+                    type="button"
+                    className="cloze-mode-btn"
+                    aria-pressed={clozeMode === 'type'}
+                    onClick={() => {
+                      setClozeMode('type')
+                      setChecked(false)
+                    }}
+                  >
+                    Gõ kiểm tra
+                  </button>
+                  {clozeMode === 'tap' ? (
+                    <button type="button" onClick={toggleAllClozeBlanks}>
+                      {allClozeRevealed ? 'Che tất cả ô' : 'Lật tất cả ô'}
+                    </button>
+                  ) : (
+                    <button
+                      type="button"
+                      className="primary"
+                      onClick={() => setChecked(true)}
+                    >
+                      Kiểm tra
+                    </button>
+                  )}
+                </div>
+
+                <div className="cloze-body">
+                  {clozeSegments.map((segment, segIdx) => {
+                    if (segment.kind === 'html') {
+                      return (
+                        <span
+                          key={`h-${segIdx}`}
+                          dangerouslySetInnerHTML={{ __html: segment.html }}
+                        />
+                      )
+                    }
+                    const blankIdx = segment.index
+                    const answer = cloze.answers[blankIdx] ?? ''
+                    const isRevealed = Boolean(revealedBlanks[blankIdx])
+                    const userValue = typed[blankIdx] ?? ''
+                    const isCorrect =
+                      checked &&
+                      normalizeClozeAnswer(userValue) ===
+                        normalizeClozeAnswer(answer)
+
+                    return (
+                      <Fragment key={`b-${cloze.id}-${blankIdx}`}>
+                        <span className="cloze-inline-slot">
+                          {clozeMode === 'tap' ? (
+                            <button
+                              type="button"
+                              className={`cloze-blank-btn${isRevealed ? ' is-revealed' : ''}`}
+                              aria-expanded={isRevealed}
+                              aria-label={`Lật đáp án ô ${blankIdx + 1}`}
+                              onClick={() =>
+                                setRevealedBlanks((prev) => ({
+                                  ...prev,
+                                  [blankIdx]: !prev[blankIdx],
+                                }))
+                              }
+                            >
+                              {isRevealed ? answer : '[ ____ ]'}
+                            </button>
+                          ) : (
+                            <>
+                              <input
+                                type="text"
+                                className={`cloze-inline-input${checked ? (isCorrect ? ' is-correct' : ' is-wrong') : ''}`}
+                                aria-label={`Ô trống ${blankIdx + 1}`}
+                                aria-invalid={checked ? !isCorrect : undefined}
+                                placeholder={`Ô ${blankIdx + 1}…`}
+                                size={Math.min(
+                                  26,
+                                  Math.max(10, answer.length + 2),
+                                )}
+                                value={userValue}
+                                onChange={(e) => {
+                                  const next = [...typed]
+                                  next[blankIdx] = e.target.value
+                                  setTyped(next)
+                                  setChecked(false)
+                                }}
+                                onKeyDown={(e) => {
+                                  if (e.key === 'Enter') {
+                                    e.preventDefault()
+                                    setChecked(true)
+                                  }
+                                }}
+                              />
+                              {checked && (
+                                <span
+                                  className={`cloze-inline-feedback ${isCorrect ? 'cloze-feedback-ok' : 'cloze-feedback-wrong'}`}
+                                  role="status"
+                                >
+                                  {isCorrect ? '✓' : `→ ${answer}`}
+                                </span>
+                              )}
+                            </>
+                          )}
+                        </span>
+                      </Fragment>
+                    )
+                  })}
+                </div>
+
+                <div className="cloze-rating-row">
+                  <button
+                    type="button"
+                    className="btn-good"
+                    disabled={!ready}
+                    aria-pressed={saved.cloze[cloze.id] === true}
+                    onClick={() =>
+                      store({ cloze: { ...saved.cloze, [cloze.id]: true } })
+                    }
+                  >
+                    ✓ Nhớ chắc
+                  </button>
+                  <button
+                    type="button"
+                    className="btn-bad"
+                    disabled={!ready}
+                    aria-pressed={saved.cloze[cloze.id] === false}
+                    onClick={() =>
+                      store({ cloze: { ...saved.cloze, [cloze.id]: false } })
+                    }
+                  >
+                    ✗ Còn quên
+                  </button>
+                  <span className="cloze-status-text" aria-live="polite">
+                    {saved.cloze[cloze.id] === true
+                      ? 'Đã nhớ'
+                      : saved.cloze[cloze.id] === false
+                        ? 'Còn quên'
+                        : 'Chưa tự chấm'}
+                  </span>
+                </div>
+              </>
+            ) : (
+              <p>Không có thẻ điền khuyết phù hợp bộ lọc này.</p>
+            )}
           </>
         )}
+
         {mode === 2 && (
           <>
             <label className="check-row">
@@ -401,64 +727,104 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
               />
               Chỉ câu sai
             </label>
-            <p>
+            <p className="cloze-status-text">
               Phím 1–4 chọn đáp án · ← / → chuyển câu (khi con trỏ ở ngoài ô
               nhập).
             </p>
             {question ? (
               <>
-                <h3>
-                  Câu {questions.indexOf(question) + 1} / {questions.length} ·{' '}
-                  {question.topic}
-                </h3>
-                <p>{question.question}</p>
-                <div className="recall-options">
-                  {question.options.map((option, i) => (
-                    <button
-                      key={i}
-                      disabled={!ready}
-                      aria-pressed={saved.mcq[question.id] === i}
-                      onClick={() =>
-                        store({ mcq: { ...saved.mcq, [question.id]: i } })
-                      }
-                    >
-                      {String.fromCharCode(65 + i)}. {option}
-                    </button>
-                  ))}
-                </div>
-                {saved.mcq[question.id] !== undefined && (
-                  <div className="recall-explanation" role="status">
-                    <strong>
-                      {saved.mcq[question.id] === question.correctIndex
-                        ? 'Đúng'
-                        : 'Sai'}{' '}
-                      · Đáp án {String.fromCharCode(65 + question.correctIndex)}
-                    </strong>
-                    <p>Giải thích slide 2026: {question.explanation}</p>
-                  </div>
-                )}
-                <div className="actions">
+                <div className="recall-pager">
                   <button
-                    disabled={mcqIndex === 0}
-                    onClick={() => setMcqIndex(Math.max(0, mcqIndex - 1))}
+                    type="button"
+                    disabled={safeMcqIndex === 0}
+                    onClick={() => setMcqIndex(Math.max(0, safeMcqIndex - 1))}
                   >
                     ← Câu trước
                   </button>
+                  <span className="recall-pager-counter">
+                    {safeMcqIndex + 1} / {questions.length}
+                  </span>
                   <button
-                    disabled={mcqIndex >= questions.length - 1}
+                    type="button"
+                    disabled={safeMcqIndex >= questions.length - 1}
                     onClick={() =>
-                      setMcqIndex(Math.min(questions.length - 1, mcqIndex + 1))
+                      setMcqIndex(
+                        Math.min(questions.length - 1, safeMcqIndex + 1),
+                      )
                     }
                   >
                     Câu tiếp →
                   </button>
                 </div>
+                <p className="recall-badge">
+                  {question.topic} · Ưu tiên {question.priority}
+                </p>
+                <h3>{question.question}</h3>
+                <div className="recall-options">
+                  {question.options.map((option, i) => {
+                    const chosen = saved.mcq[question.id]
+                    const answered = chosen !== undefined
+                    const optClass = answered
+                      ? i === question.correctIndex
+                        ? 'btn-good'
+                        : i === chosen
+                          ? 'btn-bad'
+                          : ''
+                      : ''
+                    return (
+                      <button
+                        key={i}
+                        type="button"
+                        className={optClass}
+                        disabled={!ready}
+                        aria-pressed={chosen === i}
+                        onClick={() =>
+                          store({ mcq: { ...saved.mcq, [question.id]: i } })
+                        }
+                      >
+                        {String.fromCharCode(65 + i)}. {option}
+                        {answered && i === question.correctIndex
+                          ? ' ✓'
+                          : answered && i === chosen
+                            ? ' ✗'
+                            : ''}
+                      </button>
+                    )
+                  })}
+                </div>
+                {saved.mcq[question.id] !== undefined && (
+                  <>
+                    <div className="recall-explanation" role="status">
+                      <strong>
+                        {saved.mcq[question.id] === question.correctIndex
+                          ? 'Đúng'
+                          : 'Sai'}{' '}
+                        · Đáp án{' '}
+                        {String.fromCharCode(65 + question.correctIndex)}
+                      </strong>
+                      <p>Giải thích slide 2026: {question.explanation}</p>
+                    </div>
+                    <div className="actions">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const nextMcq = { ...saved.mcq }
+                          delete nextMcq[question.id]
+                          store({ mcq: nextMcq })
+                        }}
+                      >
+                        Làm lại câu này
+                      </button>
+                    </div>
+                  </>
+                )}
               </>
             ) : (
               <p>Không có câu sai trong chương này.</p>
             )}
           </>
         )}
+
         {mode === 3 && (
           <>
             {table ? (
@@ -481,6 +847,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                 </label>
                 <div className="actions">
                   <button
+                    type="button"
                     onClick={() => {
                       setHidden(true)
                       setCells({})
@@ -489,6 +856,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                     Che toàn bộ ô giá trị
                   </button>
                   <button
+                    type="button"
                     onClick={() => {
                       setHidden(false)
                       setCells({})
@@ -525,6 +893,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                             ) : (
                               <td key={c}>
                                 <button
+                                  type="button"
                                   aria-label={`Hàng ${r + 1}, cột ${c + 1}: ${hidden !== !!cells[`${r}:${c}`] ? 'mở ô' : 'che ô'}`}
                                   onClick={() =>
                                     setCells({
@@ -534,7 +903,7 @@ export function ChapterView({ chapter }: { chapter: ActiveRecallChapter }) {
                                   }
                                 >
                                   {hidden !== !!cells[`${r}:${c}`] ? (
-                                    'Chạm để lật'
+                                    '[ ____ ]'
                                   ) : (
                                     <Html value={cell} />
                                   )}
