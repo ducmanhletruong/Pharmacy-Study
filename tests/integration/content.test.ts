@@ -208,7 +208,7 @@ test('bulk question approval only approves release-ready draft or verified quest
       ]),
     )
     const audit = await c.query(
-      "SELECT entity_id, details->>'status' status FROM audit_logs WHERE request_id=$1 AND action='content.transitioned'",
+      "SELECT entity_id, diff->>'status' status FROM audit_logs WHERE request_id=$1 AND action='content.transitioned'",
       [requestId],
     )
     expect(audit.rows).toEqual(

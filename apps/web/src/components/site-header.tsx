@@ -9,9 +9,14 @@ import { ThemeToggle } from './theme-toggle'
 export interface SiteHeaderProps {
   member: { name: string; role: 'admin' | 'learner' }
   canSignOut: boolean
+  onBrandClick?: () => void
 }
 
-export function SiteHeader({ member, canSignOut }: SiteHeaderProps) {
+export function SiteHeader({
+  member,
+  canSignOut,
+  onBrandClick,
+}: SiteHeaderProps) {
   const pathname = usePathname()
   const router = useRouter()
   const [busy, setBusy] = useState(false)
@@ -66,6 +71,7 @@ export function SiteHeader({ member, canSignOut }: SiteHeaderProps) {
         <Link
           className="brand"
           href="/"
+          onClick={onBrandClick}
           aria-label="Pharmacy Study — trang chủ"
         >
           <span className="brand-symbol">P</span>Pharmacy<span>Study</span>
@@ -75,6 +81,7 @@ export function SiteHeader({ member, canSignOut }: SiteHeaderProps) {
             <Link
               key={href}
               href={href!}
+              onClick={href === '/' ? onBrandClick : undefined}
               aria-current={
                 (href === '/' ? pathname === '/' : pathname.startsWith(href!))
                   ? 'page'
