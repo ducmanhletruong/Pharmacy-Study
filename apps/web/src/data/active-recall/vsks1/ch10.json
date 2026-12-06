@@ -1,0 +1,1668 @@
+{
+  "slug": "chuong-10",
+  "code": "ch10",
+  "title": "Chương 10: Đại cương về virus",
+  "subtitle": "Cấu trúc cơ bản/riêng, 5 giai đoạn nhân lên, 4 cơ chế VLDT, Phage, Hậu quả & Interferon — Trọng số 2,25 đ (9 ý × 0,25 đ)",
+  "sourceFile": ".local/ch10-2026/ch10_master.md",
+  "sourceSha256": "75b1b9b7f908a0f045756c5029f65fe450fc07f5131bdbcbcde019bd451c2f3c",
+  "examPoints": 2.25,
+  "targetMinutes": 13,
+  "essayCount": 8,
+  "totalRubricBadges": 72,
+  "essays": [
+    {
+      "id": "ch10-q01",
+      "number": 1,
+      "title": "CÂU 1(TỦ SỐ 1 — ĐÃ RA K70.5, K75.l1, K79): 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "priority": 1,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày đặc điểm của quá trình 5 giai đoạn nhân lên của virus trong tế bào chủ cảm thụ. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái quát sự nhân lên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái quát sự nhân lên:</strong> Virus không có quá trình trao đổi chất độc lập, sự nhân lên diễn ra bên trong tế bào chủ và mang tính chu kỳ; virus điều khiển bộ máy di truyền và trao đổi chất của tế bào chủ để tạo nhiều hạt virus mới (chu kỳ và số lượng hạt thay đổi tùy loại virus)."
+        },
+        {
+          "index": 2,
+          "lead": "Giai đoạn 1 – Sự hấp phụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 1 – Sự hấp phụ:</strong> Nhờ chuyển động tự nhiên tạo va chạm, virus gắn đặc hiệu vào thụ thể (receptor) trên bề mặt tế bào cảm thụ; chỉ xảy ra khi phân tử bám của virus và thụ thể tế bào hoàn toàn ăn khớp nhau (tốt nhất ở 37°C)."
+        },
+        {
+          "index": 3,
+          "lead": "Vị trí gắn trong hấp phụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vị trí gắn trong hấp phụ:</strong> Ở <strong>virus trần</strong>, vị trí gắn nằm trên bề mặt vỏ capsid; ở <strong>virus có vỏ bao ngoài</strong>, vị trí gắn là các gai glycoprotein bề mặt (spike)."
+        },
+        {
+          "index": 4,
+          "lead": "Giai đoạn 2 – Sự xâm nhập",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 2 – Sự xâm nhập:</strong><ul><li><strong>Virus có vỏ bao ngoài</strong> xâm nhập theo 2 cách: <em>dung hợp trực tiếp</em> (vỏ bao hòa với màng sinh chất, nucleocapsid vào bào tương) hoặc <em>nhập bào nhờ thụ thể (endocytosis)</em> (tạo endosome rồi phá vỡ/dung hợp vào tế bào chất).</li><li><strong>Virus trần</strong> xâm nhập bằng <em>nhập bào nhờ thụ thể</em>; riêng <strong>Phage</strong> xâm nhập bằng cơ chế <em>bơm AN</em> nhờ enzym lysozym tạo lỗ ở vách vi khuẩn.</li></ul>"
+        },
+        {
+          "index": 5,
+          "lead": "Giải phóng lõi (cởi áo)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giải phóng lõi (cởi áo):</strong> Sau khi vào trong tế bào, vỏ capsid bị phân hủy nhờ các enzym phân giải của tế bào chủ, giải phóng acid nucleic tự do để bắt đầu quá trình tổng hợp."
+        },
+        {
+          "index": 6,
+          "lead": "Giai đoạn 3 – Tổng hợp các thành phần cấu trúc (khái quát)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 3 – Tổng hợp các thành phần cấu trúc (khái quát):</strong> Là giai đoạn phức tạp nhất; AN của virus truyền thông tin điều khiển tế bào chủ thực hiện: phiên mã tạo mARN, dịch mã tổng hợp protein (enzym sớm, vỏ capsid, protein vỏ ngoài, KN bề mặt) và sao chép tạo AN mới."
+        },
+        {
+          "index": 7,
+          "lead": "Tổng hợp AN theo 4 nhóm bộ gen",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tổng hợp AN theo 4 nhóm bộ gen:</strong><ul><li><em>ADN 2 sợi:</em> <span class=\"formula-inline\">ADN → mARN → protein</span> và sao chép tạo ADN virus.</li><li><em>ARN (+):</em> ARN (+) đóng vai trò trực tiếp là mARN <span class=\"formula-inline\">→</span> protein và sao chép ARN (+) mới.</li><li><em>ARN (−):</em> <span class=\"formula-inline\">ARN (−) → ARN (+)/mARN → protein</span> và tổng hợp ARN (−) mới.</li><li><em>Retrovirus (2 sợi ARN + RT):</em> <span class=\"formula-inline\">ARN → (<em>RT</em>) ADN trung gian → tích hợp ADN TB chủ → mARN → protein và ARN virus</span>.</li></ul>"
+        },
+        {
+          "index": 8,
+          "lead": "Giai đoạn 4 – Lắp ráp tạo hạt virus mới",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 4 – Lắp ráp tạo hạt virus mới:</strong> Khi capsid và AN được tổng hợp đầy đủ, capsid bọc lấy AN tạo hạt virus hoàn chỉnh (virion); quá trình có thể tạo <strong>hạt virus không hoàn chỉnh</strong> (chỉ có vỏ capsid, thiếu lõi AN — không gây nhiễm nhưng vẫn mang tính kháng nguyên đặc hiệu)."
+        },
+        {
+          "index": 9,
+          "lead": "Giai đoạn 5 – Giải phóng hạt virus mới",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 5 – Giải phóng hạt virus mới:</strong> Xảy ra theo <strong>3 cơ chế</strong>: (i) <strong>Nảy chồi</strong> qua các vị trí đặc hiệu của màng tế bào chủ (thường ở virus có vỏ bao ngoài, VD: cúm A); (ii) <strong>Xuất bào</strong> (bóng màng bào quan bọc virus hòa với màng sinh chất bài xuất ra ngoài); (iii) <strong>Phá hủy (ly giải) màng tế bào chủ</strong> để thoát ồ ạt ra ngoài (thường ở virus trần)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên nêu <strong>Xuất bào</strong> ở giai đoạn 5 (do học theo bản <code>Ch10_van_tat_K79</code> chỉ có 2 cách)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên <strong>cởi áo / giải phóng lõi</strong> trong giai đoạn 2, hoặc quên nêu <strong>hạt virus không hoàn chỉnh</strong> ở giai đoạn 4."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên trình bày tóm tắt <strong>4 cơ chế tổng hợp AN</strong> ở giai đoạn 3 (do bị thiếu trong PDF 2026)."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q02",
+      "number": 2,
+      "title": "CÂU 2(TỦ SỐ 2 — DỰ ĐOÁN K80): CẤU TRÚC CƠ BẢN, CẤU TRÚC RIÊNG & Ý NGHĨA CHỨC NĂNG",
+      "priority": 1,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày đặc điểm và chức năng của các thành phần cấu trúc cơ bản và cấu trúc riêng của virus. Cho ví dụ minh họa. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Phân loại chung",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại chung:</strong> Hạt virus hoàn chỉnh (virion) chưa có cấu trúc tế bào, gồm 2 nhóm thành phần: <strong>cấu trúc cơ bản</strong> (có ở mọi virus: acid nucleic và vỏ capsid, hợp thành nucleocapsid) và <strong>cấu trúc riêng</strong> (chỉ có ở một số virus: vỏ bao ngoài và enzym)."
+        },
+        {
+          "index": 2,
+          "lead": "Cấu trúc cơ bản – Đặc điểm Acid nucleic (AN)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu trúc cơ bản – Đặc điểm Acid nucleic (AN):</strong> Mỗi virus chỉ chứa 1 loại AN là ADN (sợi đơn hoặc sợi kép) hoặc ARN (chủ yếu sợi đơn dương [+] hoặc âm [−], có thể sợi kép như Rotavirus); chiếm khoảng 1–2% trọng lượng hạt virus (theo bài giảng, thực tế thay đổi theo loài)."
+        },
+        {
+          "index": 3,
+          "lead": "Chức năng của Acid nucleic",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chức năng của Acid nucleic:</strong> (i) Mang mật mã di truyền đặc trưng cho từng virus; (ii) Quyết định khả năng gây nhiễm trùng với tế bào; (iii) Quyết định chu kỳ nhân lên trong tế bào cảm thụ; (iv) Mang tính kháng nguyên đặc hiệu virus (theo slide)."
+        },
+        {
+          "index": 4,
+          "lead": "Cấu trúc cơ bản – Đặc điểm Vỏ Capsid",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu trúc cơ bản – Đặc điểm Vỏ Capsid:</strong> Là lớp vỏ bao quanh AN, bản chất là protein (có protein N trong nucleocapsid); cấu tạo từ nhiều đơn vị <strong>capsomer</strong> sắp xếp theo kiểu đối xứng đặc trưng: <strong>đối xứng khối</strong> (Adenovirus, Dengue), <strong>đối xứng xoắn</strong> (Cúm A, TMV) hoặc <strong>đối xứng phức hợp</strong> (Phage T4)."
+        },
+        {
+          "index": 5,
+          "lead": "Chức năng của Vỏ Capsid",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chức năng của Vỏ Capsid:</strong> (i) Bảo vệ AN; (ii) Giúp virus bám vào tế bào cảm thụ đối với virus trần; (iii) Mang tính kháng nguyên đặc hiệu kích thích sinh kháng thể; (iv) Giữ hình thái và kích thước hạt virus ổn định."
+        },
+        {
+          "index": 6,
+          "lead": "Cấu trúc riêng – Đặc điểm Vỏ bao ngoài (Envelope)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu trúc riêng – Đặc điểm Vỏ bao ngoài (Envelope):</strong> Phủ bên ngoài lớp capsid ở một số virus; bản chất là <strong>lipoprotein, glycoprotein</strong> (màng lipid kép có nguồn gốc từ màng tế bào chủ gắn thêm protein virus), trên bề mặt có các <strong>gai nhú (spike)</strong>."
+        },
+        {
+          "index": 7,
+          "lead": "Chức năng của Vỏ bao ngoài & Ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chức năng của Vỏ bao ngoài &amp; Ví dụ:</strong> Tham gia hấp phụ lên tế bào chủ (nhờ gai glycoprotein), tham gia lắp ráp và giải phóng virus, ổn định hình dạng–kích thước, và mang kháng nguyên bề mặt. <em>Ví dụ:</em> Coronavirus có protein S (bám), E (lắp ráp/giải phóng), M (ổn định màng); Cúm A có HA, NA; HIV có gp120, gp41."
+        },
+        {
+          "index": 8,
+          "lead": "Cấu trúc riêng – Đặc điểm và ví dụ Enzym",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu trúc riêng – Đặc điểm và ví dụ Enzym:</strong> Virus không có enzym hô hấp/chuyển hóa nhưng một số virus mang enzym cấu trúc chuyên biệt trong virion: <strong>Neuraminidase</strong> (virus cúm), <strong>ADN polymerase</strong> (tổng hợp ADN), <strong>ARN polymerase</strong> (tổng hợp ARN), <strong>Reverse transcriptase – RT</strong> (sao chép ngược ở HIV; ngoài ra HIV còn có Integrase, Protease)."
+        },
+        {
+          "index": 9,
+          "lead": "Chức năng của Enzym & Ý nghĩa chung",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chức năng của Enzym &amp; Ý nghĩa chung:</strong> Mỗi enzym thực hiện một chức năng riêng trong chu kỳ nhân lên (và là đích tác động quan trọng của thuốc kháng virus như AZT ức chế RT, Tamiflu ức chế NA), đồng thời mang tính kháng nguyên đặc hiệu của virus."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Gộp lẫn vỏ bao ngoài (envelope) vào cấu trúc cơ bản (sai — virus trần không có envelope)."
+        },
+        {
+          "kind": "trap",
+          "html": "Ghi protein S, E, M như thành phần bắt buộc của <em>mọi</em> virus có vỏ bao mà không nói rõ là ví dụ của Coronavirus."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên nêu chức năng <em>\"giúp bám vào TB cảm thụ (nếu là virus trần)\"</em> của capsid."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q03",
+      "number": 3,
+      "title": "CÂU 3(TỦ SỐ 2 — DỰ ĐOÁN K80): HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "priority": 1,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Nêu các hậu quả của quá trình virus nhân lên trong tế bào chủ và trình bày cơ chế, tính chất, vai trò của Interferon. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Hủy hoại tế bào (hiệu ứng gây bệnh tế bào – CPE)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hủy hoại tế bào (hiệu ứng gây bệnh tế bào – CPE):</strong> Virus nhân lên làm đình trệ chuyển hóa, biến đổi hình thái, ly giải và gây chết tế bào chủ; đây là hậu quả thường gặp nhất dẫn đến tổn thương mô và triệu chứng lâm sàng cấp tính."
+        },
+        {
+          "index": 2,
+          "lead": "Tạo hạt vùi (tiểu thể) & Tạo hạt virus không hoàn chỉnh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tạo hạt vùi (tiểu thể) &amp; Tạo hạt virus không hoàn chỉnh:</strong> Sự tích tụ hạt/thành phần virus tạo các tiểu thể trong nhân hoặc bào tương có giá trị chẩn đoán (VD: tiểu thể Negri của virus Dại); lắp ráp lỗi tạo hạt virus không hoàn chỉnh (chỉ có capsid, không lõi AN — không gây nhiễm nhưng có tính KN)."
+        },
+        {
+          "index": 3,
+          "lead": "Tạo tế bào khổng lồ đa nhân (hợp bào)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tạo tế bào khổng lồ đa nhân (hợp bào):</strong> Một số virus có vỏ bao ngoài gây hòa màng nhiều tế bào lân cận thành hợp bào đa nhân (VD: Sởi, RSV, HIV), giúp virus lan truyền trực tiếp giữa các tế bào mà tránh kháng thể dịch thể."
+        },
+        {
+          "index": 4,
+          "lead": "Sai lạc nhiễm sắc thể (NST) của tế bào chủ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Sai lạc nhiễm sắc thể (NST) của tế bào chủ:</strong> Gây đứt gãy, phân mảnh, đảo đoạn NST; liên quan đến <strong>dị tật bẩm sinh, thai chết lưu</strong> (khi mẹ nhiễm virus như Rubella, CMV trong thai kỳ — lưu ý thực tế là hậu quả cấp cơ thể do nhiều cơ chế phối hợp) và <strong>sinh khối u</strong>."
+        },
+        {
+          "index": 5,
+          "lead": "Tích hợp AN virus vào ADN tế bào chủ (biến đổi kiểu hình & ung thư)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tích hợp AN virus vào ADN tế bào chủ (biến đổi kiểu hình &amp; ung thư):</strong> Gây <strong>chuyển thể tế bào dẫn tới khối u, ung thư</strong> (VD: HPV, HBV), <strong>thay đổi tính kháng nguyên bề mặt</strong> và thay đổi một số tính chất sinh học của tế bào chủ."
+        },
+        {
+          "index": 6,
+          "lead": "Trạng thái tiềm tan và nhiễm trùng dai dẳng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Trạng thái tiềm tan và nhiễm trùng dai dẳng:</strong> Trong hệ vi khuẩn – phage ôn hòa, ADN phage tích hợp (prophage) biến vi khuẩn thành <strong>tế bào tiềm tan</strong> (có khả năng ly giải khi cảm ứng); ở virus động vật/người gây các thể <strong>nhiễm trùng tiềm tàng</strong> (HSV, VZV), <strong>mạn tính</strong> (HBV, HCV) hoặc <strong>nhiễm trùng chậm</strong> (HIV)."
+        },
+        {
+          "index": 7,
+          "lead": "Kích thích sản xuất Interferon (IFN) – Khái niệm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kích thích sản xuất Interferon (IFN) – Khái niệm:</strong> Là đáp ứng phòng vệ của vật chủ; khi bị virus xâm nhiễm, tế bào chủ tổng hợp và tiết ra Interferon (bản chất glycoprotein/cytokine gồm IFN-α, IFN-β, IFN-γ)."
+        },
+        {
+          "index": 8,
+          "lead": "Cơ chế tác động của Interferon",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế tác động của Interferon:</strong> IFN <strong>không diệt trực tiếp virus</strong>; IFN được tiết ra gắn lên thụ thể của các <strong>tế bào lân cận chưa nhiễm</strong>, cảm ứng các tế bào này tổng hợp các <strong>protein/enzym kháng virus</strong> giúp ức chế dịch mã mARN và ngăn cản sự nhân lên của virus."
+        },
+        {
+          "index": 9,
+          "lead": "Tính chất & Vai trò của Interferon",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tính chất &amp; Vai trò của Interferon:</strong> (i) <strong>Đặc hiệu loài</strong> (IFN loài nào bảo vệ tế bào loài đó); (ii) <strong>Không đặc hiệu virus</strong> (ức chế được nhiều loại virus khác nhau); (iii) <strong>Tác dụng sớm</strong> (hàng rào miễn dịch tự nhiên đầu tiên); (iv) Ứng dụng <strong>điều trị lâm sàng</strong> một số bệnh virus (viêm gan B, C mạn…) và ung thư."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Viết sai rằng <em>\"Interferon tiêu diệt trực tiếp hạt virus\"</em> hoặc gọi protein do IFN cảm ứng là <em>\"protein độc\"</em> (theo bản K79 cũ)."
+        },
+        {
+          "kind": "trap",
+          "html": "Dùng cụm <em>\"tế bào tiềm tan\"</em> bừa bãi cho tế bào người mà không phân biệt với hệ vi khuẩn – prophage."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn tính chất IFN thành \"đặc hiệu virus, không đặc hiệu loài\" (đúng là ngược lại: <strong>đặc hiệu loài, không đặc hiệu virus</strong>)."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q04",
+      "number": 4,
+      "title": "CÂU 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "priority": 2,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày và phân biệt 4 cơ chế tổng hợp vật liệu di truyền (acid nucleic) trong giai đoạn sinh tổng hợp của virus. Cho ví dụ minh họa cho mỗi nhóm. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguyên tắc chung của giai đoạn tổng hợp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc chung của giai đoạn tổng hợp:</strong> Sau khi cởi áo, AN của virus truyền thông tin điều khiển bộ máy tế bào chủ thực hiện hai nhiệm vụ song song nhưng khác nhau: (i) tạo <strong>mARN</strong> để dịch mã tổng hợp protein virus và (ii) <strong>sao chép AN</strong> tạo bộ gen mới cho thế hệ virion con; con đường thực hiện phụ thuộc vào bản chất bộ gen gốc."
+        },
+        {
+          "index": 2,
+          "lead": "Nhóm 1 – Virus ADN 2 sợi (sơ đồ & cơ chế)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhóm 1 – Virus ADN 2 sợi (sơ đồ &amp; cơ chế):</strong> ADN virus phiên mã tạo mARN (<span class=\"formula-inline\">ADN → mARN → các loại protein virus</span>); đồng thời ADN gốc được sao chép trực tiếp tạo các phân tử ADN bộ gen mới."
+        },
+        {
+          "index": 3,
+          "lead": "Đặc điểm & Ví dụ nhóm ADN 2 sợi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm &amp; Ví dụ nhóm ADN 2 sợi:</strong> Thường nhân lên trong nhân tế bào chủ (trừ Poxvirus), có thể sử dụng enzym phiên mã/sao chép của tế bào chủ hoặc ADN polymerase của virus. <em>Ví dụ:</em> Adenovirus, Herpesvirus, Phage T4."
+        },
+        {
+          "index": 4,
+          "lead": "Nhóm 2 – Virus ARN sợi dương (+) (sơ đồ & cơ chế)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhóm 2 – Virus ARN sợi dương (+) (sơ đồ &amp; cơ chế):</strong> Bản thân <strong>ARN (+) đóng vai trò trực tiếp như một phân tử mARN</strong> nên đi vào ribosome tế bào chủ dịch mã ngay ra các loại protein (gồm cả enzym ARN polymerase phụ thuộc ARN của virus)."
+        },
+        {
+          "index": 5,
+          "lead": "Sao chép bộ gen & Ví dụ nhóm ARN (+)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Sao chép bộ gen &amp; Ví dụ nhóm ARN (+):</strong> Từ mạch ARN (+) gốc, enzym tổng hợp mạch ARN (−) trung gian rồi dùng mạch âm này làm khuôn sao chép ra nhiều bản <strong>ARN (+) mới</strong>. <em>Ví dụ:</em> Virus Dengue, Viêm não Nhật Bản B, Coronavirus."
+        },
+        {
+          "index": 6,
+          "lead": "Nhóm 3 – Virus ARN sợi âm (−) (sơ đồ & cơ chế)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhóm 3 – Virus ARN sợi âm (−) (sơ đồ &amp; cơ chế):</strong> Mạch ARN (−) không thể dịch mã trực tiếp; virus <strong>bắt buộc phải mang sẵn enzym ARN polymerase</strong> trong hạt virion để phiên mã <span class=\"formula-inline\">ARN (−) → ARN (+) [mARN] → dịch mã tạo các loại protein</span>."
+        },
+        {
+          "index": 7,
+          "lead": "Sao chép bộ gen & Ví dụ nhóm ARN (−)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Sao chép bộ gen &amp; Ví dụ nhóm ARN (−):</strong> Mạch ARN (+) được tổng hợp cũng đóng vai trò khuôn để sao chép ngược lại tạo các sợi <strong>ARN (−) bộ gen mới</strong>. <em>Ví dụ:</em> Virus Cúm A (có 8 đoạn ARN âm, nhân lên ARN trong nhân TB), Sởi, Dại."
+        },
+        {
+          "index": 8,
+          "lead": "Nhóm 4 – Virus có 2 sợi ARN + enzym sao chép ngược RT (Retrovirus)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhóm 4 – Virus có 2 sợi ARN + enzym sao chép ngược RT (Retrovirus):</strong> Nhờ <strong>Reverse transcriptase (RT)</strong> mang sẵn trong virion, virus sao mã ngược <span class=\"formula-inline\">ARN → (<em>RT</em>) ADN trung gian</span>, sau đó ADN này tích hợp vào ADN/NST tế bào chủ nhờ <strong>Integrase</strong> tạo dạng <strong>provirus</strong>."
+        },
+        {
+          "index": 9,
+          "lead": "Biểu hiện gen, sao chép & Ví dụ Retrovirus",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Biểu hiện gen, sao chép &amp; Ví dụ Retrovirus:</strong> Từ ADN provirus tích hợp, bộ máy tế bào chủ phiên mã tạo <strong>mARN</strong> (dịch mã tạo polyprotein rồi cắt bằng <strong>protease</strong> thành protein cấu trúc) và tạo <strong>ARN bộ gen mới</strong> cho hạt virus con. <em>Ví dụ:</em> <strong>HIV</strong> (đích của thuốc ức chế RT như AZT, ức chế Integrase, ức chế Protease)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Hiểu sai mũi tên rút gọn ở Slide 19 (<code>ADN -&gt; mARN -&gt; protein và ADN virus</code>) rằng ADN mới được tạo ra <em>từ mARN</em> (sai — ở virus ADN, ADN mới được tạo bằng sao chép trực tiếp từ ADN gốc)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn <strong>2 bản sao ARN sợi đơn</strong> của HIV với <strong>ARN sợi kép</strong> của Rotavirus."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên giải thích lý do <strong>virus ARN (−) bắt buộc mang sẵn ARN polymerase</strong> còn virus ARN (+) thì không cần mang sẵn."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q05",
+      "number": 5,
+      "title": "CÂU 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE (SINH TAN VS TIỀM TAN)",
+      "priority": 2,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày định nghĩa, cấu trúc, quá trình xâm nhập, hai chu kỳ nhân lên (phage độc và phage ôn hòa) và ứng dụng của thực khuẩn thể (Bacteriophage). <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Định nghĩa Bacteriophage (Phage)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Định nghĩa Bacteriophage (Phage):</strong> Là virus có <strong>tế bào cảm thụ là vi khuẩn</strong> (chỉ có khả năng ký sinh và gây nhiễm/gây bệnh cho vi khuẩn); mỗi loại phage có tính đặc hiệu cao, thường chỉ gắn vào một loại/chủng vi khuẩn nhất định."
+        },
+        {
+          "index": 2,
+          "lead": "Cấu trúc điển hình (Phage T4)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu trúc điển hình (Phage T4):</strong> Có cấu trúc đối xứng phức hợp gồm 3 phần: (i) <strong>Đầu</strong> hình khối đa diện, bên trong chứa lõi <strong>ADN</strong>; (ii) <strong>Đuôi</strong> cấu trúc dạng xoắn gồm 2 ống lồng vào nhau (<strong>ống bên trong cứng</strong>, <strong>ống bên ngoài xoắn</strong> có khả năng co rút); (iii) <strong>Lông đuôi (sợi đuôi)</strong> giúp bám cố định vào vi khuẩn."
+        },
+        {
+          "index": 3,
+          "lead": "Quá trình xâm nhập – Hấp phụ và phá vách",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Quá trình xâm nhập – Hấp phụ và phá vách:</strong> Phage cố định vào vách tế bào vi khuẩn bằng các sợi lông đuôi; sau khi bám, phage dùng <strong>enzym lysozym</strong> ở đầu ống đuôi phá hủy vách/màng tế bào tạo lỗ thủng cục bộ."
+        },
+        {
+          "index": 4,
+          "lead": "Quá trình xâm nhập – Bơm AN",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Quá trình xâm nhập – Bơm AN:</strong> Bao đuôi ngoài co lại đẩy <strong>ống cứng</strong> xuyên qua lỗ thủng vào bào tương vi khuẩn, <strong>bơm ADN</strong> của phage vào bên trong tế bào; toàn bộ <strong>vỏ protein (capsid)</strong> của phage ở bên ngoài tự tiêu đi."
+        },
+        {
+          "index": 5,
+          "lead": "Phage độc – Chu kỳ sinh tan (ly giải)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phage độc – Chu kỳ sinh tan (ly giải):</strong> Sau khi ADN phage xâm nhập, phage điều khiển bộ máy vi khuẩn tổng hợp nhanh chóng các thành phần cấu trúc (ADN, vỏ đầu, đuôi) và lắp ráp tạo nhiều phage hoàn chỉnh mới."
+        },
+        {
+          "index": 6,
+          "lead": "Kết thúc chu kỳ sinh tan",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kết thúc chu kỳ sinh tan:</strong> Các phage mới được giải phóng ra ngoài bằng cách <strong>phá vỡ (ly giải) tế bào vi khuẩn</strong>, làm vi khuẩn chết và phage tiếp tục xâm nhiễm các vi khuẩn khác."
+        },
+        {
+          "index": 7,
+          "lead": "Phage ôn hòa – Chu kỳ tiềm tan (lysogenic)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phage ôn hòa – Chu kỳ tiềm tan (lysogenic):</strong> Sau khi xâm nhập, ADN của phage <strong>gắn (tích hợp) vào ADN/NST của vi khuẩn</strong> (gọi là <strong>prophage</strong>), tồn tại và phân chia đồng bộ cùng vi khuẩn qua các thế hệ mà <strong>không nhân lên độc lập và không ly giải tế bào</strong>."
+        },
+        {
+          "index": 8,
+          "lead": "Tế bào tiềm tan & Hiện tượng cảm ứng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tế bào tiềm tan &amp; Hiện tượng cảm ứng:</strong> Vi khuẩn mang phage ôn hòa (prophage) gọi là <strong>tế bào tiềm tan (tế bào sinh dung giải)</strong>; khi gặp điều kiện thuận lợi hoặc tác nhân cảm ứng (tia UV, hóa chất…), prophage có thể tách ra và <strong>chuyển sang chu kỳ ly giải</strong> (tác động như phage độc), nhân lên và phá vỡ vi khuẩn."
+        },
+        {
+          "index": 9,
+          "lead": "3 ứng dụng chính của Phage",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>3 ứng dụng chính của Phage:</strong> (i) <strong>Chẩn đoán và phân loại vi khuẩn</strong> (định týp phage nhờ tính đặc hiệu cao); (ii) <strong>Nghiên cứu di truyền vi khuẩn và hiện tượng tải nạp</strong> (vận chuyển gen giữa các vi khuẩn); (iii) <strong>Phòng và điều trị bệnh nhiễm khuẩn</strong> (liệu pháp phage)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Viết nhầm <strong><code>lysosome</code></strong> (bào quan tiêu thể của tế bào nhân thực) thay vì <strong><code>lysozym</code></strong> (enzym thủy phân peptidoglycan vách vi khuẩn) do lỗi trượt chữ trong Slide 20 (2026) và Slide 24 (PPT)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết nhầm <code>protophage</code> (lỗi đánh máy của K79) thay vì <strong><code>prophage</code></strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên mục <strong>Ứng dụng của Phage</strong> (vì bị cắt mất trong PDF 2026)."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q06",
+      "number": 6,
+      "title": "CÂU 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VIRUS",
+      "priority": 2,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày định nghĩa virus, 4 đặc điểm cơ bản phân biệt virus với vi khuẩn, lý do virus phải ký sinh nội bào bắt buộc, cùng đặc điểm kích thước và hình thể của virus. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Định nghĩa virus",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Định nghĩa virus:</strong> Virus là nhóm vi sinh vật <strong>chưa có cấu trúc tế bào</strong> (phát hiện năm 1892, quan sát bằng KHVĐT năm 1940), là một đơn vị sinh học nhỏ bé có khả năng biểu hiện các tính chất cơ bản của sự sống: gây nhiễm tế bào chủ và duy trì nòi giống ổn định qua các thế hệ trong tế bào cảm thụ thích hợp. Hạt virus hoàn chỉnh gọi là <strong>virion</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Đặc điểm phân biệt 1 (Cấu tạo)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm phân biệt 1 (Cấu tạo):</strong> Virus <strong>chưa có cấu trúc tế bào</strong> (phi tế bào, không có nhân, màng tế bào, ribosome, không có sinh trưởng cá thể), trong khi vi khuẩn là sinh vật đơn bào nhân sơ có đầy đủ cấu tạo tế bào."
+        },
+        {
+          "index": 3,
+          "lead": "Đặc điểm phân biệt 2 (Vật liệu di truyền)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm phân biệt 2 (Vật liệu di truyền):</strong> Virus <strong>chỉ chứa 1 loại acid nucleic</strong> là ADN <em>hoặc</em> ARN (không bao giờ có đồng thời cả hai trong cùng virion), trong khi vi khuẩn chứa cả ADN và ARN."
+        },
+        {
+          "index": 4,
+          "lead": "Đặc điểm phân biệt 3 (Phương thức sinh sản)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm phân biệt 3 (Phương thức sinh sản):</strong> Virus <strong>sinh sản bằng cách sao chép từ vật liệu di truyền</strong> (tổng hợp riêng từng thành phần rồi lắp ráp tăng theo cấp số nhân), khác với vi khuẩn sinh sản bằng cách phân đôi tế bào."
+        },
+        {
+          "index": 5,
+          "lead": "Đặc điểm phân biệt 4 (Tính nhạy cảm kháng sinh)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm phân biệt 4 (Tính nhạy cảm kháng sinh):</strong> Virus <strong>không nhạy cảm với các kháng sinh kháng khuẩn thông thường</strong> (do không có vách peptidoglycan, ribosome 70S hay con đường chuyển hóa đích của kháng sinh), trong khi vi khuẩn nhạy cảm với kháng sinh."
+        },
+        {
+          "index": 6,
+          "lead": "Giải thích tính ký sinh nội bào bắt buộc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giải thích tính ký sinh nội bào bắt buộc:</strong> Do cấu trúc quá đơn giản, <strong>không có hoặc thiếu các enzym hô hấp và chuyển hóa</strong> (và thiếu bộ máy dịch mã/ribosome), virus không thể tự tạo năng lượng hay tổng hợp protein ngoài tế bào nên bắt buộc phải ký sinh trong tế bào sống (không nuôi cấy được trên môi trường dinh dưỡng nhân tạo như vi khuẩn)."
+        },
+        {
+          "index": 7,
+          "lead": "Đặc điểm kích thước",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm kích thước:</strong> Rất nhỏ bé, điển hình khoảng <strong>20–300 nm</strong> (đo bằng đơn vị <strong>nanomet</strong>), lọt qua được nến lọc vi khuẩn; <strong>không quan sát được bằng kính hiển vi quang học thông thường</strong>, phải quan sát bằng <strong>kính hiển vi điện tử</strong>."
+        },
+        {
+          "index": 8,
+          "lead": "Các dạng hình thể chính của virus",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các dạng hình thể chính của virus:</strong> Hình thể rất đa dạng, gồm 4 dạng cơ bản: <strong>hình cầu</strong>, <strong>hình khối (đa diện)</strong>, <strong>hình sợi</strong>, <strong>hình que</strong> (và dạng tổ hợp phức tạp)."
+        },
+        {
+          "index": 9,
+          "lead": "Ví dụ minh họa hình thể",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ví dụ minh họa hình thể:</strong> Hình cầu (Virus cúm A 80–120 nm, HIV ~100 nm, Dengue 35–50 nm); hình khối (Reovirus, Adenovirus); hình que/sợi (virus khảm thuốc lá TMV, Ebola); tổ hợp phức tạp (Bacteriophage T4)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Ghi nhầm <em>\"virus không có bất kỳ enzym nào\"</em> (sai — virus <strong>thiếu enzym hô hấp và chuyển hóa</strong>, nhưng một số virus vẫn mang <strong>enzym cấu trúc</strong> phục vụ nhân lên như RT, ARN polymerase, Neuraminidase)."
+        },
+        {
+          "kind": "trap",
+          "html": "Ghi nhầm đơn vị đo kích thước virus là micromet (<span class=\"formula-inline\">µm</span> — đó là đơn vị của vi khuẩn; virus đo bằng <strong>nanomet – nm</strong>)."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q07",
+      "number": 7,
+      "title": "CÂU 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "priority": 2,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Trình bày các phương pháp chẩn đoán vi sinh vật học đối với virus (nguyên tắc, phân loại theo đích phát hiện, ưu điểm và nhược điểm) và lấy ví dụ minh họa. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Phân loại chung & Nguyên tắc chọn đích",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại chung &amp; Nguyên tắc chọn đích:</strong> Chẩn đoán virus gồm 2 nhóm lớn theo bài giảng (<strong>chẩn đoán trực tiếp</strong> và <strong>chẩn đoán bằng kỹ thuật miễn dịch</strong>); khi phiên giải cần phân biệt rõ đích phát hiện: tìm <em>virus/gen/kháng nguyên</em> (khẳng định trực tiếp có virus) khác với tìm <em>kháng thể</em> (bằng chứng gián tiếp về đáp ứng miễn dịch)."
+        },
+        {
+          "index": 2,
+          "lead": "Chẩn đoán trực tiếp – Phát hiện gen đặc hiệu (PCR / RT-PCR)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán trực tiếp – Phát hiện gen đặc hiệu (PCR / RT-PCR):</strong> Khuếch đại trình tự ADN đặc hiệu của virus (với virus ARN dùng RT-PCR phiên mã ngược thành ADN rồi khuếch đại). <em>Ưu:</em> rất nhạy, rất đặc hiệu, nhanh (VD: RT-PCR Dengue cho kết quả sau ~6h, phát hiện ngay ngày đầu sốt). <em>Nhược:</em> chi phí cao, yêu cầu thiết bị hiện đại, dễ nhiễm chéo."
+        },
+        {
+          "index": 3,
+          "lead": "Chẩn đoán trực tiếp – Quan sát hình thái (KHVĐT)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán trực tiếp – Quan sát hình thái (KHVĐT):</strong> Dùng <strong>kính hiển vi điện tử</strong> quan sát trực tiếp hình dạng, kích thước hạt virus trong bệnh phẩm. <em>Ưu:</em> nhận diện trực tiếp không cần biết trước virus. <em>Nhược:</em> thiết bị rất đắt, độ nhạy thấp (cần tải lượng virus cao), ít áp dụng thường quy."
+        },
+        {
+          "index": 4,
+          "lead": "Chẩn đoán trực tiếp – Nuôi cấy phân lập virus",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán trực tiếp – Nuôi cấy phân lập virus:</strong> Phải nuôi cấy trên hệ tế bào sống cảm thụ gồm 3 hệ: (i) <strong>dòng tế bào tiên phát</strong> (thận khỉ, bào thai gà…) hoặc <strong>tế bào thường trực</strong> (Vero, C6/36, HeLa CD4); (ii) <strong>phôi thai gà</strong>; (iii) <strong>động vật thí nghiệm</strong> (chuột nhắt trắng 1–3 ngày tuổi, muỗi…)."
+        },
+        {
+          "index": 5,
+          "lead": "Định danh & Ưu/nhược điểm của phân lập",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Định danh &amp; Ưu/nhược điểm của phân lập:</strong> Sau khi nuôi cấy tăng sinh, bắt buộc <strong>xác định (định danh) virus bằng kỹ thuật miễn dịch với kháng thể mẫu</strong>. <em>Ưu:</em> tiêu chuẩn vàng khẳng định virus sống, thu được chủng virus. <em>Nhược:</em> chậm, phức tạp, tốn kém, đòi hỏi an toàn sinh học cao."
+        },
+        {
+          "index": 6,
+          "lead": "Chẩn đoán miễn dịch – Nguyên lý & Kỹ thuật đặc hiệu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán miễn dịch – Nguyên lý &amp; Kỹ thuật đặc hiệu:</strong> Dựa trên phản ứng gắn đặc hiệu <span class=\"formula-inline\">KN + KT → KN–KT</span>; sử dụng các kỹ thuật như <strong>ELISA</strong>, <strong>miễn dịch huỳnh quang (IF)</strong>, <strong>kết hợp bổ thể (CFT)</strong>, <strong>phản ứng trung hòa (NT)</strong>, ngăn ngưng kết hồng cầu (HI), Western Blot."
+        },
+        {
+          "index": 7,
+          "lead": "Kỹ thuật miễn dịch tìm kháng nguyên (KN) trong bệnh phẩm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kỹ thuật miễn dịch tìm kháng nguyên (KN) trong bệnh phẩm:</strong> Dùng <strong>KT mẫu đã biết</strong> để phát hiện <strong>KN virus</strong> trong bệnh phẩm (bản chất là <strong>phát hiện trực tiếp</strong>). <em>Ưu:</em> nhanh, phát hiện sớm giai đoạn cấp. <em>Ví dụ:</em> tìm KN <strong>NS1</strong> của Dengue (ngày 1–7 sốt), tìm KN <strong>p24</strong> của HIV, KN Cúm A dịch mũi họng."
+        },
+        {
+          "index": 8,
+          "lead": "Chẩn đoán huyết thanh tìm kháng thể (KT) trong huyết thanh bệnh nhân",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chẩn đoán huyết thanh tìm kháng thể (KT) trong huyết thanh bệnh nhân:</strong> Dùng <strong>KN mẫu đã biết</strong> phát hiện <strong>KT kháng virus</strong> (gián tiếp). <strong>IgM</strong> xuất hiện sớm (~ngày 5 bệnh) phản ánh nhiễm cấp tính (VD: MAC-ELISA Dengue/VNNB B); <strong>IgG</strong> xuất hiện muộn, tồn tại lâu → cần lấy <strong>huyết thanh kép</strong> tìm <strong>động lực kháng thể</strong> (tăng hiệu giá ≥ 4 lần) để chẩn đoán bệnh cấp."
+        },
+        {
+          "index": 9,
+          "lead": "Test nhanh sàng lọc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Test nhanh sàng lọc:</strong> Dựa trên miễn dịch sắc ký phát hiện nhanh KN hoặc KT. <em>Ưu:</em> đơn giản, nhanh, dùng rộng rãi ở tuyến cơ sở. <em>Nhược:</em> độ nhạy/đặc hiệu thấp hơn ELISA và PCR → trường hợp dương tính hoặc bệnh đặc biệt cần xét nghiệm khẳng định (VD: HIV sàng lọc ELISA 2 lần dương tính → khẳng định bằng <strong>Western Blot</strong>)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn rằng <em>mọi</em> xét nghiệm ELISA đều là chẩn đoán gián tiếp (sai — ELISA chỉ là <strong>kỹ thuật</strong>; nếu dùng KT mẫu tìm KN như NS1/p24 thì vẫn là <strong>phát hiện trực tiếp</strong>, còn dùng KN mẫu tìm IgM/IgG mới là <strong>gián tiếp</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết rằng nuôi cấy phân lập virus có thể dùng thạch máu/môi trường dinh dưỡng như vi khuẩn (sai nghiêm trọng — bắt buộc dùng <strong>hệ tế bào sống</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên bước <strong>định danh sau phân lập</strong> và quên khái niệm <strong>huyết thanh kép tìm động lực kháng thể IgG</strong>."
+        }
+      ]
+    },
+    {
+      "id": "ch10-q08",
+      "number": 8,
+      "title": "CÂU 8(VẬN DỤNG KIỂU K78): LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI (ENVELOPE VS VIRUS TRẦN)",
+      "priority": 2,
+      "points": 2.25,
+      "badgeCount": 9,
+      "targetMinutes": 13,
+      "promptHtml": "Từ đặc điểm cấu trúc lớp vỏ bao ngoài (envelope) của virus có vỏ bao so với virus trần, hãy liên hệ và giải thích sự khác biệt về: (1) tính chất kháng nguyên và hấp phụ, (2) sức đề kháng với dung môi hòa tan lipid và pH/ngoại cảnh, (3) cách thức xâm nhập–giải phóng, và (4) nguyên tắc phòng chống, sát khuẩn. Cho ví dụ minh họa. <em>(2,25 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khác biệt gốc về cấu trúc lớp ngoài",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khác biệt gốc về cấu trúc lớp ngoài:</strong> <strong>Virus trần</strong> có lớp ngoài cùng là <strong>vỏ protein capsid</strong> bền chặt; <strong>virus có vỏ bao ngoài</strong> có thêm lớp <strong>màng lipid kép (lipoprotein)</strong> phủ ngoài capsid, trên bề mặt gắn các <strong>gai glycoprotein (spike)</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Liên hệ vị trí hấp phụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ vị trí hấp phụ:</strong> Ở virus trần, protein bề mặt <strong>capsid</strong> trực tiếp gắn vào thụ thể tế bào chủ; ở virus có vỏ bao, các <strong>gai glycoprotein bề mặt</strong> đảm nhận vai trò nhận biết thụ thể (VD: HA của cúm A gắn acid sialic, gp120 của HIV gắn CD4, protein S của Coronavirus)."
+        },
+        {
+          "index": 3,
+          "lead": "Liên hệ tính chất kháng nguyên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ tính chất kháng nguyên:</strong> Ở virus có vỏ bao, các gai glycoprotein bề mặt là <strong>kháng nguyên bề mặt chủ yếu</strong> kích thích sinh kháng thể trung hòa bảo vệ, đồng thời rất dễ biến đổi (đột biến KN HA, NA ở cúm A gây dịch/khó chế vaccine); ở virus trần, kháng nguyên bề mặt chính nằm trên các <strong>capsomer</strong> của vỏ capsid."
+        },
+        {
+          "index": 4,
+          "lead": "Liên hệ sức đề kháng với dung môi hòa tan lipid",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ sức đề kháng với dung môi hòa tan lipid:</strong> Do vỏ bao bản chất là <strong>màng lipid kép</strong>, virus có vỏ bao <strong>rất dễ bị bất hoạt bởi dung môi hòa tan lipid</strong> (ether, cồn, chloroform, xà phòng, chất tẩy rửa, muối mật) vì khi mất màng lipid, các gai bám bị phá hủy làm virus mất khả năng hấp phụ/gây nhiễm (VD: Cúm A, HIV, Dengue, VNNB B)."
+        },
+        {
+          "index": 5,
+          "lead": "Liên hệ sức đề kháng với pH và ngoại cảnh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ sức đề kháng với pH và ngoại cảnh:</strong> Virus có vỏ bao thường <strong>kém bền với pH acid, nhiệt độ (bất hoạt ở 56°C/30 phút) và khô hanh</strong> nên khó sống sót qua đường tiêu hóa, thường lây qua đường hô hấp, máu, tình dục hoặc vectơ côn trùng. Ngược lại, <strong>virus trần</strong> không có màng lipid nên <strong>bền vững hơn với dung môi lipid, pH acid dạ dày, muối mật và ngoại cảnh</strong> (dễ tồn tại trong nước/thực phẩm và lây đường phân–miệng như Rotavirus, HAV, Poliovirus)."
+        },
+        {
+          "index": 6,
+          "lead": "Liên hệ cơ chế xâm nhập",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ cơ chế xâm nhập:</strong> Virus trần chỉ xâm nhập bằng <strong>nhập bào nhờ thụ thể</strong>; virus có vỏ bao ngoài nhờ có màng lipid tương đồng với màng sinh chất nên có thể xâm nhập theo 2 cách: <strong>dung hợp trực tiếp</strong> (VD: HIV nhờ gp41) hoặc <strong>nhập bào nhờ thụ thể</strong> rồi dung hợp/phá endosome (VD: Cúm A, Dengue)."
+        },
+        {
+          "index": 7,
+          "lead": "Liên hệ cơ chế giải phóng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Liên hệ cơ chế giải phóng:</strong> Virus có vỏ bao thường giải phóng bằng <strong>nảy chồi</strong> qua màng tế bào chủ (lấy màng tế bào làm vỏ bao ngoài — VD: Cúm A nhờ NA, HIV) hoặc <strong>xuất bào</strong>, tế bào không nhất thiết vỡ ngay; virus trần thường tích tụ và giải phóng ồ ạt bằng <strong>phá hủy (ly giải) màng tế bào chủ</strong>."
+        },
+        {
+          "index": 8,
+          "lead": "Vận dụng vào nguyên tắc sát khuẩn – phòng bệnh không đặc hiệu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vận dụng vào nguyên tắc sát khuẩn – phòng bệnh không đặc hiệu:</strong> Đối với virus có vỏ bao (Cúm A, SARS-CoV-2, HIV), <strong>rửa tay bằng xà phòng và sát khuẩn bằng cồn 70°</strong> rất hiệu quả vì hòa tan lớp vỏ lipid kép làm bất hoạt nhanh virus; với virus trần bền vững với cồn/xà phòng hơn, cần tăng cường vệ sinh ăn uống, xử lý nước/nhiệt độ cao hoặc chất oxy hóa mạnh (như dung dịch chứa Clo/Javen)."
+        },
+        {
+          "index": 9,
+          "lead": "Vận dụng vào phòng bệnh đặc hiệu (vaccine) & điều trị",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vận dụng vào phòng bệnh đặc hiệu (vaccine) &amp; điều trị:</strong> Kháng nguyên gai bề mặt vỏ bao là đích thiết kế <strong>vaccine</strong> tạo kháng thể trung hòa (VD: vaccine cúm A cập nhật hàng năm theo biến đổi HA/NA) và là đích của <strong>thuốc kháng virus</strong> chặn khâu bám/xâm nhập/giải phóng (VD: thuốc ức chế xâm nhập HIV; <strong>Oseltamivir/Tamiflu</strong> ức chế Neuraminidase ngăn cúm A nảy chồi giải phóng)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Hiểu nhầm <em>\"virus trần không có vỏ capsid\"</em> (sai — virus trần <strong>vẫn có vỏ capsid</strong>, chỉ không có lớp <strong>vỏ bao ngoài lipid / envelope</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên giải thích <strong>tại sao</strong> hòa tan lớp lipid lại diệt được virus (vì phá hủy màng bao kéo theo mất các gai glycoprotein cần cho hấp phụ vào tế bào chủ)."
+        },
+        {
+          "kind": "trap",
+          "html": "Khẳng định tuyệt đối mọi virus có vỏ bao chỉ nảy chồi (thực tế còn có <strong>xuất bào</strong>)."
+        }
+      ]
+    }
+  ],
+  "clozeCards": [
+    {
+      "id": "ch10-cloze-001",
+      "topic": "Câu 1: : 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "lead": "Vị trí gắn trong hấp phụ",
+      "priority": 1,
+      "promptHtml": "<strong>Vị trí gắn trong hấp phụ:</strong> Ở <span class=\"cloze-blank\" data-idx=\"0\"></span>, vị trí gắn nằm trên bề mặt vỏ capsid; ở <span class=\"cloze-blank\" data-idx=\"1\"></span>, vị trí gắn là các gai glycoprotein bề mặt (spike).",
+      "answers": ["virus trần", "virus có vỏ bao ngoài"]
+    },
+    {
+      "id": "ch10-cloze-002",
+      "topic": "Câu 1: : 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "lead": "Giai đoạn 2 – Sự xâm nhập",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 2 – Sự xâm nhập:</strong><ul><li><strong>Virus có vỏ bao ngoài</strong> xâm nhập theo 2 cách: <span class=\"cloze-blank\" data-idx=\"0\"></span> (vỏ bao hòa với màng sinh chất, nucleocapsid vào bào tương) hoặc <em>nhập bào nhờ thụ thể (endocytosis)</em> (tạo endosome rồi phá vỡ/dung hợp vào tế bào chất).</li><li><strong>Virus trần</strong> xâm nhập bằng <span class=\"cloze-blank\" data-idx=\"1\"></span>; riêng <strong>Phage</strong> xâm nhập bằng cơ chế <span class=\"cloze-blank\" data-idx=\"2\"></span> nhờ enzym lysozym tạo lỗ ở vách vi khuẩn.</li></ul>",
+      "answers": ["dung hợp trực tiếp", "nhập bào nhờ thụ thể", "bơm AN"]
+    },
+    {
+      "id": "ch10-cloze-003",
+      "topic": "Câu 1: : 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "lead": "Tổng hợp AN theo 4 nhóm bộ gen",
+      "priority": 1,
+      "promptHtml": "<strong>Tổng hợp AN theo 4 nhóm bộ gen:</strong><ul><li><em>ADN 2 sợi:</em> <span class=\"formula-inline\">ADN → mARN → protein</span> và sao chép tạo ADN virus.</li><li><em>ARN (+):</em> ARN (+) đóng vai trò trực tiếp là mARN <span class=\"formula-inline\">→</span> protein và sao chép ARN (+) mới.</li><li><em>ARN (−):</em> <span class=\"formula-inline\">ARN (−) → ARN (+)/mARN → protein</span> và tổng hợp ARN (−) mới.</li><li><em>Retrovirus (2 sợi ARN + RT):</em> <span class=\"formula-inline\">ARN → (<span class=\"cloze-blank\" data-idx=\"0\"></span>) ADN trung gian → tích hợp ADN TB chủ → mARN → protein và ARN virus</span>.</li></ul>",
+      "answers": ["RT"]
+    },
+    {
+      "id": "ch10-cloze-004",
+      "topic": "Câu 1: : 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "lead": "Giai đoạn 4 – Lắp ráp tạo hạt virus mới",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 4 – Lắp ráp tạo hạt virus mới:</strong> Khi capsid và AN được tổng hợp đầy đủ, capsid bọc lấy AN tạo hạt virus hoàn chỉnh (virion); quá trình có thể tạo <span class=\"cloze-blank\" data-idx=\"0\"></span> (chỉ có vỏ capsid, thiếu lõi AN — không gây nhiễm nhưng vẫn mang tính kháng nguyên đặc hiệu).",
+      "answers": ["hạt virus không hoàn chỉnh"]
+    },
+    {
+      "id": "ch10-cloze-005",
+      "topic": "Câu 1: : 5 GIAI ĐOẠN NHÂN LÊN CỦA VIRUS",
+      "lead": "Giai đoạn 5 – Giải phóng hạt virus mới",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 5 – Giải phóng hạt virus mới:</strong> Xảy ra theo <span class=\"cloze-blank\" data-idx=\"0\"></span>: (i) <span class=\"cloze-blank\" data-idx=\"1\"></span> qua các vị trí đặc hiệu của màng tế bào chủ (thường ở virus có vỏ bao ngoài, VD: cúm A); (ii) <span class=\"cloze-blank\" data-idx=\"2\"></span> (bóng màng bào quan bọc virus hòa với màng sinh chất bài xuất ra ngoài); (iii) <strong>Phá hủy (ly giải) màng tế bào chủ</strong> để thoát ồ ạt ra ngoài (thường ở virus trần).",
+      "answers": ["3 cơ chế", "Nảy chồi", "Xuất bào"]
+    },
+    {
+      "id": "ch10-cloze-006",
+      "topic": "Câu 2: : CẤU TRÚC CƠ BẢN, CẤU TRÚC RIÊNG & Ý NGHĨA CHỨC NĂNG",
+      "lead": "Phân loại chung",
+      "priority": 1,
+      "promptHtml": "<strong>Phân loại chung:</strong> Hạt virus hoàn chỉnh (virion) chưa có cấu trúc tế bào, gồm 2 nhóm thành phần: <span class=\"cloze-blank\" data-idx=\"0\"></span> (có ở mọi virus: acid nucleic và vỏ capsid, hợp thành nucleocapsid) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (chỉ có ở một số virus: vỏ bao ngoài và enzym).",
+      "answers": ["cấu trúc cơ bản", "cấu trúc riêng"]
+    },
+    {
+      "id": "ch10-cloze-007",
+      "topic": "Câu 2: : CẤU TRÚC CƠ BẢN, CẤU TRÚC RIÊNG & Ý NGHĨA CHỨC NĂNG",
+      "lead": "Cấu trúc cơ bản – Đặc điểm Vỏ Capsid",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu trúc cơ bản – Đặc điểm Vỏ Capsid:</strong> Là lớp vỏ bao quanh AN, bản chất là protein (có protein N trong nucleocapsid); cấu tạo từ nhiều đơn vị <span class=\"cloze-blank\" data-idx=\"0\"></span> sắp xếp theo kiểu đối xứng đặc trưng: <span class=\"cloze-blank\" data-idx=\"1\"></span> (Adenovirus, Dengue), <span class=\"cloze-blank\" data-idx=\"2\"></span> (Cúm A, TMV) hoặc <strong>đối xứng phức hợp</strong> (Phage T4).",
+      "answers": ["capsomer", "đối xứng khối", "đối xứng xoắn"]
+    },
+    {
+      "id": "ch10-cloze-008",
+      "topic": "Câu 2: : CẤU TRÚC CƠ BẢN, CẤU TRÚC RIÊNG & Ý NGHĨA CHỨC NĂNG",
+      "lead": "Cấu trúc riêng – Đặc điểm Vỏ bao ngoài (Envelope)",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu trúc riêng – Đặc điểm Vỏ bao ngoài (Envelope):</strong> Phủ bên ngoài lớp capsid ở một số virus; bản chất là <span class=\"cloze-blank\" data-idx=\"0\"></span> (màng lipid kép có nguồn gốc từ màng tế bào chủ gắn thêm protein virus), trên bề mặt có các <span class=\"cloze-blank\" data-idx=\"1\"></span>.",
+      "answers": ["lipoprotein, glycoprotein", "gai nhú (spike)"]
+    },
+    {
+      "id": "ch10-cloze-009",
+      "topic": "Câu 2: : CẤU TRÚC CƠ BẢN, CẤU TRÚC RIÊNG & Ý NGHĨA CHỨC NĂNG",
+      "lead": "Cấu trúc riêng – Đặc điểm và ví dụ Enzym",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu trúc riêng – Đặc điểm và ví dụ Enzym:</strong> Virus không có enzym hô hấp/chuyển hóa nhưng một số virus mang enzym cấu trúc chuyên biệt trong virion: <strong>Neuraminidase</strong> (virus cúm), <span class=\"cloze-blank\" data-idx=\"0\"></span> (tổng hợp ADN), <span class=\"cloze-blank\" data-idx=\"1\"></span> (tổng hợp ARN), <span class=\"cloze-blank\" data-idx=\"2\"></span> (sao chép ngược ở HIV; ngoài ra HIV còn có Integrase, Protease).",
+      "answers": [
+        "ADN polymerase",
+        "ARN polymerase",
+        "Reverse transcriptase – RT"
+      ]
+    },
+    {
+      "id": "ch10-cloze-010",
+      "topic": "Câu 3: : HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "lead": "Sai lạc nhiễm sắc thể (NST) của tế bào chủ",
+      "priority": 1,
+      "promptHtml": "<strong>Sai lạc nhiễm sắc thể (NST) của tế bào chủ:</strong> Gây đứt gãy, phân mảnh, đảo đoạn NST; liên quan đến <span class=\"cloze-blank\" data-idx=\"0\"></span> (khi mẹ nhiễm virus như Rubella, CMV trong thai kỳ — lưu ý thực tế là hậu quả cấp cơ thể do nhiều cơ chế phối hợp) và <span class=\"cloze-blank\" data-idx=\"1\"></span>.",
+      "answers": ["dị tật bẩm sinh, thai chết lưu", "sinh khối u"]
+    },
+    {
+      "id": "ch10-cloze-011",
+      "topic": "Câu 3: : HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "lead": "Tích hợp AN virus vào ADN tế bào chủ (biến đổi kiểu hình & ung thư)",
+      "priority": 1,
+      "promptHtml": "<strong>Tích hợp AN virus vào ADN tế bào chủ (biến đổi kiểu hình &amp; ung thư):</strong> Gây <span class=\"cloze-blank\" data-idx=\"0\"></span> (VD: HPV, HBV), <span class=\"cloze-blank\" data-idx=\"1\"></span> và thay đổi một số tính chất sinh học của tế bào chủ.",
+      "answers": [
+        "chuyển thể tế bào dẫn tới khối u, ung thư",
+        "thay đổi tính kháng nguyên bề mặt"
+      ]
+    },
+    {
+      "id": "ch10-cloze-012",
+      "topic": "Câu 3: : HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "lead": "Trạng thái tiềm tan và nhiễm trùng dai dẳng",
+      "priority": 1,
+      "promptHtml": "<strong>Trạng thái tiềm tan và nhiễm trùng dai dẳng:</strong> Trong hệ vi khuẩn – phage ôn hòa, ADN phage tích hợp (prophage) biến vi khuẩn thành <span class=\"cloze-blank\" data-idx=\"0\"></span> (có khả năng ly giải khi cảm ứng); ở virus động vật/người gây các thể <span class=\"cloze-blank\" data-idx=\"1\"></span> (HSV, VZV), <span class=\"cloze-blank\" data-idx=\"2\"></span> (HBV, HCV) hoặc <strong>nhiễm trùng chậm</strong> (HIV).",
+      "answers": ["tế bào tiềm tan", "nhiễm trùng tiềm tàng", "mạn tính"]
+    },
+    {
+      "id": "ch10-cloze-013",
+      "topic": "Câu 3: : HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "lead": "Cơ chế tác động của Interferon",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế tác động của Interferon:</strong> IFN <span class=\"cloze-blank\" data-idx=\"0\"></span>; IFN được tiết ra gắn lên thụ thể của các <span class=\"cloze-blank\" data-idx=\"1\"></span>, cảm ứng các tế bào này tổng hợp các <span class=\"cloze-blank\" data-idx=\"2\"></span> giúp ức chế dịch mã mARN và ngăn cản sự nhân lên của virus.",
+      "answers": [
+        "không diệt trực tiếp virus",
+        "tế bào lân cận chưa nhiễm",
+        "protein/enzym kháng virus"
+      ]
+    },
+    {
+      "id": "ch10-cloze-014",
+      "topic": "Câu 3: : HẬU QUẢ NHÂN LÊN CỦA VIRUS & INTERFERON",
+      "lead": "Tính chất & Vai trò của Interferon",
+      "priority": 1,
+      "promptHtml": "<strong>Tính chất &amp; Vai trò của Interferon:</strong> (i) <span class=\"cloze-blank\" data-idx=\"0\"></span> (IFN loài nào bảo vệ tế bào loài đó); (ii) <span class=\"cloze-blank\" data-idx=\"1\"></span> (ức chế được nhiều loại virus khác nhau); (iii) <span class=\"cloze-blank\" data-idx=\"2\"></span> (hàng rào miễn dịch tự nhiên đầu tiên); (iv) Ứng dụng <strong>điều trị lâm sàng</strong> một số bệnh virus (viêm gan B, C mạn…) và ung thư.",
+      "answers": ["Đặc hiệu loài", "Không đặc hiệu virus", "Tác dụng sớm"]
+    },
+    {
+      "id": "ch10-cloze-015",
+      "topic": "Câu 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "lead": "Nguyên tắc chung của giai đoạn tổng hợp",
+      "priority": 2,
+      "promptHtml": "<strong>Nguyên tắc chung của giai đoạn tổng hợp:</strong> Sau khi cởi áo, AN của virus truyền thông tin điều khiển bộ máy tế bào chủ thực hiện hai nhiệm vụ song song nhưng khác nhau: (i) tạo <span class=\"cloze-blank\" data-idx=\"0\"></span> để dịch mã tổng hợp protein virus và (ii) <span class=\"cloze-blank\" data-idx=\"1\"></span> tạo bộ gen mới cho thế hệ virion con; con đường thực hiện phụ thuộc vào bản chất bộ gen gốc.",
+      "answers": ["mARN", "sao chép AN"]
+    },
+    {
+      "id": "ch10-cloze-016",
+      "topic": "Câu 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "lead": "Sao chép bộ gen & Ví dụ nhóm ARN (+)",
+      "priority": 2,
+      "promptHtml": "<strong>Sao chép bộ gen &amp; Ví dụ nhóm ARN (+):</strong> Từ mạch ARN (+) gốc, enzym tổng hợp mạch ARN (−) trung gian rồi dùng mạch âm này làm khuôn sao chép ra nhiều bản <span class=\"cloze-blank\" data-idx=\"0\"></span>. <em>Ví dụ:</em> Virus Dengue, Viêm não Nhật Bản B, Coronavirus.",
+      "answers": ["ARN (+) mới"]
+    },
+    {
+      "id": "ch10-cloze-017",
+      "topic": "Câu 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "lead": "Sao chép bộ gen & Ví dụ nhóm ARN (−)",
+      "priority": 2,
+      "promptHtml": "<strong>Sao chép bộ gen &amp; Ví dụ nhóm ARN (−):</strong> Mạch ARN (+) được tổng hợp cũng đóng vai trò khuôn để sao chép ngược lại tạo các sợi <span class=\"cloze-blank\" data-idx=\"0\"></span>. <em>Ví dụ:</em> Virus Cúm A (có 8 đoạn ARN âm, nhân lên ARN trong nhân TB), Sởi, Dại.",
+      "answers": ["ARN (−) bộ gen mới"]
+    },
+    {
+      "id": "ch10-cloze-018",
+      "topic": "Câu 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "lead": "Nhóm 4 – Virus có 2 sợi ARN + enzym sao chép ngược RT (Retrovirus)",
+      "priority": 2,
+      "promptHtml": "<strong>Nhóm 4 – Virus có 2 sợi ARN + enzym sao chép ngược RT (Retrovirus):</strong> Nhờ <span class=\"cloze-blank\" data-idx=\"0\"></span> mang sẵn trong virion, virus sao mã ngược <span class=\"formula-inline\">ARN → (<span class=\"cloze-blank\" data-idx=\"1\"></span>) ADN trung gian</span>, sau đó ADN này tích hợp vào ADN/NST tế bào chủ nhờ <span class=\"cloze-blank\" data-idx=\"2\"></span> tạo dạng <strong>provirus</strong>.",
+      "answers": ["Reverse transcriptase (RT)", "RT", "Integrase"]
+    },
+    {
+      "id": "ch10-cloze-019",
+      "topic": "Câu 4: PHÂN BIỆT 4 CƠ CHẾ TỔNG HỢP VẬT LIỆU DI TRUYỀN CỦA VIRUS",
+      "lead": "Biểu hiện gen, sao chép & Ví dụ Retrovirus",
+      "priority": 2,
+      "promptHtml": "<strong>Biểu hiện gen, sao chép &amp; Ví dụ Retrovirus:</strong> Từ ADN provirus tích hợp, bộ máy tế bào chủ phiên mã tạo <span class=\"cloze-blank\" data-idx=\"0\"></span> (dịch mã tạo polyprotein rồi cắt bằng <strong>protease</strong> thành protein cấu trúc) và tạo <span class=\"cloze-blank\" data-idx=\"1\"></span> cho hạt virus con. <em>Ví dụ:</em> <span class=\"cloze-blank\" data-idx=\"2\"></span> (đích của thuốc ức chế RT như AZT, ức chế Integrase, ức chế Protease).",
+      "answers": ["mARN", "ARN bộ gen mới", "HIV"]
+    },
+    {
+      "id": "ch10-cloze-020",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Định nghĩa Bacteriophage (Phage)",
+      "priority": 2,
+      "promptHtml": "<strong>Định nghĩa Bacteriophage (Phage):</strong> Là virus có <span class=\"cloze-blank\" data-idx=\"0\"></span> (chỉ có khả năng ký sinh và gây nhiễm/gây bệnh cho vi khuẩn); mỗi loại phage có tính đặc hiệu cao, thường chỉ gắn vào một loại/chủng vi khuẩn nhất định.",
+      "answers": ["tế bào cảm thụ là vi khuẩn"]
+    },
+    {
+      "id": "ch10-cloze-021",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Cấu trúc điển hình (Phage T4)",
+      "priority": 2,
+      "promptHtml": "<strong>Cấu trúc điển hình (Phage T4):</strong> Có cấu trúc đối xứng phức hợp gồm 3 phần: (i) <strong>Đầu</strong> hình khối đa diện, bên trong chứa lõi <span class=\"cloze-blank\" data-idx=\"0\"></span>; (ii) <span class=\"cloze-blank\" data-idx=\"1\"></span> cấu trúc dạng xoắn gồm 2 ống lồng vào nhau (<span class=\"cloze-blank\" data-idx=\"2\"></span>, <strong>ống bên ngoài xoắn</strong> có khả năng co rút); (iii) <strong>Lông đuôi (sợi đuôi)</strong> giúp bám cố định vào vi khuẩn.",
+      "answers": ["ADN", "Đuôi", "ống bên trong cứng"]
+    },
+    {
+      "id": "ch10-cloze-022",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Quá trình xâm nhập – Hấp phụ và phá vách",
+      "priority": 2,
+      "promptHtml": "<strong>Quá trình xâm nhập – Hấp phụ và phá vách:</strong> Phage cố định vào vách tế bào vi khuẩn bằng các sợi lông đuôi; sau khi bám, phage dùng <span class=\"cloze-blank\" data-idx=\"0\"></span> ở đầu ống đuôi phá hủy vách/màng tế bào tạo lỗ thủng cục bộ.",
+      "answers": ["enzym lysozym"]
+    },
+    {
+      "id": "ch10-cloze-023",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Quá trình xâm nhập – Bơm AN",
+      "priority": 2,
+      "promptHtml": "<strong>Quá trình xâm nhập – Bơm AN:</strong> Bao đuôi ngoài co lại đẩy <span class=\"cloze-blank\" data-idx=\"0\"></span> xuyên qua lỗ thủng vào bào tương vi khuẩn, <span class=\"cloze-blank\" data-idx=\"1\"></span> của phage vào bên trong tế bào; toàn bộ <span class=\"cloze-blank\" data-idx=\"2\"></span> của phage ở bên ngoài tự tiêu đi.",
+      "answers": ["ống cứng", "bơm ADN", "vỏ protein (capsid)"]
+    },
+    {
+      "id": "ch10-cloze-024",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Kết thúc chu kỳ sinh tan",
+      "priority": 2,
+      "promptHtml": "<strong>Kết thúc chu kỳ sinh tan:</strong> Các phage mới được giải phóng ra ngoài bằng cách <span class=\"cloze-blank\" data-idx=\"0\"></span>, làm vi khuẩn chết và phage tiếp tục xâm nhiễm các vi khuẩn khác.",
+      "answers": ["phá vỡ (ly giải) tế bào vi khuẩn"]
+    },
+    {
+      "id": "ch10-cloze-025",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Phage ôn hòa – Chu kỳ tiềm tan (lysogenic)",
+      "priority": 2,
+      "promptHtml": "<strong>Phage ôn hòa – Chu kỳ tiềm tan (lysogenic):</strong> Sau khi xâm nhập, ADN của phage <span class=\"cloze-blank\" data-idx=\"0\"></span> (gọi là <span class=\"cloze-blank\" data-idx=\"1\"></span>), tồn tại và phân chia đồng bộ cùng vi khuẩn qua các thế hệ mà <strong>không nhân lên độc lập và không ly giải tế bào</strong>.",
+      "answers": ["gắn (tích hợp) vào ADN/NST của vi khuẩn", "prophage"]
+    },
+    {
+      "id": "ch10-cloze-026",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "Tế bào tiềm tan & Hiện tượng cảm ứng",
+      "priority": 2,
+      "promptHtml": "<strong>Tế bào tiềm tan &amp; Hiện tượng cảm ứng:</strong> Vi khuẩn mang phage ôn hòa (prophage) gọi là <span class=\"cloze-blank\" data-idx=\"0\"></span>; khi gặp điều kiện thuận lợi hoặc tác nhân cảm ứng (tia UV, hóa chất…), prophage có thể tách ra và <span class=\"cloze-blank\" data-idx=\"1\"></span> (tác động như phage độc), nhân lên và phá vỡ vi khuẩn.",
+      "answers": [
+        "tế bào tiềm tan (tế bào sinh dung giải)",
+        "chuyển sang chu kỳ ly giải"
+      ]
+    },
+    {
+      "id": "ch10-cloze-027",
+      "topic": "Câu 5: ĐẶC ĐIỂM SINH HỌC & SỰ NHÂN LÊN CỦA PHAGE",
+      "lead": "3 ứng dụng chính của Phage",
+      "priority": 2,
+      "promptHtml": "<strong>3 ứng dụng chính của Phage:</strong> (i) <span class=\"cloze-blank\" data-idx=\"0\"></span> (định týp phage nhờ tính đặc hiệu cao); (ii) <strong>Nghiên cứu di truyền vi khuẩn và hiện tượng tải nạp</strong> (vận chuyển gen giữa các vi khuẩn); (iii) <span class=\"cloze-blank\" data-idx=\"1\"></span> (liệu pháp phage).",
+      "answers": [
+        "Chẩn đoán và phân loại vi khuẩn",
+        "Phòng và điều trị bệnh nhiễm khuẩn"
+      ]
+    },
+    {
+      "id": "ch10-cloze-028",
+      "topic": "Câu 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VI",
+      "lead": "Định nghĩa virus",
+      "priority": 2,
+      "promptHtml": "<strong>Định nghĩa virus:</strong> Virus là nhóm vi sinh vật <span class=\"cloze-blank\" data-idx=\"0\"></span> (phát hiện năm 1892, quan sát bằng KHVĐT năm 1940), là một đơn vị sinh học nhỏ bé có khả năng biểu hiện các tính chất cơ bản của sự sống: gây nhiễm tế bào chủ và duy trì nòi giống ổn định qua các thế hệ trong tế bào cảm thụ thích hợp. Hạt virus hoàn chỉnh gọi là <span class=\"cloze-blank\" data-idx=\"1\"></span>.",
+      "answers": ["chưa có cấu trúc tế bào", "virion"]
+    },
+    {
+      "id": "ch10-cloze-029",
+      "topic": "Câu 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VI",
+      "lead": "Đặc điểm phân biệt 1 (Cấu tạo)",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm phân biệt 1 (Cấu tạo):</strong> Virus <span class=\"cloze-blank\" data-idx=\"0\"></span> (phi tế bào, không có nhân, màng tế bào, ribosome, không có sinh trưởng cá thể), trong khi vi khuẩn là sinh vật đơn bào nhân sơ có đầy đủ cấu tạo tế bào.",
+      "answers": ["chưa có cấu trúc tế bào"]
+    },
+    {
+      "id": "ch10-cloze-030",
+      "topic": "Câu 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VI",
+      "lead": "Đặc điểm phân biệt 2 (Vật liệu di truyền)",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm phân biệt 2 (Vật liệu di truyền):</strong> Virus <span class=\"cloze-blank\" data-idx=\"0\"></span> là ADN <span class=\"cloze-blank\" data-idx=\"1\"></span> ARN (không bao giờ có đồng thời cả hai trong cùng virion), trong khi vi khuẩn chứa cả ADN và ARN.",
+      "answers": ["chỉ chứa 1 loại acid nucleic", "hoặc"]
+    },
+    {
+      "id": "ch10-cloze-031",
+      "topic": "Câu 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VI",
+      "lead": "Đặc điểm kích thước",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm kích thước:</strong> Rất nhỏ bé, điển hình khoảng <span class=\"cloze-blank\" data-idx=\"0\"></span> (đo bằng đơn vị <span class=\"cloze-blank\" data-idx=\"1\"></span>), lọt qua được nến lọc vi khuẩn; <strong>không quan sát được bằng kính hiển vi quang học thông thường</strong>, phải quan sát bằng <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": ["20–300 nm", "nanomet", "kính hiển vi điện tử"]
+    },
+    {
+      "id": "ch10-cloze-032",
+      "topic": "Câu 6: ĐỊNH NGHĨA, 4 TÍNH CHẤT PHÂN BIỆT VR–VK, KÍCH THƯỚC & HÌNH THỂ VI",
+      "lead": "Các dạng hình thể chính của virus",
+      "priority": 2,
+      "promptHtml": "<strong>Các dạng hình thể chính của virus:</strong> Hình thể rất đa dạng, gồm 4 dạng cơ bản: <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <strong>hình que</strong> (và dạng tổ hợp phức tạp).",
+      "answers": ["hình cầu", "hình khối (đa diện)", "hình sợi"]
+    },
+    {
+      "id": "ch10-cloze-033",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Phân loại chung & Nguyên tắc chọn đích",
+      "priority": 2,
+      "promptHtml": "<strong>Phân loại chung &amp; Nguyên tắc chọn đích:</strong> Chẩn đoán virus gồm 2 nhóm lớn theo bài giảng (<span class=\"cloze-blank\" data-idx=\"0\"></span> và <strong>chẩn đoán bằng kỹ thuật miễn dịch</strong>); khi phiên giải cần phân biệt rõ đích phát hiện: tìm <span class=\"cloze-blank\" data-idx=\"1\"></span> (khẳng định trực tiếp có virus) khác với tìm <span class=\"cloze-blank\" data-idx=\"2\"></span> (bằng chứng gián tiếp về đáp ứng miễn dịch).",
+      "answers": ["chẩn đoán trực tiếp", "virus/gen/kháng nguyên", "kháng thể"]
+    },
+    {
+      "id": "ch10-cloze-034",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Chẩn đoán trực tiếp – Quan sát hình thái (KHVĐT)",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán trực tiếp – Quan sát hình thái (KHVĐT):</strong> Dùng <span class=\"cloze-blank\" data-idx=\"0\"></span> quan sát trực tiếp hình dạng, kích thước hạt virus trong bệnh phẩm. <em>Ưu:</em> nhận diện trực tiếp không cần biết trước virus. <em>Nhược:</em> thiết bị rất đắt, độ nhạy thấp (cần tải lượng virus cao), ít áp dụng thường quy.",
+      "answers": ["kính hiển vi điện tử"]
+    },
+    {
+      "id": "ch10-cloze-035",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Chẩn đoán trực tiếp – Nuôi cấy phân lập virus",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán trực tiếp – Nuôi cấy phân lập virus:</strong> Phải nuôi cấy trên hệ tế bào sống cảm thụ gồm 3 hệ: (i) <span class=\"cloze-blank\" data-idx=\"0\"></span> (thận khỉ, bào thai gà…) hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span> (Vero, C6/36, HeLa CD4); (ii) <span class=\"cloze-blank\" data-idx=\"2\"></span>; (iii) <strong>động vật thí nghiệm</strong> (chuột nhắt trắng 1–3 ngày tuổi, muỗi…).",
+      "answers": ["dòng tế bào tiên phát", "tế bào thường trực", "phôi thai gà"]
+    },
+    {
+      "id": "ch10-cloze-036",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Chẩn đoán miễn dịch – Nguyên lý & Kỹ thuật đặc hiệu",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán miễn dịch – Nguyên lý &amp; Kỹ thuật đặc hiệu:</strong> Dựa trên phản ứng gắn đặc hiệu <span class=\"formula-inline\">KN + KT → KN–KT</span>; sử dụng các kỹ thuật như <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <strong>phản ứng trung hòa (NT)</strong>, ngăn ngưng kết hồng cầu (HI), Western Blot.",
+      "answers": ["ELISA", "miễn dịch huỳnh quang (IF)", "kết hợp bổ thể (CFT)"]
+    },
+    {
+      "id": "ch10-cloze-037",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Kỹ thuật miễn dịch tìm kháng nguyên (KN) trong bệnh phẩm",
+      "priority": 2,
+      "promptHtml": "<strong>Kỹ thuật miễn dịch tìm kháng nguyên (KN) trong bệnh phẩm:</strong> Dùng <span class=\"cloze-blank\" data-idx=\"0\"></span> để phát hiện <strong>KN virus</strong> trong bệnh phẩm (bản chất là <strong>phát hiện trực tiếp</strong>). <em>Ưu:</em> nhanh, phát hiện sớm giai đoạn cấp. <em>Ví dụ:</em> tìm KN <span class=\"cloze-blank\" data-idx=\"1\"></span> của Dengue (ngày 1–7 sốt), tìm KN <span class=\"cloze-blank\" data-idx=\"2\"></span> của HIV, KN Cúm A dịch mũi họng.",
+      "answers": ["KT mẫu đã biết", "NS1", "p24"]
+    },
+    {
+      "id": "ch10-cloze-038",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Chẩn đoán huyết thanh tìm kháng thể (KT) trong huyết thanh bệnh nhân",
+      "priority": 2,
+      "promptHtml": "<strong>Chẩn đoán huyết thanh tìm kháng thể (KT) trong huyết thanh bệnh nhân:</strong> Dùng <span class=\"cloze-blank\" data-idx=\"0\"></span> phát hiện <strong>KT kháng virus</strong> (gián tiếp). <span class=\"cloze-blank\" data-idx=\"1\"></span> xuất hiện sớm (~ngày 5 bệnh) phản ánh nhiễm cấp tính (VD: MAC-ELISA Dengue/VNNB B); <span class=\"cloze-blank\" data-idx=\"2\"></span> xuất hiện muộn, tồn tại lâu → cần lấy <strong>huyết thanh kép</strong> tìm <strong>động lực kháng thể</strong> (tăng hiệu giá ≥ 4 lần) để chẩn đoán bệnh cấp.",
+      "answers": ["KN mẫu đã biết", "IgM", "IgG"]
+    },
+    {
+      "id": "ch10-cloze-039",
+      "topic": "Câu 7: CÁC PHƯƠNG PHÁP CHẨN ĐOÁN PHÒNG THÍ NGHIỆM ĐỐI VỚI VIRUS",
+      "lead": "Test nhanh sàng lọc",
+      "priority": 2,
+      "promptHtml": "<strong>Test nhanh sàng lọc:</strong> Dựa trên miễn dịch sắc ký phát hiện nhanh KN hoặc KT. <em>Ưu:</em> đơn giản, nhanh, dùng rộng rãi ở tuyến cơ sở. <em>Nhược:</em> độ nhạy/đặc hiệu thấp hơn ELISA và PCR → trường hợp dương tính hoặc bệnh đặc biệt cần xét nghiệm khẳng định (VD: HIV sàng lọc ELISA 2 lần dương tính → khẳng định bằng <span class=\"cloze-blank\" data-idx=\"0\"></span>).",
+      "answers": ["Western Blot"]
+    },
+    {
+      "id": "ch10-cloze-040",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Khác biệt gốc về cấu trúc lớp ngoài",
+      "priority": 2,
+      "promptHtml": "<strong>Khác biệt gốc về cấu trúc lớp ngoài:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> có lớp ngoài cùng là <span class=\"cloze-blank\" data-idx=\"1\"></span> bền chặt; <span class=\"cloze-blank\" data-idx=\"2\"></span> có thêm lớp <strong>màng lipid kép (lipoprotein)</strong> phủ ngoài capsid, trên bề mặt gắn các <strong>gai glycoprotein (spike)</strong>.",
+      "answers": ["Virus trần", "vỏ protein capsid", "virus có vỏ bao ngoài"]
+    },
+    {
+      "id": "ch10-cloze-041",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ vị trí hấp phụ",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ vị trí hấp phụ:</strong> Ở virus trần, protein bề mặt <span class=\"cloze-blank\" data-idx=\"0\"></span> trực tiếp gắn vào thụ thể tế bào chủ; ở virus có vỏ bao, các <span class=\"cloze-blank\" data-idx=\"1\"></span> đảm nhận vai trò nhận biết thụ thể (VD: HA của cúm A gắn acid sialic, gp120 của HIV gắn CD4, protein S của Coronavirus).",
+      "answers": ["capsid", "gai glycoprotein bề mặt"]
+    },
+    {
+      "id": "ch10-cloze-042",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ tính chất kháng nguyên",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ tính chất kháng nguyên:</strong> Ở virus có vỏ bao, các gai glycoprotein bề mặt là <span class=\"cloze-blank\" data-idx=\"0\"></span> kích thích sinh kháng thể trung hòa bảo vệ, đồng thời rất dễ biến đổi (đột biến KN HA, NA ở cúm A gây dịch/khó chế vaccine); ở virus trần, kháng nguyên bề mặt chính nằm trên các <span class=\"cloze-blank\" data-idx=\"1\"></span> của vỏ capsid.",
+      "answers": ["kháng nguyên bề mặt chủ yếu", "capsomer"]
+    },
+    {
+      "id": "ch10-cloze-043",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ sức đề kháng với dung môi hòa tan lipid",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ sức đề kháng với dung môi hòa tan lipid:</strong> Do vỏ bao bản chất là <span class=\"cloze-blank\" data-idx=\"0\"></span>, virus có vỏ bao <strong>rất dễ bị bất hoạt bởi dung môi hòa tan lipid</strong> (ether, cồn, chloroform, xà phòng, chất tẩy rửa, muối mật) vì khi mất màng lipid, các gai bám bị phá hủy làm virus mất khả năng hấp phụ/gây nhiễm (VD: Cúm A, HIV, Dengue, VNNB B).",
+      "answers": ["màng lipid kép"]
+    },
+    {
+      "id": "ch10-cloze-044",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ sức đề kháng với pH và ngoại cảnh",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ sức đề kháng với pH và ngoại cảnh:</strong> Virus có vỏ bao thường <strong>kém bền với pH acid, nhiệt độ (bất hoạt ở 56°C/30 phút) và khô hanh</strong> nên khó sống sót qua đường tiêu hóa, thường lây qua đường hô hấp, máu, tình dục hoặc vectơ côn trùng. Ngược lại, <span class=\"cloze-blank\" data-idx=\"0\"></span> không có màng lipid nên <strong>bền vững hơn với dung môi lipid, pH acid dạ dày, muối mật và ngoại cảnh</strong> (dễ tồn tại trong nước/thực phẩm và lây đường phân–miệng như Rotavirus, HAV, Poliovirus).",
+      "answers": ["virus trần"]
+    },
+    {
+      "id": "ch10-cloze-045",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ cơ chế xâm nhập",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ cơ chế xâm nhập:</strong> Virus trần chỉ xâm nhập bằng <span class=\"cloze-blank\" data-idx=\"0\"></span>; virus có vỏ bao ngoài nhờ có màng lipid tương đồng với màng sinh chất nên có thể xâm nhập theo 2 cách: <span class=\"cloze-blank\" data-idx=\"1\"></span> (VD: HIV nhờ gp41) hoặc <strong>nhập bào nhờ thụ thể</strong> rồi dung hợp/phá endosome (VD: Cúm A, Dengue).",
+      "answers": ["nhập bào nhờ thụ thể", "dung hợp trực tiếp"]
+    },
+    {
+      "id": "ch10-cloze-046",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Liên hệ cơ chế giải phóng",
+      "priority": 2,
+      "promptHtml": "<strong>Liên hệ cơ chế giải phóng:</strong> Virus có vỏ bao thường giải phóng bằng <span class=\"cloze-blank\" data-idx=\"0\"></span> qua màng tế bào chủ (lấy màng tế bào làm vỏ bao ngoài — VD: Cúm A nhờ NA, HIV) hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span>, tế bào không nhất thiết vỡ ngay; virus trần thường tích tụ và giải phóng ồ ạt bằng <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": ["nảy chồi", "xuất bào", "phá hủy (ly giải) màng tế bào chủ"]
+    },
+    {
+      "id": "ch10-cloze-047",
+      "topic": "Câu 8: : LIÊN HỆ CẤU TRÚC VỎ BAO NGOÀI",
+      "lead": "Vận dụng vào phòng bệnh đặc hiệu (vaccine) & điều trị",
+      "priority": 2,
+      "promptHtml": "<strong>Vận dụng vào phòng bệnh đặc hiệu (vaccine) &amp; điều trị:</strong> Kháng nguyên gai bề mặt vỏ bao là đích thiết kế <span class=\"cloze-blank\" data-idx=\"0\"></span> tạo kháng thể trung hòa (VD: vaccine cúm A cập nhật hàng năm theo biến đổi HA/NA) và là đích của <span class=\"cloze-blank\" data-idx=\"1\"></span> chặn khâu bám/xâm nhập/giải phóng (VD: thuốc ức chế xâm nhập HIV; <span class=\"cloze-blank\" data-idx=\"2\"></span> ức chế Neuraminidase ngăn cúm A nảy chồi giải phóng).",
+      "answers": ["vaccine", "thuốc kháng virus", "Oseltamivir/Tamiflu"]
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "title": "B. Hai chu kỳ nhân lên của Phage",
+      "headers": [
+        "Tiêu chí",
+        "<strong>Phage độc — Chu kỳ sinh tan (ly giải)</strong>",
+        "<strong>Phage ôn hòa — Chu kỳ tiềm tan (lysogenic)</strong>"
+      ],
+      "rows": [
+        [
+          "<strong>Diễn biến sau khi bơm ADN</strong>",
+          "ADN phage điều khiển bộ máy VK tổng hợp thành phần phage mới → lắp ráp tạo nhiều phage hoàn chỉnh.",
+          "ADN phage <strong>tích hợp (gắn) vào ADN/NST của vi khuẩn</strong> (gọi là <strong>prophage</strong>), không nhân lên độc lập ngay."
+        ],
+        [
+          "<strong>Số phận tế bào vi khuẩn</strong>",
+          "<strong>Bị phá vỡ (ly giải)</strong> để giải phóng hàng loạt phage mới ra ngoài → vi khuẩn chết.",
+          "<strong>Không bị ly giải</strong>, tiếp tục sống, phân chia và truyền prophage cho các thế hệ sau → gọi là <strong>tế bào tiềm tan (tế bào sinh dung giải)</strong>."
+        ],
+        [
+          "<strong>Khả năng chuyển đổi</strong>",
+          "Chỉ gây ly giải tế bào.",
+          "Khi gặp <strong>điều kiện thuận lợi / tác nhân cảm ứng</strong> (tia UV, hóa chất…), prophage tách ra và <strong>chuyển sang chu kỳ ly giải</strong> (Slide ghi: <em>\"chuyển thành phage độc\"</em>) → nhân lên và phá vỡ VK."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-2",
+      "title": "Bảng 5.1. So sánh 4 cơ chế tổng hợp vật liệu di truyền (PPT Slide 19)",
+      "headers": [
+        "Nhóm virus",
+        "Bộ gen gốc",
+        "Cơ chế tạo mARN &amp; Protein",
+        "Cơ chế sao chép bộ gen mới",
+        "Enzym đặc biệt cần lưu ý",
+        "Ví dụ điển hình"
+      ],
+      "rows": [
+        [
+          "<strong>1. Virus ADN 2 sợi</strong>",
+          "ADN sợi kép",
+          "<span class=\"formula-inline\">ADN → mARN → Protein</span>",
+          "Sao chép trực tiếp từ ADN gốc tạo <strong>ADN mới</strong>",
+          "ADN polymerase (của TB chủ hoặc virus)",
+          "Adenovirus, Herpesvirus, Phage T4"
+        ],
+        [
+          "<strong>2. Virus ARN (+)</strong>",
+          "ARN sợi đơn dương",
+          "<strong>ARN (+) chính là mARN</strong> <span class=\"formula-inline\">→</span> dịch mã trực tiếp thành <strong>Protein</strong>",
+          "Tổng hợp mạch ARN (−) trung gian <span class=\"formula-inline\">→</span> sao chép <strong>ARN (+) mới</strong>",
+          "ARN polymerase phụ thuộc ARN (do virus dịch mã ra)",
+          "Dengue, Viêm não Nhật Bản B, Coronavirus"
+        ],
+        [
+          "<strong>3. Virus ARN (−)</strong>",
+          "ARN sợi đơn âm",
+          "<span class=\"formula-inline\">ARN (−) → ARN (+) [mARN] → Protein</span>",
+          "Dùng ARN (+) làm khuôn sao chép lại <strong>ARN (−) mới</strong>",
+          "<strong>Bắt buộc mang sẵn ARN polymerase</strong> trong virion",
+          "Virus Cúm A (8 đoạn ARN), Sởi, Dại"
+        ],
+        [
+          "<strong>4. Retrovirus</strong>",
+          "<strong>2 sợi ARN</strong> + men RT",
+          "<span class=\"formula-inline\">ARN → (<em>RT</em>) ADN trung gian → (<em>Integrase</em>) ADN TB chủ (Provirus) → mARN → Protein</span>",
+          "Phiên mã từ <strong>ADN provirus</strong> tích hợp trong NST TB chủ tạo <strong>ARN virus mới</strong>",
+          "<strong>Reverse transcriptase (RT)</strong>, Integrase, Protease",
+          "<strong>HIV</strong> (HIV-1, HIV-2)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-3",
+      "title": "Bảng 5.2. Tóm tắt Cấu trúc cơ bản vs Cấu trúc riêng & Ý nghĩa",
+      "headers": [
+        "Phân loại",
+        "Thành phần",
+        "Bản chất",
+        "Sự có mặt",
+        "Chức năng &amp; Ý nghĩa nổi bật"
+      ],
+      "rows": [
+        [
+          "<strong>Cấu trúc cơ bản</strong> <em>(Nucleocapsid)</em>",
+          "<strong>Acid nucleic (AN)</strong>",
+          "ADN (đơn/kép) <strong>hoặc</strong> ARN (đơn +/−; <code><span class=\"tag-supplement\">[BỔ SUNG]</span></code> kép)",
+          "<strong>Bắt buộc</strong> ở mọi virus",
+          "Mang mã di truyền; quyết định khả năng gây nhiễm &amp; chu kỳ nhân lên; mang tính KN đặc hiệu (theo slide)."
+        ],
+        [
+          "<strong>Cấu trúc cơ bản</strong> <em>(Nucleocapsid)</em>",
+          "<strong>Vỏ Capsid</strong>",
+          "Protein (gồm các capsomer; đối xứng khối/xoắn/phức hợp)",
+          "<strong>Bắt buộc</strong> ở mọi virus",
+          "Bảo vệ AN; ổn định hình thái–kích thước; mang tính KN đặc hiệu; <strong>giúp hấp phụ ở virus trần</strong>."
+        ],
+        [
+          "<strong>Cấu trúc riêng</strong>",
+          "<strong>Vỏ bao ngoài (Envelope) &amp; gai</strong>",
+          "Lipoprotein, glycoprotein (màng lipid kép + gai nhú spike)",
+          "Chỉ ở <strong>virus có vỏ bao</strong>",
+          "Hấp phụ (gai glycoprotein); lắp ráp &amp; giải phóng (nảy chồi); ổn định hình thái; mang KN bề mặt. <strong>Nhạy dung môi hòa tan lipid</strong>."
+        ],
+        [
+          "<strong>Cấu trúc riêng</strong>",
+          "<strong>Enzym cấu trúc</strong>",
+          "Protein enzym (NA, ADN/ARN pol, RT, Integrase, Protease)",
+          "Chỉ ở một số virus",
+          "Đảm nhiệm khâu riêng trong chu kỳ nhân lên (đích của thuốc kháng virus); mang tính KN đặc hiệu."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-4",
+      "title": "Bảng 5.3. Tóm tắt 6 nhóm hậu quả của sự nhân lên của virus",
+      "headers": [
+        "Nhóm hậu quả",
+        "Cơ chế / Đặc điểm cốt lõi",
+        "Cấp độ &amp; Ví dụ",
+        "Lưu ý tránh nhầm"
+      ],
+      "rows": [
+        [
+          "<strong>1. Hủy hoại tế bào (CPE)</strong>",
+          "Đình trệ chuyển hóa TB chủ, thoái hóa, ly giải màng TB → chết TB.",
+          "Cấp TB &amp; mô (Cúm, Bại liệt, Herpes).",
+          "Hậu quả hay gặp nhất trong nhiễm cấp tính."
+        ],
+        [
+          "<strong>2. Tạo hạt vùi (tiểu thể)</strong>",
+          "Tích tụ hạt/thành phần virus trong nhân hoặc bào tương.",
+          "Cấp TB — có giá trị chẩn đoán (tiểu thể <strong>Negri</strong> ở virus Dại).",
+          "Quan sát được dưới KHV quang học (không phải nhìn trực tiếp từng hạt VR)."
+        ],
+        [
+          "<strong>3. Tạo TB khổng lồ (hợp bào)</strong>",
+          "Virus vỏ bao gây hòa màng nhiều TB lân cận thành hợp bào đa nhân.",
+          "Cấp TB/mô (Sởi, RSV, HIV, Herpes).",
+          "Giúp virus lây trực tiếp qua màng, né kháng thể dịch thể."
+        ],
+        [
+          "<strong>4. Sai lạc NST</strong>",
+          "Đứt gãy, phân mảnh, sắp xếp lại NST TB chủ.",
+          "<strong>Dị tật bẩm sinh, thai chết lưu</strong> (Rubella, CMV); <strong>sinh khối u</strong>.",
+          "Dị tật thai do nhiều cơ chế phối hợp, không chỉ riêng sai lạc NST."
+        ],
+        [
+          "<strong>5. Tích hợp AN / Nhiễm dai dẳng</strong>",
+          "Chuyển thể gây ung thư; đổi KN bề mặt; đổi tính chất TB; <strong>tạo TB tiềm tan</strong> (prophage); nhiễm tiềm tàng/mạn/chậm.",
+          "HPV, HBV, HIV, HSV; vi khuẩn mang prophage.",
+          "Chỉ dùng <em>\"tế bào tiềm tan\"</em> cho hệ <strong>vi khuẩn – phage</strong>."
+        ],
+        [
+          "<strong>6. Tạo hạt khuyết &amp; Sản xuất Interferon</strong>",
+          "Hạt khuyết (chỉ có capsid, không AN) không gây nhiễm nhưng có KN. TB tiết <strong>Interferon</strong> cảm ứng TB lân cận tổng hợp protein kháng virus.",
+          "Phản ứng phòng vệ tự nhiên sớm (IFN đặc hiệu loài, không đặc hiệu virus).",
+          "IFN <strong>không diệt trực tiếp virus</strong>; tránh gọi sản phẩm là <em>\"protein độc\"</em>."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-5",
+      "title": "Bảng 5.4. So sánh nhanh Virus trần vs Virus có vỏ bao ngoài (Phục vụ Câu 8)",
+      "headers": [
+        "Tiêu chí",
+        "<strong>Virus trần</strong> (Không có envelope)",
+        "<strong>Virus có vỏ bao ngoài</strong> (Có envelope)"
+      ],
+      "rows": [
+        [
+          "<strong>Lớp ngoài cùng</strong>",
+          "Vỏ protein <strong>capsid</strong>",
+          "Màng <strong>lipid kép</strong> (lipoprotein) gắn gai <strong>glycoprotein</strong>"
+        ],
+        [
+          "<strong>Vị trí bám (hấp phụ)</strong>",
+          "Protein trên bề mặt <strong>capsid</strong>",
+          "Các <strong>gai glycoprotein</strong> (VD: HA cúm, gp120 HIV, S coronavirus)"
+        ],
+        [
+          "<strong>Cơ chế xâm nhập</strong>",
+          "Nhập bào nhờ thụ thể",
+          "<strong>Dung hợp trực tiếp</strong> HOẶC <strong>nhập bào nhờ thụ thể</strong>"
+        ],
+        [
+          "<strong>Cơ chế giải phóng điển hình</strong>",
+          "<strong>Phá hủy (ly giải) màng TB chủ</strong>",
+          "<strong>Nảy chồi</strong> (lấy màng TB chủ) hoặc <strong>xuất bào</strong>"
+        ],
+        [
+          "<strong>Sức đề kháng dung môi lipid, pH, nhiệt</strong>",
+          "<strong>Bền vững hơn</strong> (chịu được ether, cồn yếu, acid dạ dày, muối mật → hay lây đường tiêu hóa)",
+          "<strong>Dễ bị bất hoạt</strong> bởi dung môi hòa tan lipid (ether, cồn, xà phòng, muối mật), pH acid, khô hanh, 56°C/30 phút"
+        ]
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ch10-mcq-01",
+      "topic": "Lịch sử phát hiện & định nghĩa virus",
+      "priority": 1,
+      "question": "Hai mốc lịch sử phát hiện virus và lần đầu quan sát được virus bằng kính hiển vi điện tử cùng tên gọi hạt virus hoàn chỉnh là gì?",
+      "options": [
+        "Phát hiện năm 1892, quan sát bằng KHVĐT năm 1940; hạt hoàn chỉnh gọi là virion",
+        "Phát hiện năm 1902, quan sát bằng KHVĐT năm 1930; hạt hoàn chỉnh gọi là prion",
+        "Phát hiện năm 1882, quan sát bằng KHVĐT năm 1950; hạt hoàn chỉnh gọi là viroid",
+        "Phát hiện năm 1892, quan sát bằng KHV quang học năm 1940; hạt hoàn chỉnh gọi là capsomer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo bài giảng Chương 10, virus được phát hiện năm 1892, quan sát lần đầu bằng kính hiển vi điện tử năm 1940, và hạt virus hoàn chỉnh được gọi là virion."
+    },
+    {
+      "id": "ch10-mcq-02",
+      "topic": "4 tính chất phân biệt virus với vi khuẩn",
+      "priority": 1,
+      "question": "Tập hợp nào nêu ĐÚNG 4 tính chất cơ bản phân biệt virus với vi khuẩn?",
+      "options": [
+        "Có cấu trúc tế bào nhân sơ; chứa cả ADN và ARN; sinh sản phân đôi; nhạy cảm kháng sinh",
+        "Chưa có cấu trúc tế bào; chỉ chứa 1 loại acid nucleic (ADN hoặc ARN); sinh sản bằng sao chép từ vật liệu di truyền; không nhạy cảm với kháng sinh kháng khuẩn thông thường",
+        "Có ribosome 70S; chỉ chứa 1 loại acid nucleic; sao chép từ vật liệu di truyền; nhạy cảm với penicillin",
+        "Chưa có cấu trúc tế bào; chứa đồng thời ADN và ARN; sinh sản nảy chồi; kháng kháng sinh"
+      ],
+      "correctIndex": 1,
+      "explanation": "4 tiêu chí phân biệt virus với vi khuẩn gồm: (1) chưa có cấu trúc tế bào, (2) chỉ chứa 1 loại AN (ADN hoặc ARN), (3) sinh sản bằng sao chép từ VLDT, (4) không nhạy cảm với kháng sinh kháng khuẩn thông thường."
+    },
+    {
+      "id": "ch10-mcq-03",
+      "topic": "Tính ký sinh nội bào bắt buộc & bẫy enzym",
+      "priority": 1,
+      "question": "Giải thích nào sau đây là CHÍNH XÁC nhất về lý do virus bắt buộc phải ký sinh nội bào trong tế bào sống?",
+      "options": [
+        "Vì virus hoàn toàn không có bất kỳ loại enzym nào trong cấu trúc của nó",
+        "Vì virus không có hoặc thiếu các enzym hô hấp, chuyển hóa và bộ máy dịch mã (ribosome) nên không tự tạo năng lượng hay tổng hợp protein ngoài tế bào sống",
+        "Vì virus cần vỏ peptidoglycan của tế bào chủ để tự phân đôi tế bào",
+        "Vì virus có kích thước quá nhỏ nên không thể bám dính trên mặt thạch dinh dưỡng"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tránh bẫy viết 'virus không có bất kỳ enzym nào': virus thiếu enzym hô hấp, chuyển hóa và ribosome nên phải ký sinh nội bào bắt buộc, nhưng nhiều virus vẫn mang enzym cấu trúc chuyên biệt (như RT, ARN polymerase, Neuraminidase)."
+    },
+    {
+      "id": "ch10-mcq-04",
+      "topic": "Kích thước & hình thể virus",
+      "priority": 1,
+      "question": "Kích thước điển hình, đơn vị đo và 4 dạng hình thể cơ bản của virus là gì?",
+      "options": [
+        "Khoảng 0,5–2 nm, không quan sát được bằng KHVĐT; chỉ có dạng đối xứng phức hợp",
+        "Khoảng 20–300 µm (đơn vị micromet), giữ lại trên nến lọc vi khuẩn; 4 dạng cầu, que, xoắn, phẩy",
+        "Khoảng 1–10 µm, quan sát tốt bằng KHV quang học vật kính dầu; chỉ có 2 dạng cầu và khối",
+        "Khoảng 20–300 nm (đơn vị nanomet), lọt nến lọc vi khuẩn, quan sát bằng KHVĐT; 4 dạng cơ bản là hình cầu, hình khối (đa diện), hình sợi, hình que"
+      ],
+      "correctIndex": 3,
+      "explanation": "Virus có kích thước điển hình 20–300 nm (đơn vị nanomet, tránh nhầm µm của vi khuẩn), lọt qua nến lọc vi khuẩn, phải quan sát bằng kính hiển vi điện tử; gồm 4 dạng cơ bản: cầu, khối, sợi, que (và tổ hợp phức tạp)."
+    },
+    {
+      "id": "ch10-mcq-05",
+      "topic": "Cấu trúc cơ bản vs Cấu trúc riêng",
+      "priority": 1,
+      "question": "Cách phân chia nào sau đây ĐÚNG về cấu trúc cơ bản (bắt buộc ở mọi virus) và cấu trúc riêng (chỉ có ở một số virus)?",
+      "options": [
+        "Cấu trúc cơ bản gồm Acid nucleic và vỏ Capsid (hợp thành nucleocapsid); cấu trúc riêng gồm Vỏ bao ngoài (envelope) và Enzym",
+        "Cấu trúc cơ bản gồm Acid nucleic, vỏ Capsid và vỏ bao ngoài; cấu trúc riêng chỉ gồm Enzym",
+        "Cấu trúc cơ bản chỉ gồm Acid nucleic; cấu trúc riêng gồm vỏ Capsid, Envelope và Enzym",
+        "Virus trần là virus không có vỏ Capsid mà chỉ có lõi Acid nucleic trần"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mọi virus đều có cấu trúc cơ bản là Acid nucleic + vỏ Capsid (nucleocapsid); vỏ bao ngoài (envelope) và enzym là cấu trúc riêng. Virus trần vẫn có vỏ Capsid, chỉ không có lớp vỏ bao ngoài lipid."
+    },
+    {
+      "id": "ch10-mcq-06",
+      "topic": "Đặc điểm & chức năng Acid nucleic",
+      "priority": 2,
+      "question": "Theo bài giảng Chương 10, phát biểu nào KHÔNG ĐÚNG về Acid nucleic (AN) của virus?",
+      "options": [
+        "AN mang mật mã di truyền đặc trưng và quyết định chu kỳ nhân lên trong tế bào cảm thụ",
+        "Mỗi virus chỉ chứa 1 loại AN là ADN hoặc ARN, chiếm khoảng 1–2% trọng lượng hạt virus theo bài giảng",
+        "AN quyết định khả năng gây nhiễm trùng với tế bào và mang tính kháng nguyên đặc hiệu virus (theo slide)",
+        "AN giúp virus trực tiếp bám vào thụ thể trên màng tế bào cảm thụ ở giai đoạn hấp phụ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chức năng hấp phụ lên thụ thể tế bào chủ do vỏ Capsid (ở virus trần) hoặc gai glycoprotein trên vỏ bao ngoài (ở virus có envelope) đảm nhận, không phải do lõi Acid nucleic."
+    },
+    {
+      "id": "ch10-mcq-07",
+      "topic": "Vỏ Capsid — Đối xứng & chức năng",
+      "priority": 1,
+      "question": "Nhận định nào sau đây ĐÚNG về cấu tạo, kiểu đối xứng và chức năng của vỏ Capsid?",
+      "options": [
+        "Capsid bản chất protein gồm các đơn vị capsomer (đối xứng khối như Adenovirus/Dengue, xoắn như Cúm A/TMV, phức hợp như Phage T4), bảo vệ AN, ổn định hình thái, mang tính KN và giúp virus trần bám vào tế bào cảm thụ",
+        "Capsid bản chất là màng lipid kép, có chức năng bảo vệ AN và chỉ tham gia hấp phụ ở virus có vỏ bao ngoài",
+        "Capsid cấu tạo từ các gai spike; Cúm A có đối xứng khối còn Adenovirus có đối xứng xoắn",
+        "Capsid chỉ có chức năng bảo vệ AN, không mang tính kháng nguyên"
+      ],
+      "correctIndex": 0,
+      "explanation": "Capsid cấu tạo từ các capsomer bản chất protein, có 3 kiểu đối xứng (khối, xoắn, phức hợp) và đảm nhận 4 chức năng gồm bảo vệ AN, giữ hình thái–kích thước, mang tính kháng nguyên và giúp bám vào TB cảm thụ đối với virus trần."
+    },
+    {
+      "id": "ch10-mcq-08",
+      "topic": "Vỏ bao ngoài (Envelope) — Bản chất & ví dụ",
+      "priority": 1,
+      "question": "Phát biểu nào sau đây ĐÚNG về lớp vỏ bao ngoài (Envelope) của virus?",
+      "options": [
+        "Vỏ bao ngoài chỉ có chức năng ổn định hình dạng, không mang tính kháng nguyên bề mặt",
+        "Mọi virus có vỏ bao ngoài đều bắt buộc chứa đúng 3 protein S, E, M trên màng vỏ",
+        "Bản chất lipoprotein/glycoprotein (màng lipid kép từ màng TB chủ gắn protein virus và gai spike); ví dụ protein S, E, M là thành phần đặc trưng của Coronavirus (không phải bắt buộc của mọi virus có vỏ bao)",
+        "Vỏ bao ngoài có bản chất peptidoglycan giúp virus chịu được ether và cồn 70°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tránh bẫy ghi protein S, E, M như thành phần chung của mọi virus có vỏ bao: S (bám), E (lắp ráp/giải phóng), M (ổn định màng) là ví dụ của Coronavirus; còn Cúm A có HA/NA, HIV có gp120/gp41."
+    },
+    {
+      "id": "ch10-mcq-09",
+      "topic": "Enzym cấu trúc & đích thuốc kháng virus",
+      "priority": 2,
+      "question": "Cặp enzym cấu trúc mang trong hạt virus và thuốc kháng virus tác động đặc hiệu tương ứng nào sau đây là ĐÚNG?",
+      "options": [
+        "Neuraminidase bị ức chế bởi AZT; Reverse transcriptase bị ức chế bởi Tamiflu",
+        "Lysozym ở HIV bị ức chế bởi Oseltamivir; ADN polymerase ở Cúm A bị ức chế bởi Penicillin",
+        "Reverse transcriptase (RT ở HIV) bị ức chế bởi AZT; Neuraminidase (NA ở Cúm A) bị ức chế bởi Oseltamivir (Tamiflu)",
+        "Enzym hô hấp của virus bị ức chế bởi kháng sinh nhóm Beta-lactam"
+      ],
+      "correctIndex": 2,
+      "explanation": "Enzym cấu trúc của virus là đích tác động quan trọng của thuốc kháng virus: AZT ức chế Reverse transcriptase (RT) của HIV, còn Oseltamivir (Tamiflu) ức chế Neuraminidase (NA) của virus cúm A."
+    },
+    {
+      "id": "ch10-mcq-10",
+      "topic": "Envelope vs Virus trần — Sức đề kháng & đường lây",
+      "priority": 1,
+      "question": "So với virus có vỏ bao ngoài (envelope), đặc điểm sức đề kháng và đường lây điển hình của virus trần là gì?",
+      "options": [
+        "Virus trần bền vững hơn với dung môi hòa tan lipid, pH acid dạ dày, muối mật và ngoại cảnh nên dễ tồn tại trong nước/thực phẩm và lây đường phân–miệng (như HAV, Rotavirus, Poliovirus)",
+        "Cả virus trần và virus có vỏ bao ngoài đều có sức đề kháng giống hệt nhau với ether và xà phòng",
+        "Virus có vỏ bao ngoài bền vững với muối mật và acid dạ dày nên chủ yếu lây qua đường phân–miệng",
+        "Virus trần rất dễ bị bất hoạt bởi ether, cồn, muối mật và pH acid dạ dày nên chỉ lây qua đường máu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Virus có vỏ bao ngoài (màng lipid kép) rất nhạy với dung môi hòa tan lipid (ether, cồn, xà phòng, muối mật) và pH acid; ngược lại virus trần bền hơn với các yếu tố này nên hay lây qua đường tiêu hóa (phân–miệng)."
+    },
+    {
+      "id": "ch10-mcq-11",
+      "topic": "Vận dụng cấu trúc vỏ bao vào sát khuẩn",
+      "priority": 2,
+      "question": "Vì sao rửa tay bằng xà phòng hoặc sát khuẩn bằng cồn 70° rất hiệu quả trong phòng chống virus có vỏ bao ngoài (như Cúm A, SARS-CoV-2, HIV)?",
+      "options": [
+        "Vì xà phòng và cồn 70° cắt đứt trực tiếp chuỗi acid nucleic bên trong lõi capsid",
+        "Vì xà phòng kích thích tế bào da tiết Interferon tiêu diệt trực tiếp hạt virus",
+        "Vì xà phòng và cồn hòa tan lớp màng lipid kép của vỏ bao ngoài, kéo theo phá hủy các gai glycoprotein bề mặt khiến virus mất khả năng hấp phụ và gây nhiễm",
+        "Vì cồn 70° làm đông đặc lớp peptidoglycan bên ngoài vỏ capsid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dung môi hòa tan lipid (xà phòng, cồn 70°, ether) phá hủy màng lipid kép của envelope làm mất các gai bám glycoprotein (HA, S, gp120), khiến virus không thể gắn vào thụ thể tế bào chủ; còn virus trần cần vệ sinh ăn uống, nhiệt cao hoặc Clo/Javen."
+    },
+    {
+      "id": "ch10-mcq-12",
+      "topic": "5 giai đoạn nhân lên — Giai đoạn 1 (Hấp phụ)",
+      "priority": 1,
+      "question": "Trong giai đoạn hấp phụ của virus lên tế bào cảm thụ (xảy ra tốt nhất ở 37°C), vị trí phân tử gắn của virus nằm ở đâu?",
+      "options": [
+        "Ở cả virus trần và virus có vỏ bao ngoài đều nằm trên lớp màng lipid kép",
+        "Virus hấp phụ không đặc hiệu lên bất kỳ tế bào sống nào mà không cần sự ăn khớp với thụ thể",
+        "Ở virus trần nằm trên bề mặt vỏ capsid; ở virus có vỏ bao ngoài là các gai glycoprotein bề mặt (spike)",
+        "Ở virus trần nằm trên lõi acid nucleic; ở virus có vỏ bao ngoài nằm trên các capsomer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hấp phụ chỉ xảy ra khi phân tử bám của virus và thụ thể (receptor) tế bào hoàn toàn ăn khớp nhau: ở virus trần vị trí gắn nằm trên vỏ capsid, còn ở virus có vỏ bao ngoài là các gai glycoprotein bề mặt."
+    },
+    {
+      "id": "ch10-mcq-13",
+      "topic": "5 giai đoạn nhân lên — Giai đoạn 2 (Xâm nhập & cởi áo)",
+      "priority": 1,
+      "question": "Theo phân loại chi tiết giai đoạn xâm nhập (giai đoạn 2), cơ chế xâm nhập của 3 nhóm virus nào sau đây là ĐÚNG?",
+      "options": [
+        "Virus trần xâm nhập bằng dung hợp trực tiếp; virus có vỏ bao ngoài chỉ bơm AN; Phage nhập bào nhờ thụ thể",
+        "Virus có vỏ bao ngoài xâm nhập bằng dung hợp trực tiếp hoặc nhập bào nhờ thụ thể; virus trần bằng nhập bào nhờ thụ thể; Phage bằng bơm AN; sau đó xảy ra giải phóng lõi (cởi áo) nhờ enzym tế bào chủ",
+        "Tất cả virus động vật và Phage đều xâm nhập bằng cơ chế dung hợp màng trực tiếp và giữ nguyên vỏ capsid khi sao chép",
+        "Virus trần và virus có vỏ bao đều để lại vỏ capsid ngoài màng tế bào giống như Phage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Giai đoạn 2 tách 3 kiểu xâm nhập: virus có vỏ bao ngoài (dung hợp trực tiếp hoặc nhập bào nhờ thụ thể), virus trần (nhập bào nhờ thụ thể), Phage (bơm AN); sau xâm nhập ở virus động vật cần bước giải phóng lõi (cởi áo) phân hủy vỏ capsid."
+    },
+    {
+      "id": "ch10-mcq-14",
+      "topic": "Bẫy thuật ngữ Lysozym vs Lysosome ở Phage",
+      "priority": 1,
+      "question": "Khi xâm nhập vi khuẩn, thực khuẩn thể (Phage) sử dụng thành phần nào ở đầu ống đuôi để tạo lỗ thủng trên vách vi khuẩn và tránh lỗi trượt chữ kinh điển trên slide?",
+      "options": [
+        "Enzym Reverse transcriptase",
+        "Enzym Neuraminidase làm tan màng nhầy",
+        "Bào quan lysosome (tiêu thể)",
+        "Enzym lysozym (thủy phân vách vi khuẩn), sau đó bao đuôi ngoài co lại đẩy ống cứng bơm ADN vào trong"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slide 20 (2026) và Slide 24 (PPT) có lỗi trượt chữ 'lysosome' (bào quan của tế bào nhân thực); thuật ngữ khoa học chính xác bắt buộc viết là enzym lysozym ở đầu ống đuôi phá vách vi khuẩn để bơm ADN."
+    },
+    {
+      "id": "ch10-mcq-15",
+      "topic": "4 cơ chế tổng hợp AN — Virus ADN 2 sợi",
+      "priority": 1,
+      "question": "Trong cơ chế tổng hợp vật liệu di truyền của virus ADN 2 sợi (như Adenovirus, Herpesvirus, Phage T4), phát biểu nào tránh đúng bẫy sơ đồ rút gọn trên Slide 19?",
+      "options": [
+        "ADN virus đi trực tiếp vào ribosome làm khuôn dịch mã ra protein không cần tạo mARN",
+        "ADN virus phiên mã tạo mARN để dịch mã tổng hợp protein; đồng thời ADN mới cho virion con được sao chép trực tiếp từ ADN gốc",
+        "ADN virus phiên mã tạo mARN, sau đó mARN dịch mã ngược tạo ra các phân tử ADN bộ gen mới",
+        "Virus ADN 2 sợi bắt buộc dùng enzym Reverse transcriptase để tổng hợp ADN mới"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tránh hiểu sai mũi tên rút gọn ở Slide 19 ('ADN → mARN → protein và ADN virus'): ở virus ADN 2 sợi, mARN dùng để dịch mã tạo protein, còn ADN bộ gen mới được sao chép trực tiếp từ ADN gốc."
+    },
+    {
+      "id": "ch10-mcq-16",
+      "topic": "4 cơ chế tổng hợp AN — Virus ARN (+) vs ARN (−)",
+      "priority": 1,
+      "question": "Điểm khác biệt cốt lõi giữa virus ARN sợi dương (+) (Dengue, JEV, Coronavirus) và virus ARN sợi âm (−) (Cúm A, Sởi, Dại) trong giai đoạn sinh tổng hợp là gì?",
+      "options": [
+        "Cả virus ARN (+) và ARN (−) đều phải sao mã ngược qua ADN trung gian tích hợp vào nhân tế bào chủ",
+        "Virus ARN (+) chỉ tổng hợp protein mà không cần tạo mạch ARN (−) trung gian khi sao chép bộ gen mới",
+        "ARN (+) đóng vai trò trực tiếp như mARN để dịch mã ngay; còn ARN (−) không dịch mã trực tiếp được nên bắt buộc phải mang sẵn enzym ARN polymerase trong virion để tổng hợp ARN (+)/mARN",
+        "ARN (−) đóng vai trò trực tiếp như mARN; còn ARN (+) bắt buộc mang sẵn ARN polymerase trong hạt virion"
+      ],
+      "correctIndex": 2,
+      "explanation": "ARN (+) đóng vai trò trực tiếp là mARN nên dịch mã ngay tạo protein (kể cả ARN polymerase để sao chép qua mạch âm trung gian); ngược lại ARN (−) không dịch mã trực tiếp được nên bắt buộc mang sẵn ARN polymerase trong virion."
+    },
+    {
+      "id": "ch10-mcq-17",
+      "topic": "4 cơ chế tổng hợp AN — Retrovirus (Bẫy bộ gen)",
+      "priority": 1,
+      "question": "Mô tả nào ĐÚNG về bộ gen và cơ chế tổng hợp vật liệu di truyền của nhóm Retrovirus (điển hình là HIV)?",
+      "options": [
+        "ARN virus đóng vai trò trực tiếp là mARN, không cần enzym sao chép ngược RT",
+        "Bộ gen gồm 2 sợi ARN (2 bản sao sợi đơn) + enzym RT; sao mã ngược ARN → ADN trung gian → tích hợp ADN tế bào chủ nhờ Integrase (provirus) → phiên mã tạo mARN và ARN virus mới",
+        "Bộ gen là ADN 2 sợi tích hợp nhờ lysozym tạo prophage",
+        "Bộ gen là 1 phân tử ARN sợi kép (giống Rotavirus), sao chép hoàn toàn trong bào tương không qua giai đoạn ADN"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tránh nhầm 2 bản sao ARN sợi đơn của HIV với ARN sợi kép của Rotavirus: Retrovirus dùng RT sao mã ngược ARN → ADN trung gian, Integrase tích hợp tạo provirus, từ đó phiên mã tạo mARN (cắt polyprotein bằng protease) và ARN bộ gen mới."
+    },
+    {
+      "id": "ch10-mcq-18",
+      "topic": "Giai đoạn 4 (Lắp ráp) — Hạt virus không hoàn chỉnh",
+      "priority": 1,
+      "question": "Trong giai đoạn lắp ráp tạo hạt virus mới, 'hạt virus không hoàn chỉnh' (hạt khuyết) có đặc điểm gì?",
+      "options": [
+        "Chỉ có vỏ capsid, thiếu lõi acid nucleic nên không có khả năng gây nhiễm nhưng vẫn mang tính kháng nguyên đặc hiệu",
+        "Chỉ có lõi acid nucleic mà không có vỏ capsid, vẫn có khả năng gây nhiễm mạnh",
+        "Là các tiểu thể tích tụ trong nhân tế bào chủ có thể quan sát bằng kính hiển vi quang học",
+        "Có đầy đủ lõi acid nucleic và vỏ capsid nhưng không có gai bề mặt, vẫn gây nhiễm bình thường"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quá trình lắp ráp lỗi tạo hạt virus không hoàn chỉnh chỉ có vỏ capsid mà thiếu lõi AN — không gây nhiễm trùng nhưng vẫn mang tính kháng nguyên đặc hiệu của virus."
+    },
+    {
+      "id": "ch10-mcq-19",
+      "topic": "Giai đoạn 5 (Giải phóng) — 3 cơ chế (Bẫy Xuất bào)",
+      "priority": 1,
+      "question": "Quá trình giải phóng hạt virus mới ra khỏi tế bào chủ (giai đoạn 5) có thể xảy ra theo ĐẦY ĐỦ các cơ chế nào?",
+      "options": [
+        "Chỉ có 2 cơ chế là Nảy chồi và Phá hủy (ly giải) màng tế bào chủ",
+        "Chỉ có 2 cơ chế là Nhập bào và Dung hợp màng trực tiếp",
+        "Bơm acid nucleic, Phân đôi tế bào và Tạo bào tử",
+        "3 cơ chế: Nảy chồi (thường ở virus có vỏ bao ngoài), Xuất bào (bóng màng bào quan hòa màng sinh chất) và Phá hủy/ly giải màng tế bào chủ (thường ở virus trần)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bẫy rất hay gặp khi học theo bản tóm tắt K79 cũ là bỏ quên cơ chế thứ 3: giai đoạn 5 gồm đủ 3 cơ chế là Nảy chồi, Xuất bào và Phá hủy (ly giải) màng tế bào chủ."
+    },
+    {
+      "id": "ch10-mcq-20",
+      "topic": "Bacteriophage — Định nghĩa & cấu trúc",
+      "priority": 2,
+      "question": "Cấu trúc điển hình của thực khuẩn thể Phage T4 gồm những phần nào?",
+      "options": [
+        "Đối xứng phức hợp gồm 3 phần: Đầu hình khối đa diện chứa lõi ADN; Đuôi dạng xoắn gồm ống cứng bên trong và bao xoắn co rút bên ngoài; và Lông đuôi (sợi đuôi) giúp bám cố định vào vi khuẩn",
+        "Gồm nhân chuẩn, màng tế bào và lông roi giúp di chuyển chủ động tìm vi khuẩn",
+        "Đối xứng khối đơn giản chỉ có lõi ARN và vỏ bao ngoài lipid kép",
+        "Đối xứng xoắn hình sợi dài giống virus khảm thuốc lá, không có phần đầu và đuôi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bacteriophage là virus có tế bào cảm thụ là vi khuẩn; Phage T4 có đối xứng phức hợp gồm đầu đa diện chứa ADN, đuôi xoắn (2 ống lồng nhau: trong cứng, ngoài xoắn co rút) và các sợi lông đuôi để bám đặc hiệu."
+    },
+    {
+      "id": "ch10-mcq-21",
+      "topic": "Phage độc vs Phage ôn hòa & Ứng dụng",
+      "priority": 1,
+      "question": "Nhận định nào sau đây ĐÚNG về hai chu kỳ nhân lên và ứng dụng của Phage?",
+      "options": [
+        "Thuật ngữ chuẩn của ADN phage tích hợp vào vi khuẩn là protophage, và Phage không có ứng dụng trong phân loại vi khuẩn",
+        "Phage ôn hòa tích hợp ADN vào NST vi khuẩn tạo prophage (tế bào tiềm tan) phân chia cùng vi khuẩn và có thể chuyển sang chu kỳ ly giải khi có tác nhân cảm ứng (UV, hóa chất); Phage ứng dụng chẩn đoán/phân loại VK, nghiên cứu di truyền–tải nạp và điều trị nhiễm khuẩn",
+        "Phage ôn hòa luôn phá vỡ ngay tế bào vi khuẩn ngay sau khi bơm ADN vào bào tương",
+        "Phage độc tích hợp ADN vào NST vi khuẩn tạo prophage và không làm chết vi khuẩn"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phage độc gây chu kỳ sinh tan (ly giải chết vi khuẩn); Phage ôn hòa gây chu kỳ tiềm tan tạo prophage (tránh lỗi đánh máy 'protophage' của K79) trong tế bào tiềm tan, có thể chuyển sang ly giải khi cảm ứng. Phage có 3 ứng dụng chính: chẩn đoán/phân loại VK, nghiên cứu di truyền–tải nạp, và phòng/điều trị bệnh nhiễm khuẩn."
+    },
+    {
+      "id": "ch10-mcq-22",
+      "topic": "6 hậu quả nhân lên của virus",
+      "priority": 1,
+      "question": "Ghép cặp nào sau đây ĐÚNG giữa hậu quả của quá trình virus nhân lên và đặc điểm/ví dụ minh họa?",
+      "options": [
+        "Tạo tiểu thể Negri (virus Dại) là hậu quả sai lạc NST, chỉ quan sát được bằng kính hiển vi điện tử",
+        "Hủy hoại tế bào (CPE) là hậu quả hiếm gặp nhất trong các nhiễm virus cấp tính",
+        "Tạo hạt virus không hoàn chỉnh làm tăng độc lực gây nhiễm trùng cấp cho tế bào lân cận",
+        "Tạo tế bào khổng lồ đa nhân (hợp bào) gặp ở một số virus có vỏ bao (Sởi, RSV, HIV), giúp virus lan truyền trực tiếp giữa các tế bào mà né tránh kháng thể dịch thể"
+      ],
+      "correctIndex": 3,
+      "explanation": "CPE là hậu quả hay gặp nhất trong nhiễm cấp; hạt vùi như tiểu thể Negri (Dại) quan sát được dưới KHV quang học; hợp bào đa nhân (Sởi, RSV, HIV) giúp virus lây trực tiếp qua màng tế bào tránh kháng thể dịch thể."
+    },
+    {
+      "id": "ch10-mcq-23",
+      "topic": "Hậu quả nhân lên — Sai lạc NST, tích hợp & bẫy thuật ngữ",
+      "priority": 2,
+      "question": "Phát biểu nào sau đây đúng về sai lạc nhiễm sắc thể, tích hợp acid nucleic và cách dùng thuật ngữ 'tế bào tiềm tan'?",
+      "options": [
+        "Sai lạc NST ở tế bào chủ chỉ xảy ra với vi khuẩn, không liên quan đến dị tật bẩm sinh hay thai chết lưu ở Rubella, CMV",
+        "Tích hợp AN virus vào ADN tế bào chủ chỉ gây chết tế bào ngay lập tức, không liên quan đến chuyển thể gây khối u hay đổi kháng nguyên bề mặt",
+        "Sai lạc NST liên quan đến dị tật bẩm sinh, thai chết lưu (Rubella, CMV) và sinh khối u; tích hợp AN có thể gây chuyển thể ung thư (HPV, HBV) và đổi KN bề mặt; thuật ngữ 'tế bào tiềm tan' chỉ dùng chuẩn cho hệ vi khuẩn – phage ôn hòa",
+        "Mọi tế bào người nhiễm virus tiềm tàng như HSV hay HIV đều được gọi chính xác là tế bào tiềm tan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cần phân biệt rạch ròi: 'tế bào tiềm tan' dùng cho vi khuẩn mang prophage; ở virus người/động vật gọi là nhiễm tiềm tàng (HSV, VZV), mạn tính (HBV, HCV) hoặc nhiễm trùng chậm (HIV)."
+    },
+    {
+      "id": "ch10-mcq-24",
+      "topic": "Interferon (IFN) — Cơ chế & tính chất",
+      "priority": 1,
+      "question": "Cơ chế tác động và hai tính chất đặc trưng cốt lõi của Interferon (IFN) là gì?",
+      "options": [
+        "IFN tiêu diệt trực tiếp hạt virus ngoài tế bào bằng cách tổng hợp protein độc; IFN đặc hiệu virus và không đặc hiệu loài",
+        "IFN là kháng thể dịch thể xuất hiện muộn sau 2 tuần, chỉ đặc hiệu cho đúng 1 chủng virus gây bệnh",
+        "IFN có bản chất lipid, chỉ do vi khuẩn tiết ra để chống lại Phage",
+        "IFN không diệt trực tiếp virus mà gắn thụ thể tế bào lân cận chưa nhiễm để cảm ứng tổng hợp protein/enzym kháng virus ức chế dịch mã mARN; IFN đặc hiệu loài và không đặc hiệu virus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tránh 2 bẫy kinh điển: IFN không diệt trực tiếp virus và không dùng từ 'protein độc' của bản K79 cũ; IFN bảo vệ tế bào lân cận bằng cách cảm ứng tổng hợp protein/enzym kháng virus, có tính đặc hiệu loài, không đặc hiệu virus và tác dụng sớm."
+    },
+    {
+      "id": "ch10-mcq-25",
+      "topic": "Chẩn đoán phòng thí nghiệm virus",
+      "priority": 1,
+      "question": "Nhận định nào sau đây ĐÚNG về các phương pháp chẩn đoán vi sinh vật học đối với virus?",
+      "options": [
+        "Phân lập virus bắt buộc dùng hệ tế bào sống (như tế bào thường trực Vero, C6/36, HeLa-CD4; phôi gà; ĐVTN) rồi định danh bằng kháng thể mẫu; kỹ thuật ELISA tìm KN (NS1, p24) là phát hiện trực tiếp, còn tìm IgG cần lấy huyết thanh kép tìm động lực kháng thể tăng hiệu giá ≥ 4 lần",
+        "Có thể nuôi cấy phân lập virus trên môi trường thạch máu dinh dưỡng giống vi khuẩn; sau phân lập không cần định danh lại",
+        "Mọi xét nghiệm dùng kỹ thuật ELISA đều là chẩn đoán gián tiếp vì chỉ phát hiện được kháng thể IgM/IgG",
+        "Kính hiển vi điện tử có độ nhạy cao nhất, rẻ tiền và được áp dụng thường quy thay thế PCR"
+      ],
+      "correctIndex": 0,
+      "explanation": "Virus phải nuôi trên hệ tế bào sống (Vero, C6/36, HeLa-CD4, phôi gà, ĐVTN) rồi định danh bằng KT mẫu; ELISA chỉ là kỹ thuật (tìm KN như NS1/p24 là trực tiếp, tìm KT là gián tiếp), và để chẩn đoán bệnh cấp bằng IgG cần huyết thanh kép tăng hiệu giá ≥ 4 lần."
+    }
+  ]
+}

@@ -1,11 +1,9 @@
 'use client'
 
 import { useEffect, useState, useRef, useCallback } from 'react'
-import Link from 'next/link'
+import { SiteHeader } from './site-header'
 import Image from 'next/image'
 import { QuestionReport } from './question-report'
-import { getCsrfToken } from 'next-auth/react'
-import { useRouter } from 'next/navigation'
 import {
   attemptSchema,
   resultSchema,
@@ -14,6 +12,7 @@ import {
   type Result,
 } from '@pharmacy/api-contract'
 import { RichText } from './rich-text'
+import { AttemptResultReview } from './attempt-result-review'
 import { VisualAnswer } from './visual-answer'
 import { AnswerSaveStatus, useAnswerSaves } from './answer-saves'
 import {
@@ -119,7 +118,6 @@ export function Practice({
   const invalidate = useCallback(() => {
     generation.current++
   }, [])
-  const router = useRouter()
   const [subjects, setSubjects] = useState<Subject[]>([])
   const [selected, setSelected] = useState<Subject | null>(null)
   useEffect(() => {
@@ -307,42 +305,6 @@ export function Practice({
       if (generation.current === version) setBusy(false)
     }
   }
-  async function logout() {
-    const version = ++generation.current
-    setBusy(true)
-    setError('')
-    try {
-      const csrfToken = await getCsrfToken()
-      if (!csrfToken) throw new Error('Không thể đăng xuất. Vui lòng thử lại.')
-      const response = await fetch('/api/auth/signout', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          csrfToken,
-          callbackUrl: '/login',
-          json: 'true',
-        }),
-      })
-      if (!response.ok)
-        throw new Error('Chưa thể thu hồi phiên. Vui lòng thử đăng xuất lại.')
-      const payload = await response.json()
-      const target = new URL(payload.url ?? '', location.origin)
-      if (
-        target.origin !== location.origin ||
-        target.pathname !== '/login' ||
-        target.search ||
-        target.hash
-      )
-        throw new Error('Không thể đăng xuất. Vui lòng thử lại.')
-      if (generation.current !== version) return
-      router.replace('/login')
-      router.refresh()
-    } catch (reason) {
-      if (generation.current === version) setError((reason as Error).message)
-    } finally {
-      if (generation.current === version) setBusy(false)
-    }
-  }
   function reset() {
     generation.current++
     setBusy(false)
@@ -365,30 +327,8 @@ export function Practice({
   const hasCurriculumBanks = subjects.some((item) => item.code !== 'synthetic')
   return (
     <>
-      <header className="site-header">
-        <Link
-          className="brand"
-          href="/"
-          onClick={reset}
-          aria-label="Pharmacy Study — trang chủ"
-        >
-          <span className="brand-symbol">P</span>Pharmacy<span>Study</span>
-        </Link>
-        <div className="account">
-          <Link href="/study">Thi thử · Thống kê · Ôn tập</Link>
-          <Link href="/written">Đề tự luận</Link>
-          <span title={member.name}>{member.name}</span>
-          {member.role === 'admin' && <Link href="/admin">Quản trị</Link>}
-          {canSignOut ? (
-            <button disabled={busy} onClick={() => void logout()}>
-              Đăng xuất
-            </button>
-          ) : (
-            <span className="local-badge">Bộ luyện mẫu</span>
-          )}
-        </div>
-      </header>
-      <main className="workspace">
+      <SiteHeader member={member} canSignOut={canSignOut} />
+      <main id="main-content" className="workspace">
         <section className="intro">
           <p className="eyebrow">HỌC TỪNG CHÚT · HIỂU THÊM MỖI NGÀY</p>
           <h1>
@@ -418,54 +358,16 @@ export function Practice({
         {loading ? (
           <p role="status">Đang tải bộ luyện tập…</p>
         ) : result ? (
-          <section className="panel result" aria-labelledby="result-heading">
-            <p className="eyebrow">BUỔI LUYỆN ĐÃ HOÀN TẤT</p>
-            <h2 id="result-heading">Bạn đã hoàn thành bài luyện.</h2>
-            <p className="score">
-              {result.score.toFixed(1)}
-              <span>/10</span>
-            </p>
-            <div className="stats">
-              <p>
-                <strong>
-                  {result.correct}/{result.total}
-                </strong>
-                Câu đúng
-              </p>
-              <p>
-                <strong>{result.unanswered}</strong>Chưa trả lời
-              </p>
-            </div>
-            <h3>Kết quả theo chủ đề</h3>
-            <ul className="topic-results">
-              {result.by_topic.map((topic) => (
-                <li key={topic.topic_id}>
-                  <span>{topic.title}</span>
-                  <strong>
-                    {topic.correct}/{topic.total} câu đúng
-                  </strong>
-                </li>
-              ))}
-            </ul>
-            {result.feedback?.map(({ position, feedback }) => (
-              <section key={position} className="feedback">
-                <h3>
-                  Câu {position} · Đáp án: {feedback.correct_answer}
-                </h3>
-                <RichText text={feedback.explanation} />
-                <ul>
-                  {feedback.sources.map((source) => (
-                    <li key={source.locator}>
-                      {source.title} — {source.locator}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-            <button className="primary" onClick={reset}>
-              Luyện một bài mới
-            </button>
-          </section>
+          <AttemptResultReview
+            attempt={attempt}
+            result={result}
+            eyebrow="BUỔI LUYỆN ĐÃ HOÀN TẤT"
+            headingId="result-heading"
+            headingText="Bạn đã hoàn thành bài luyện."
+            formatItemHeading={(pos, ans) => `Câu ${pos} · Đáp án: ${ans}`}
+            resetLabel="Luyện một bài mới"
+            onReset={reset}
+          />
         ) : attempt && item ? (
           <div className="practice-layout">
             <aside className="panel navigator" aria-label="Tiến độ bài luyện">

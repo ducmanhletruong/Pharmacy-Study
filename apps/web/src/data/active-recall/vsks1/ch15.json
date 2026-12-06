@@ -1,0 +1,2802 @@
+{
+  "slug": "chuong-1-5",
+  "code": "ch15",
+  "title": "Chương 1–5: Đại cương vi sinh vật",
+  "subtitle": "Hình thái, Thành TB Gram+/−, Dinh dưỡng, Chuyển hóa, 4 pha, Kháng sinh & Di truyền — Trọng số 2,0 đ (8 ý × 0,25 đ)",
+  "sourceFile": ".local/ch15-2026/ch15_master.md",
+  "sourceSha256": "fd64facdfbcf1902a78933e2d6088cd4365b7c90afa30d36daec12b48f923498",
+  "examPoints": 2.0,
+  "targetMinutes": 11,
+  "essayCount": 12,
+  "totalRubricBadges": 96,
+  "essays": [
+    {
+      "id": "ch15-q01",
+      "number": 1,
+      "title": "CÂU 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "priority": 2,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày đặc điểm hình thái, phân loại vi khuẩn theo hình dạng và tính chất bắt màu Gram; giải thích ngắn gọn cơ chế nhuộm Gram. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Đặc điểm kích thước chung & phân loại theo hình dạng — Cầu khuẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm kích thước chung &amp; phân loại theo hình dạng — Cầu khuẩn:</strong> Tế bào vi khuẩn rất nhỏ (0,5–2,0 µm; 1 tỷ TB <em>E. coli</em> nặng 1 mg). <strong>Cầu khuẩn</strong> (<em>Coccus</em>) hình cầu, bầu dục hoặc lõm một cạnh (đường kính 0,2–2 µm), sắp xếp đơn (<em>Micrococcus</em>), song cầu (<em>Streptococcus pneumoniae</em>, <em>Neisseria gonorrhoeae</em> hình hạt cà phê), liên cầu (<em>Streptococcus</em>), tứ cầu (<em>Tetracocci</em>), bát cầu (<em>Sarcina</em>), tụ cầu (<em>Staphylococcus aureus</em>)."
+        },
+        {
+          "index": 2,
+          "lead": "Trực khuẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Trực khuẩn:</strong> Hình que thẳng hoặc hơi cong, kích thước 2–10 µm (que nhỏ 2–4 µm, que dài 5–10 µm), đứng đơn hoặc xếp chuỗi (<em>Streptobacillus</em>). Ví dụ: Gram (−) không sinh nha bào (<em>E. coli</em>, <em>Salmonella typhi</em>, <em>Shigella flexneri</em>); hiếu khí sinh nha bào (<em>Bacillus subtilis</em>, <em>B. anthracis</em>); kỵ khí sinh nha bào (<em>Clostridium tetani</em>, <em>C. botulinum</em>)."
+        },
+        {
+          "index": 3,
+          "lead": "Xoắn khuẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Xoắn khuẩn:</strong> Hình cong dấu phẩy hoặc nhiều vòng xoắn lò xo (Spirochaetes dài 0,2–15 µm), gồm 3 nhóm: <strong>Vibrio</strong> (phẩy khuẩn hình dấu phẩy: <em>Vibrio cholerae</em>); <strong>Spirilla</strong> (xoắn thưa: <em>Spirillum minus</em>, <em>Helicobacter pylori</em>); <strong>Spirochaetes</strong> (xoắn khít lò xo: <em>Treponema pallidum</em> 6–14 nút xoắn, <em>Leptospira interrogans</em>, <em>Borrelia recurrentis</em>)."
+        },
+        {
+          "index": 4,
+          "lead": "Phân loại theo tính chất bắt màu Gram — Vi khuẩn Gram (+)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại theo tính chất bắt màu Gram — Vi khuẩn Gram (+):</strong> Thành tế bào dày (1 lớp, peptidoglycan dày ~25 nm chiếm 30–90%, có acid teichoic), bắt màu <strong>tím đậm</strong> khi nhuộm Gram. Ví dụ: <em>Staphylococcus aureus</em>, <em>Streptococcus pneumoniae</em>, <em>Bacillus anthracis</em>, <em>Clostridium tetani</em>."
+        },
+        {
+          "index": 5,
+          "lead": "Vi khuẩn Gram (−)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vi khuẩn Gram (−):</strong> Thành tế bào mỏng (2 lớp: lớp peptidoglycan mỏng 5–20% kèm khoang chu chất và màng ngoài giàu lipid/LPS), bắt màu <strong>đỏ hoặc hồng</strong> khi nhuộm Gram. Ví dụ: <em>Escherichia coli</em>, <em>Salmonella typhi</em>, <em>Neisseria gonorrhoeae</em>, <em>Vibrio cholerae</em>."
+        },
+        {
+          "index": 6,
+          "lead": "Các nhóm đặc biệt ngoài phân loại Gram thông thường",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các nhóm đặc biệt ngoài phân loại Gram thông thường:</strong> Ngoài cầu/trực khuẩn Gram (+) và Gram (−), khóa phân loại theo hình dạng &amp; bắt màu còn tách riêng: <strong>Xoắn khuẩn</strong> (rất mảnh, nhuộm thấm bạc Fontana–Tribondeau màu nâu đen trên nền nâu vàng), <strong>Vi khuẩn kháng acid–cồn</strong> (<em>Mycobacterium tuberculosis</em> thành nhiều sáp, nhuộm Ziehl–Neelsen bắt màu hồng đỏ) và <strong>Vi khuẩn thiếu vách tế bào</strong> (<em>Mycoplasma</em> spp., dạng L, protoplast)."
+        },
+        {
+          "index": 7,
+          "lead": "Cơ chế nhuộm Gram — Giai đoạn nhuộm chính & cố định màu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế nhuộm Gram — Giai đoạn nhuộm chính &amp; cố định màu:</strong> (1) Nhuộm <strong>tím kết tinh</strong> làm cả VK Gram (+) và Gram (−) bắt màu tím; (2) Nhỏ dung dịch <strong>Lugol (Iod)</strong> tạo phức hợp <strong>tím kết tinh–iod</strong> phân tử lớn bên trong tế bào."
+        },
+        {
+          "index": 8,
+          "lead": "Cơ chế nhuộm Gram — Giai đoạn tẩy cồn & nhuộm bổ sung (bước quyết định)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế nhuộm Gram — Giai đoạn tẩy cồn &amp; nhuộm bổ sung (bước quyết định):</strong> (3) Tẩy bằng <strong>cồn/aceton</strong>: ở Gram (+), lớp peptidoglycan dày bị mất nước co khít lỗ nên giữ chặt phức hợp tím–iod (vẫn <strong>tím</strong>); ở Gram (−), cồn hòa tan lipid màng ngoài và lớp PG quá mỏng khiến phức hợp bị rửa trôi (mất màu); (4) Nhuộm bổ sung <strong>safranin/fuchsin</strong>: Gram (+) giữ màu <strong>tím đậm</strong>, Gram (−) bắt màu <strong>đỏ/hồng</strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên kích thước cụ thể (cầu khuẩn 0,2–2 µm; trực khuẩn 2–10 µm) hoặc không nêu đủ 3 tiểu nhóm của xoắn khuẩn (<em>Vibrio</em>, <em>Spirilla</em>, <em>Spirochaetes</em>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm <em>Neisseria gonorrhoeae</em> / <em>Neisseria meningitidis</em> thành cầu khuẩn Gram (+) (thực chất là <strong>song cầu Gram (−)</strong> hình hạt cà phê)."
+        },
+        {
+          "kind": "trap",
+          "html": "Chỉ kể tên 4 thuốc nhuộm Gram mà không giải thích <strong>tại sao bước tẩy cồn tách biệt được Gram (+) và Gram (−)</strong> dựa trên độ dày peptidoglycan và lớp lipid màng ngoài."
+        },
+        {
+          "kind": "note",
+          "html": "<code><span class=\"tag-supplement\">[BỔ SUNG: Đối chiếu barème thật K79 (Câu 1 — 2,00 đ): Bộ môn chấm riêng 0,25 đ cho câu mở đầu \"tế bào nhân sơ (procaryot), kích thước nhỏ\" và 0,25 đ cho dòng dẫn \"Nguyên tắc phân loại theo Gram: dựa vào cấu tạo thành tế bào\" trước khi tách Gram (+) và Gram (−).]</span></code>"
+        }
+      ]
+    },
+    {
+      "id": "ch15-q02",
+      "number": 2,
+      "title": "CÂU 2(TỦ LỚN): THÀNH TẾ BÀO VI KHUẨN GRAM (+) VÀ GRAM (−)",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày thành phần, cấu tạo và chức năng của thành tế bào vi khuẩn Gram (+) và Gram (−). <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Cấu tạo chung của Peptidoglycan (PG)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu tạo chung của Peptidoglycan (PG):</strong> Là bộ khung chính của thành TB VK; gồm dây glycan (\"xương sống\") tạo từ <strong>N-acetylglucosamin (NAG)</strong> và <strong>acid N-acetylmuramic (NAM)</strong> liên kết xen kẽ nhau, nối chéo qua cầu peptid (<strong>mucopeptid</strong>, chuỗi tetrapeptid và pentapeptid) thành mạng lưới bền vững. Sự khác nhau về PG giữa các loài do dây glycan, mucopeptid và chuỗi acid amin quyết định."
+        },
+        {
+          "index": 2,
+          "lead": "Cấu tạo thành tế bào Gram (+)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu tạo thành tế bào Gram (+):</strong> Gồm <strong>1 lớp dày</strong> (~25 nm), trong đó <strong>peptidoglycan chiếm 30–90%</strong> khối lượng thành TB (nhiều lớp nối chéo chặt chẽ); hầu như không có lipid/LPS, hàm lượng protein không có hoặc rất ít."
+        },
+        {
+          "index": 3,
+          "lead": "Thành phần đặc trưng của thành Gram (+)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Thành phần đặc trưng của thành Gram (+):</strong> Chứa hàm lượng cao <strong>acid teichoic</strong> (polymer của D-alanin, D-glucose và glycerol/ribitol phosphat gắn với peptidoglycan) và <strong>acid lipoteichoic</strong> (gắn xuyên vào màng TBC) — đóng vai trò kháng nguyên và đặc trưng chỉ có ở VK Gram (+)."
+        },
+        {
+          "index": 4,
+          "lead": "Cấu tạo thành tế bào Gram (−) — Lớp PG, khoang chu chất & màng ngoài",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu tạo thành tế bào Gram (−) — Lớp PG, khoang chu chất &amp; màng ngoài:</strong> Cấu trúc <strong>2 lớp</strong>, không có acid teichoic: (1) <strong>Lớp peptidoglycan rất mỏng</strong> bên trong (5–20%); (2) <strong>Khoang chu chất (Periplasma)</strong> nằm giữa màng ngoài và màng TBC, chứa độc tố và enzyme phá hủy kháng sinh; (3) <strong>Lớp màng ngoài</strong> giàu lipoid (~20%), chứa <strong>LPS</strong> và hàm lượng protein cao gồm <strong>porin</strong> (protein xuyên màng vận chuyển vật chất) và protein gắn màng ngoài vào lớp PG."
+        },
+        {
+          "index": 5,
+          "lead": "Cấu tạo lớp Lipopolysaccharid (LPS) ở màng ngoài Gram (−)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu tạo lớp Lipopolysaccharid (LPS) ở màng ngoài Gram (−):</strong> Gồm 3 phần: (1) <strong>Lipid A</strong> (6 chuỗi acid béo dài + 2 N-acetylglucosamin) là <strong>nội độc tố</strong> gây sốt, tiêu chảy, tan máu, sốc; (2) <strong>Polysaccharid lõi</strong> (lõi trong: 3 KDO + 2 Hep; lõi ngoài: các hexose); (3) <strong>Kháng nguyên O</strong> (galactose, rhamnose, mannose, abequose vươn ra ngoài) quyết định đặc tính kháng nguyên thân và là thụ thể của bacteriophage."
+        },
+        {
+          "index": 6,
+          "lead": "Chức năng duy trì hình dạng & bảo vệ thẩm thấu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chức năng duy trì hình dạng &amp; bảo vệ thẩm thấu:</strong> Duy trì hình dạng đặc trưng của TB và giúp TB đề kháng áp suất thẩm thấu/tác động cơ học: trong dung dịch <strong>đẳng trương</strong> không có dòng nước ròng; <strong>nhược trương</strong> nước vào TB (thành khỏe chịu trương phồng, thành hư hỏng gây vỡ — phân giải thẩm thấu); <strong>ưu trương</strong> nước thoát ra gây co nguyên sinh."
+        },
+        {
+          "index": 7,
+          "lead": "Các chức năng sinh học khác của thành tế bào",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các chức năng sinh học khác của thành tế bào:</strong> Ngăn cản sự xâm nhập của một số chất có hại (thành nhiều lớp của VK Gram (−) cản trở nhiều kháng sinh); hỗ trợ chuyển động của lông/tiên mao; tham gia và kết thúc quá trình phân bào; chứa các đặc trưng kháng nguyên của vi khuẩn (acid teichoic, KN O)."
+        },
+        {
+          "index": 8,
+          "lead": "Tác nhân phá hủy thành TB & ý nghĩa Y–Dược",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tác nhân phá hủy thành TB &amp; ý nghĩa Y–Dược:</strong> Penicillin ức chế tổng hợp thành TB làm vỡ VK; lysozyme trong dung dịch đẳng trương biến VK Gram (+) thành <strong>thể nguyên sinh (protoplast)</strong> và EDTA + lysozyme biến VK Gram (−) thành <strong>thể cầu (spheroplast)</strong>. Khi các thể này tăng trưởng được gọi là <strong>VK dạng L</strong> — gây nhiễm trùng mạn tính và không nhạy kháng sinh tác động lên thành TB."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Ghi thiếu tỷ lệ chuẩn slide: PG Gram (+) <strong>30–90% (dày 25 nm)</strong> vs Gram (−) <strong>5–20%</strong>; Lipoid Gram (−) <strong>20%</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Bỏ sót 1 trong 3 phần của <strong>LPS</strong> (đặc biệt hay quên thành phần lõi trong <strong>3 KDO + 2 Hep</strong> và vai trò <strong>nội độc tố của Lipid A</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên vai trò <strong>khoang chu chất (Periplasma)</strong> chứa độc tố &amp; enzyme hủy kháng sinh ở VK Gram (−) hoặc nhầm ngược acid teichoic sang Gram (−)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q03",
+      "number": 3,
+      "title": "CÂU 3: CÁC BỘ PHẬN PHỤ (VỎ, TIÊN MAO, KHUẨN MAO) VÀ PLASMID CỦA VI KHUẨN",
+      "priority": 2,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày đặc điểm cấu tạo và chức năng của các bộ phận phụ (vỏ, tiên mao, khuẩn mao) và plasmid ở tế bào vi khuẩn. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Vỏ (Capsule) & Glycocalyx — Cấu tạo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vỏ (Capsule) &amp; Glycocalyx — Cấu tạo:</strong> Lớp bao ngoài thành TB có bản chất là <strong>polysaccharid, polypeptid hoặc protein</strong>; <strong>Glycocalyx</strong> có cấu trúc tương tự lớp vỏ, tạo lớp nhớt bao quanh bề mặt tế bào."
+        },
+        {
+          "index": 2,
+          "lead": "Vỏ & Glycocalyx — Chức năng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vỏ &amp; Glycocalyx — Chức năng:</strong> Bảo vệ VK chống mất nước và mất chất dinh dưỡng; <strong>chống lại sự thực bào</strong> nên VK có vỏ thường là <strong>VK độc</strong> (VD: <em>Streptococcus pneumoniae</em>); là kho dự trữ ngoại bào và tăng khả năng bám dính (Glycocalyx giúp VK gắn chắc vào bề mặt TB vật chủ, VD: <em>Streptococcus mutans</em>)."
+        },
+        {
+          "index": 3,
+          "lead": "Tiên mao (Roi – Flagella) — Cấu tạo & phân bố",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tiên mao (Roi – Flagella) — Cấu tạo &amp; phân bố:</strong> Sợi protein dài uốn cong/xoắn từ các acid amin dạng D (đường kính <strong>13,5–17 nm</strong>, dài <strong>10–20 µm</strong>), gồm 3 phần: <strong>sợi</strong> (ống rỗng), <strong>móc</strong> (gắn cuối sợi) và <strong>gốc</strong> (gắn vào vách và màng TBC). Phân bố 4 kiểu: đơn (<em>Vibrio cholerae</em>), chùm (<em>Bacillus brevis</em>), lưỡng cực, chu mao (<em>Bacillus cereus</em>)."
+        },
+        {
+          "index": 4,
+          "lead": "Tiên mao — Chức năng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tiên mao — Chức năng:</strong> Giúp vi khuẩn <strong>chuyển động (di động)</strong> (nhờ năng lượng từ màng TBC); mang tính kháng nguyên đặc hiệu (<strong>Kháng nguyên H</strong>); sự phân bố tiên mao dùng để phân loại VK (thường gặp ở trực khuẩn, xoắn khuẩn như <em>Vibrio</em>, <em>Spirillum</em>, <em>E. coli</em>, <em>Salmonella</em>; ít gặp ở cầu khuẩn)."
+        },
+        {
+          "index": 5,
+          "lead": "Khuẩn mao (Lông / Pili / Fimbria) — Cấu tạo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khuẩn mao (Lông / Pili / Fimbria) — Cấu tạo:</strong> Là các sợi bản chất <strong>protein, rỗng</strong>, rất nhỏ và ngắn, cấu tạo đơn giản hơn tiên mao; <strong>không</strong> có nhiệm vụ trong sự di động của vi khuẩn."
+        },
+        {
+          "index": 6,
+          "lead": "Khuẩn mao — Phân loại & chức năng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khuẩn mao — Phân loại &amp; chức năng:</strong> Gồm 2 loại: (1) <strong>Khuẩn mao chung (thường)</strong> có <em>lectin</em> giúp VK bám dính chuyên biệt vào giá thể tế bào nhân thật (màng nhầy đường hô hấp, tiêu hóa, tiết niệu...); (2) <strong>Khuẩn mao giới tính (Pili phái)</strong> tạo cầu nối giữa hai tế bào VK để chuyển thông tin di truyền khi tiếp hợp."
+        },
+        {
+          "index": 7,
+          "lead": "Plasmid — Đặc điểm cấu tạo & di truyền",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Plasmid — Đặc điểm cấu tạo &amp; di truyền:</strong> Là các phân tử <strong>DNA xoắn kép, dạng vòng khép kín</strong>, kích thước nhỏ nằm ngoài nhiễm sắc thể (trong tế bào chất); có khả năng <strong>sao chép độc lập</strong> với NST và <strong>di truyền</strong> sang tế bào khác qua hiện tượng giao phối (tiếp hợp)."
+        },
+        {
+          "index": 8,
+          "lead": "Plasmid — Vai trò sinh học & Y–Dược",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Plasmid — Vai trò sinh học &amp; Y–Dược:</strong> Không bắt buộc cho sự sống còn thông thường của VK nhưng mang thêm các đặc tính quan trọng: <strong>Yếu tố F (F⁺/F⁻)</strong> quy định tính trạng giới tính (tiếp hợp) và <strong>Yếu tố R</strong> quy định tính trạng <strong>đề kháng kháng sinh</strong> (vấn đề cốt lõi trong kháng thuốc lâm sàng)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn chức năng <strong>tiên mao</strong> (di động, KN H) với <strong>khuẩn mao</strong> (bám dính và tiếp hợp, không di động)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên nêu <strong>3 phần cấu tạo tiên mao</strong> (sợi, móc, gốc) hoặc quên ký hiệu <strong>Kháng nguyên H</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Thiếu 2 loại plasmid quan trọng trong slide là <strong>Yếu tố F</strong> (giới tính) và <strong>Yếu tố R</strong> (đề kháng kháng sinh), hoặc ghi nhầm plasmid là thành phần \"bắt buộc để VK sống sót\"."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q04",
+      "number": 4,
+      "title": "CÂU 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC HỌC",
+      "priority": 2,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày đặc điểm hình thái, đặc điểm sinh học (hàm lượng G+C, hệ sợi, thành tế bào) và vai trò của xạ khuẩn trong Y–Dược học. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm & đặc điểm sinh học cốt lõi",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm &amp; đặc điểm sinh học cốt lõi:</strong> Xạ khuẩn (<em>Actinomycetes</em>) là nhóm <strong>vi khuẩn Gram (+)</strong> có tỷ lệ <strong>G+C &gt; 55%</strong>, sống <strong>hiếu khí, hoại sinh</strong> (thường gặp trong đất), có cấu tạo dạng sợi phân nhánh. Thuộc lớp <em>Actinomycetes</em>, bộ <em>Actinomycetales</em> (các họ chính: <em>Streptomycetaceae</em>, <em>Actinomycetaceae</em>, <em>Actinoplanaceae</em>, <em>Nocardiaceae</em>, <em>Micromonosporaceae</em>)."
+        },
+        {
+          "index": 2,
+          "lead": "Đặc điểm hình thái khuẩn lạc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm hình thái khuẩn lạc:</strong> Bề mặt khuẩn lạc <strong>khô ráp, dạng phấn, không trong suốt</strong>, có các <strong>nếp gấp tỏa hình phóng xạ</strong>; màu sắc khuẩn ty rất phong phú (da cam, đen, đỏ, lục lam, nâu, trắng, vàng, xám...); đa số khuẩn ty <strong>không có vách ngăn</strong>."
+        },
+        {
+          "index": 3,
+          "lead": "Đặc điểm hệ sợi (khuẩn ty)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đặc điểm hệ sợi (khuẩn ty):</strong> Gồm 2 loại: <strong>khuẩn ty cơ chất</strong> (là khuẩn ty cơ bản phát triển bám vào cơ chất) và <strong>khuẩn ty khí sinh</strong> (hình thành khi khuẩn ty cơ chất vươn lên không khí, phát triển mạnh/yếu tùy chi, loài)."
+        },
+        {
+          "index": 4,
+          "lead": "**Chuỗi bào tử & cơ quan sinh sản (họ Streptomycetaceae )",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Chuỗi bào tử &amp; cơ quan sinh sản (họ <em>Streptomycetaceae</em>):<strong> Khi dinh dưỡng cạn kiệt, khuẩn ty khí sinh phân hóa tạo chuỗi bào tử (dạng thẳng, uốn cong, móc câu, vòng đơn/đôi có hoặc không xoắn, xoắn lò xo, xoắn kép) rồi phân cắt tạo </strong>bào tử trần** — là cơ quan sinh sản chính (hình cầu, elip, trụ; bề mặt nhẵn, sần sùi da cóc, có gai hoặc có tóc)."
+        },
+        {
+          "index": 5,
+          "lead": "Cấu tạo tế bào & 4 nhóm thành tế bào xạ khuẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cấu tạo tế bào &amp; 4 nhóm thành tế bào xạ khuẩn:</strong> Thành TB dạng lưới duy trì hình dáng khuẩn ty và bảo vệ TB, chia thành <strong>4 nhóm hóa học</strong>: <strong>CW I</strong> (L-DAP + glycin: <em>Streptomyces</em>), <strong>CW II</strong> (meso-DAP + glycin: <em>Micromonospora</em>), <strong>CW III</strong> (chỉ meso-DAP: <em>Nocardiopsis</em>), <strong>CW IV</strong> (meso-DAP + arabinose + galactose: <em>Nocardia</em>). Màng TBC giống VK chung, có mesosome và thể ẩn nhập (hạt phosphat, polysaccharid)."
+        },
+        {
+          "index": 6,
+          "lead": "Phân loại & định danh xạ khuẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại &amp; định danh xạ khuẩn:</strong> Sử dụng khóa phân loại kinh điển (Waksman, Krassilnhikov, Gauze; phổ biến nhất cho <em>Streptomyces</em> là <strong>khóa ISP của Shirling &amp; Gotlieb, 1970</strong> dựa trên màu sắc, sắc tố, dạng chuỗi/bề mặt bào tử, đồng hóa 5 loại đường) kết hợp định danh chính xác bằng trình tự <strong>16S rRNA</strong>."
+        },
+        {
+          "index": 7,
+          "lead": "Vai trò tổng quát trong Y–Dược học",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vai trò tổng quát trong Y–Dược học:</strong> Xạ khuẩn (đặc biệt chi <em>Streptomyces</em>) là nguồn sinh tổng hợp kháng sinh lớn nhất trong tự nhiên — trong <strong>&gt;15.000 kháng sinh</strong> đã phát hiện, có <strong>khoảng 60% có nguồn gốc từ xạ khuẩn</strong>."
+        },
+        {
+          "index": 8,
+          "lead": "Các nhóm kháng sinh điển hình từ xạ khuẩn & phổ tác dụng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các nhóm kháng sinh điển hình từ xạ khuẩn &amp; phổ tác dụng:</strong><ul><li><em>Aminoglycosides:</em> Streptomycin (<em>Streptomyces griseus</em> — Gram −), Neomycin (<em>S. fradiae</em> — phổ rộng tại chỗ), Spectinomycin (<em>Streptomyces</em> spp.).</li><li><em>Tetracyclines:</em> Tetracycline, Chlortetracycline (<em>S. aureofaciens</em> — phổ rộng).</li><li><em>Macrolides/Lincosamid:</em> Erythromycin (<em>Saccharopolyspora erythraea</em> — Gram +), Clindamycin (<em>S. lincolnensis</em> — kỵ khí <em>Bacteroides fragilis</em>).</li><li><em>Polyenes &amp; Phenicol:</em> Nystatin (<em>S. noursei</em>), Amphotericin B (<em>S. nodosus</em> — kháng nấm); Chloramphenicol (<em>S. venezuelae</em> — phổ rộng, sốt thương hàn).</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Nhầm xạ khuẩn là \"vi nấm\" (phải khẳng định là <strong>vi khuẩn Gram (+)</strong>, nhân sơ, có tỷ lệ <strong>G+C &gt; 55%</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên tỷ lệ <strong>~60% trong &gt;15.000 kháng sinh</strong> hoặc chỉ kể tên kháng sinh mà không gắn đúng <strong>tên loài xạ khuẩn sản xuất</strong> (nhất là <em>S. griseus</em>, <em>S. aureofaciens</em>, <em>Saccharopolyspora erythraea</em>, <em>S. venezuelae</em>, <em>S. noursei</em>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Không phân biệt rõ <strong>khuẩn ty cơ chất</strong> vs <strong>khuẩn ty khí sinh</strong> và vai trò sinh sản của <strong>bào tử trần</strong>."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q05",
+      "number": 5,
+      "title": "CÂU 5(TỦ LỚN): 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày 4 nguồn dinh dưỡng chính cần thiết cho sự sinh trưởng của vi sinh vật. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguồn Carbon (C) — Vai trò & nhóm VSV tự dưỡng Carbon",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn Carbon (C) — Vai trò &amp; nhóm VSV tự dưỡng Carbon:</strong> Carbon chiếm <strong>~50% khối lượng khô</strong> TB, cấu trúc protein, lipid, polysaccharid, acid nucleic và cung cấp năng lượng. <strong>VSV tự dưỡng carbon</strong> sử dụng C vô cơ (<strong>CO₂, HCO₃⁻</strong>), gồm <strong>quang tự dưỡng</strong> (dùng ánh sáng: vi khuẩn lam, tảo) và <strong>hóa tự dưỡng</strong> (dùng NL hóa học vô cơ: <em>Nitrosomonas</em>, <em>Nitrobacter</em>)."
+        },
+        {
+          "index": 2,
+          "lead": "Nguồn Carbon — Nhóm VSV dị dưỡng Carbon",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn Carbon — Nhóm VSV dị dưỡng Carbon:</strong> Sử dụng C hữu cơ (glucose, fructose, lactose, ethanol, acid hữu cơ), gồm <strong>quang dị dưỡng</strong> (NL ánh sáng: VK tím không lưu huỳnh) và <strong>hóa dị dưỡng</strong> (NL chất hữu cơ: <em>E. coli</em>, <em>Bacillus</em>, <em>Salmonella</em>, nấm men), bao gồm cả VSV <strong>hoại sinh</strong> (sử dụng chất hữu cơ chết) và <strong>ký sinh</strong> (sống nhờ vật chủ)."
+        },
+        {
+          "index": 3,
+          "lead": "Nguồn Nitơ (N) — Vai trò & nguồn Nitơ vô cơ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn Nitơ (N) — Vai trò &amp; nguồn Nitơ vô cơ:</strong> Nitơ chiếm <strong>12–15% khối lượng khô</strong> TB, cần cho tổng hợp protein, acid nucleic, ATP, NAD(P), coenzyme. <strong>Nguồn N vô cơ</strong> gồm <strong>NH₄⁺, NO₃⁻, NO₂⁻, N₂</strong> (VD: <em>Rhizobium</em> cố định N₂ thành NH₃/NH₄⁺; <em>Nitrosomonas</em>/<em>Nitrobacter</em> nitrat hóa; VK khử nitrat)."
+        },
+        {
+          "index": 4,
+          "lead": "Nguồn Nitơ — Nguồn Nitơ hữu cơ & cơ chế hấp thu Nitơ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn Nitơ — Nguồn Nitơ hữu cơ &amp; cơ chế hấp thu Nitơ:</strong> <strong>Nguồn N hữu cơ</strong> gồm <strong>acid amin, cao thịt, trypton, pepton, casein, cao nấm men</strong>. Về hấp thu: VSV ưu tiên hấp thu trực tiếp <strong>NH₄⁺</strong>; NO₃⁻/NO₂⁻ cần khử về NH₄⁺; N₂ nhờ enzyme nitrogenase; protein/peptid lớn phải nhờ <strong>protease ngoại bào</strong> thủy phân thành peptid nhỏ và acid amin rồi mới hấp thu vào tế bào."
+        },
+        {
+          "index": 5,
+          "lead": "Nguồn khoáng đa lượng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn khoáng đa lượng:</strong> Gồm <strong>P, S, K, Mg, Ca, Na, Cl</strong>:<ul><li><em>P</em> (KH₂PO₄, Na₂HPO₄, Ca₃(PO₄)₂): cấu trúc acid nucleic, ATP, phospholipid, phosphoryl hóa.</li><li><em>S</em> (MgSO₄, Na₂SO₄, FeSO₄, pepton): tổng hợp methionin, cystein, biotin, CoA.</li><li><em>K⁺, Na⁺, Mg²⁺, Ca²⁺, Cl⁻</em> (K₂HPO₄, NaCl, CaCl₂, MgCl₂): cân bằng thẩm thấu/ion, hoạt hóa enzyme, ổn định màng và ribosom.</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Nguồn khoáng vi lượng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn khoáng vi lượng:</strong> Gồm <strong>Fe²⁺, Zn²⁺, Mn²⁺, Co²⁺, Cu²⁺, Mo⁶⁺, Ni²⁺, Se</strong> (cần lượng rất ít nhưng không thể thiếu). Vai trò làm <strong>đồng yếu tố enzyme (cofactor)</strong>, tham gia hô hấp, quang hợp, cố định nitơ; cung cấp qua muối (FeSO₄, ZnCl₂, CuSO₄, MnCl₂) hoặc pepton/men bia."
+        },
+        {
+          "index": 7,
+          "lead": "Các chất sinh trưởng — Khái niệm, phân nhóm & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các chất sinh trưởng — Khái niệm, phân nhóm &amp; ví dụ:</strong> Là các <strong>hợp chất hữu cơ VSV không tự tổng hợp được</strong> nhưng bắt buộc cần cho sự sống (coenzyme, tiền chất tổng hợp), gồm 4 nhóm: <strong>Vitamin</strong> (vitamin B12, biotin, thiamin), <strong>Acid amin</strong> (β-alanin), <strong>Purin &amp; pyrimidin</strong>, <strong>Acid béo</strong> mạch dài (C14, C16). Ví dụ: <em>Mucor rouxii</em> cần <strong>biotin + thiamin</strong> khi sống kỵ khí; <em>Corynebacterium diphtheriae</em> cần <strong>acid pantothenic</strong> (bổ sung <strong>β-alanin</strong>)."
+        },
+        {
+          "index": 8,
+          "lead": "Các chất sinh trưởng — Nguồn cung cấp & đặc điểm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các chất sinh trưởng — Nguồn cung cấp &amp; đặc điểm:</strong> Cung cấp trong môi trường nuôi cấy qua <strong>cao nấm men, pepton, dịch chiết thịt, dịch thủy phân casein</strong>. Đặc điểm: chỉ cần với <strong>lượng rất nhỏ</strong>, nhưng có <strong>tính đặc hiệu cao theo loài/chủng</strong> (chủng khuyết dưỡng bắt buộc phải bổ sung, chủng nguyên dưỡng tự tổng hợp được)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "note",
+          "html": "Quên chia đủ <strong>4 kiểu dinh dưỡng</strong> (quang/hóa tự dưỡng, quang/hóa dị dưỡng) và 2 nhóm <strong>hoại sinh/ký sinh</strong> trong phần Nguồn Carbon (mất điểm trực tiếp theo barème K76)."
+        },
+        {
+          "kind": "trap",
+          "html": "Chỉ liệt kê tên nguyên tố khoáng mà không tách rõ <strong>đa lượng (P, S, K, Mg, Ca, Na, Cl)</strong> vs <strong>vi lượng (Fe, Zn, Mn, Co, Cu, Mo, Ni, Se)</strong> và thiếu vai trò riêng của P và S."
+        },
+        {
+          "kind": "trap",
+          "html": "Thiếu <strong>2 ví dụ kinh điển của chất sinh trưởng</strong> trên slide (<em>Mucor rouxii</em> cần biotin + thiamin; <em>Corynebacterium diphtheriae</em> cần β-alanin/acid pantothenic)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q06",
+      "number": 6,
+      "title": "CÂU 6(TỦ LỚN): ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ HẤP HIẾU KHÍ",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày vai trò của con đường đường phân (EMP), khái niệm và các kiểu hô hấp kỵ khí, các quá trình lên men kỵ khí (sản phẩm, ứng dụng) và so sánh với hô hấp hiếu khí. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Con đường đường phân (EMP) & vai trò mở đầu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Con đường đường phân (EMP) &amp; vai trò mở đầu:</strong> Diễn ra tại <strong>tế bào chất</strong>, phổ biến nhất ở VK (<em>E. coli</em>, <em>Bacillus subtilis</em>), gồm giai đoạn đầu tư NL (−2 ATP) và thu NL (+4 ATP, +2 NADH/H⁺) → kết quả: <strong><code>1 Glucose → 2 Pyruvate + 2 ATP + 2 NADH/H⁺</code></strong>. Vai trò: cung cấp ATP nhanh, tạo <strong>pyruvate</strong> (đi tiếp vào chu trình Krebs/hô hấp hoặc lên men) và cung cấp <strong>NADH/H⁺</strong> cho chuỗi hô hấp (hoặc tái oxy hóa trong lên men)."
+        },
+        {
+          "index": 2,
+          "lead": "Hô hấp kỵ khí — Khái niệm & cơ chế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hô hấp kỵ khí — Khái niệm &amp; cơ chế:</strong> Là quá trình oxy hóa chất hữu cơ tạo ATP <strong>không sử dụng O₂</strong> làm chất nhận e⁻ cuối cùng trong chuỗi truyền electron (ETC), mà thay bằng chất vô cơ (NO₃⁻, SO₄²⁻, CO₂, Fe³⁺, Mn⁴⁺) hoặc fumarate. Cơ chế: NADH/H⁺, FADH₂ truyền e⁻ qua ETC trên màng sinh chất → bơm H⁺ tạo động lực proton (PMF) → <strong>ATP synthase</strong> tạo ATP qua <strong>phosphoryl hóa oxy hóa</strong> (<strong>10–28 ATP/glucose</strong>)."
+        },
+        {
+          "index": 3,
+          "lead": "Các kiểu hô hấp kỵ khí phổ biến & vai trò sinh thái",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các kiểu hô hấp kỵ khí phổ biến &amp; vai trò sinh thái:</strong><ul><li>Khử <strong>NO₃⁻</strong> → NO₂⁻, N₂, NH₃ (<em>Pseudomonas</em>, <em>Paracoccus</em> — chu trình nitơ, xử lý nước thải).</li><li>Khử <strong>SO₄²⁻</strong> → H₂S (<em>Desulfovibrio</em> — chu trình lưu huỳnh).</li><li>Khử <strong>CO₂</strong> → CH₄ (<em>Methanobacterium</em> — sinh khí metan/biogas).</li><li>Khử <strong>Fumarate</strong> → Succinate (<em>E. coli</em>) và khử <strong>Fe³⁺</strong> → Fe²⁺ (<em>Geobacter</em>, <em>Shewanella</em>).</li></ul>"
+        },
+        {
+          "index": 4,
+          "lead": "Lên men kỵ khí — Khái niệm & cơ chế tạo năng lượng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Lên men kỵ khí — Khái niệm &amp; cơ chế tạo năng lượng:</strong> Quá trình chuyển hóa năng lượng trong điều kiện <strong>thiếu oxy</strong>, phân giải chất hữu cơ (chủ yếu glucose), <strong>không có chuỗi truyền electron (ETC)</strong>; chất nhận e⁻ cuối là <strong>chất hữu cơ nội bào (pyruvate hoặc dẫn xuất)</strong>; tạo ATP duy nhất qua <strong>phosphoryl hóa mức cơ chất</strong> nên hiệu suất rất thấp (<strong>2 ATP/glucose</strong>), sản phẩm cuối còn giàu năng lượng."
+        },
+        {
+          "index": 5,
+          "lead": "Các quá trình lên men kỵ khí — Lên men rượu & Lên men lactic",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các quá trình lên men kỵ khí — Lên men rượu &amp; Lên men lactic:</strong><ul><li><em>Lên men rượu (ethanol):</em> Glucose → <strong>Ethanol + CO₂</strong> (<em>Saccharomyces cerevisiae</em>, <em>Zymomonas mobilis</em>) → sản xuất cồn dược dụng, rượu, bia, bánh mì.</li><li><em>Lên men lactic:</em> Đồng hình tạo <strong>Acid lactic</strong> (<em>Lactobacillus</em>, <em>Streptococcus</em>); dị hình tạo <strong>Acid lactic + Ethanol + CO₂</strong> (<em>Leuconostoc</em>) → sản xuất chế phẩm probiotic (men vi sinh), sữa chua, acid lactic dược phẩm.</li></ul>"
+        },
+        {
+          "index": 6,
+          "lead": "Các quá trình lên men kỵ khí khác & ứng dụng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các quá trình lên men kỵ khí khác &amp; ứng dụng:</strong><ul><li><em>Lên men propionic:</em> tạo <strong>acid propionic, acid acetic, CO₂</strong> (<em>Propionibacterium</em> → phô mai, bảo quản, vitamin B12).</li><li><em>Lên men butyric / aceton–butanol:</em> tạo <strong>acid butyric, butanol, aceton, H₂, CO₂</strong> (<em>Clostridium</em> → dung môi công nghiệp).</li><li><em>Lên men acid hỗn hợp / butanediol:</em> tạo hỗn hợp acid hữu cơ, 2,3-butanediol (<em>Enterobacteriaceae</em> → ứng dụng định danh sinh hóa VK).</li></ul>"
+        },
+        {
+          "index": 7,
+          "lead": "Tóm lược hô hấp hiếu khí (cơ sở so sánh)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tóm lược hô hấp hiếu khí (cơ sở so sánh):</strong> Pyruvate được oxy hóa thành Acetyl-CoA rồi đi vào <strong>chu trình Krebs</strong> (1 Acetyl-CoA → 3 NADH/H⁺ + 1 FADH₂ + 1 GTP/ATP + 2 CO₂); toàn bộ NADH/H⁺ và FADH₂ đi qua <strong>chuỗi ETC</strong> (FP, CoQ, Cyt, Fe–S) với <strong>O₂ là chất nhận e⁻ cuối tạo H₂O</strong>, tổng hợp ATP qua <strong>phosphoryl hóa oxy hóa</strong> đạt hiệu suất cao nhất (<strong>~32 ATP/glucose</strong>)."
+        },
+        {
+          "index": 8,
+          "lead": "So sánh tổng hợp Hô hấp hiếu khí – Hô hấp kỵ khí – Lên men kỵ khí",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>So sánh tổng hợp Hô hấp hiếu khí – Hô hấp kỵ khí – Lên men kỵ khí:</strong><ul><li><em>Oxy &amp; ETC:</em> Hiếu khí (cần O₂, có ETC) vs Hô hấp kỵ khí (không O₂, có ETC) vs Lên men (không O₂, <strong>không ETC</strong>).</li><li><em>Chất nhận e⁻ cuối:</em> O₂ (hiếu khí) vs chất vô cơ NO₃⁻/SO₄²⁻/CO₂... (hô hấp kỵ khí) vs chất hữu cơ nội bào pyruvate/dẫn xuất (lên men).</li><li><em>Cơ chế &amp; hiệu suất ATP:</em> Phosphoryl hóa oxy hóa ~<strong>32 ATP</strong> (hiếu khí) &gt; <strong>10–28 ATP</strong> (hô hấp kỵ khí) &gt;&gt; chỉ phosphoryl hóa mức cơ chất <strong>2 ATP</strong> (lên men).</li><li><em>Sản phẩm cuối:</em> Oxy hóa hoàn toàn (CO₂, H₂O) vs chất vô cơ khử (N₂, H₂S, CH₄) vs chất hữu cơ giàu NL (ethanol, acid lactic, acid hữu cơ, H₂, CO₂).</li></ul>"
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Nhầm lẫn chết người:</strong> Đánh đồng <strong>Hô hấp kỵ khí</strong> với <strong>Lên men kỵ khí</strong>. Phải nhấn rõ: hô hấp kỵ khí <strong>CÓ chuỗi truyền electron (ETC)</strong> và <strong>phosphoryl hóa oxy hóa</strong> (chất nhận e⁻ vô cơ, 10–28 ATP), còn lên men <strong>KHÔNG có ETC</strong>, chỉ tạo <strong>2 ATP</strong> bằng <strong>phosphoryl hóa mức cơ chất</strong> (chất nhận e⁻ hữu cơ nội bào)."
+        },
+        {
+          "kind": "trap",
+          "html": "Ghi nhầm tổng ATP hô hấp hiếu khí không khớp slide 2026 (slide chuẩn dùng hệ số 2,5 ATP/NADH và 1,5 ATP/FADH₂ → tổng <strong>~32 ATP/glucose</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nêu tên các quá trình lên men mà quên <strong>sản phẩm cuối</strong> và <strong>ứng dụng thực tế/Y–Dược</strong> (đề K65, K68, K69 đều chấm điểm riêng phần sản phẩm &amp; vai trò)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q07",
+      "number": 7,
+      "title": "CÂU 7( ƯU TIÊN 1 — TỦ LỚN ): 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày 5 điều kiện ngoại cảnh cần thiết cho sự sinh trưởng của vi sinh vật (tập trung làm rõ ảnh hưởng của nhiệt độ, pH và phân loại theo nhu cầu oxy kèm vai trò hệ enzym bảo vệ). <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Độ ẩm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Độ ẩm:</strong> Đa số VSV ưa nước, cần nước ở dạng tự do dễ hấp thụ; thiếu nước gây loại nước khỏi TB làm VSV chết (ngoại lệ chịu khô tốt: <em>Mycobacterium tuberculosis</em>)."
+        },
+        {
+          "index": 2,
+          "lead": "Áp suất thẩm thấu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Áp suất thẩm thấu:</strong> Trong môi trường ưu trương, TB mất khả năng hút nước và chất dinh dưỡng → khô sinh lý, co nguyên sinh, kéo dài sẽ chết. Đa số VSV thích hợp nồng độ muối &lt; 2%; dung dịch muối 10–15% hoặc đường 50–80% làm co sinh chất (nhóm ưa muối chịu đến 30% muối)."
+        },
+        {
+          "index": 3,
+          "lead": "Nhiệt độ — 3 ngưỡng & Nhóm ưa lạnh, ưa ấm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhiệt độ — 3 ngưỡng &amp; Nhóm ưa lạnh, ưa ấm:</strong> Mỗi VSV có 3 ngưỡng nhiệt (cực tiểu – tối thích – cực đại). <strong>Ưa lạnh</strong> (<em>psychrophilic</em>): 0–20°C, tối thích 5–15°C (nước, vùng lạnh); <strong>Ưa ấm</strong> (<em>mesophilic</em>): 10–45°C, tối thích 20–40°C (đất, ký sinh trùng, đa số VK gây bệnh)."
+        },
+        {
+          "index": 4,
+          "lead": "Nhiệt độ — Nhóm ưa nóng & cực ưa nhiệt",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhiệt độ — Nhóm ưa nóng &amp; cực ưa nhiệt:</strong> <strong>Ưa nóng/ưa nhiệt</strong> (<em>thermophilic</em>): 25–80°C, tối thích 45–60°C (suối nước nóng, phân ủ); <strong>Cực ưa nhiệt</strong>: sống ở nhiệt độ rất cao (VD: VSV đáy Thái Bình Dương chịu được 250–300°C)."
+        },
+        {
+          "index": 5,
+          "lead": "Khí quyển — Độc tính của O₂ & vai trò enzym bảo vệ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khí quyển — Độc tính của O₂ &amp; vai trò enzym bảo vệ:</strong> Hô hấp tạo các dạng oxy độc tính cao như superoxide (<strong>O₂⁻</strong>), hydroxyl (<strong>•OH</strong>), <strong>H₂O₂</strong> có khả năng oxy hóa chất hữu cơ TB. VSV hiếu khí tồn tại được nhờ có hệ enzym phân hủy oxy độc gồm <strong>SOD (superoxide dismutase)</strong>, <strong>catalase</strong> và <strong>peroxidase</strong>."
+        },
+        {
+          "index": 6,
+          "lead": "Phân loại theo nhu cầu O₂ (nhóm hiếu khí & vi hiếu khí)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại theo nhu cầu O₂ (nhóm hiếu khí &amp; vi hiếu khí):</strong> <strong>Hiếu khí bắt buộc</strong> cần O₂, có SOD và peroxidase/catalase; <strong>Hiếu khí không bắt buộc</strong> sống khi có hoặc không có O₂, có SOD và peroxidase (<em>E. coli</em>, <em>S. cerevisiae</em>); <strong>Vi hiếu khí</strong> cần nồng độ O₂ thấp (<em>Vibrio cholerae</em>, <em>Bacteroides</em> spp.)."
+        },
+        {
+          "index": 7,
+          "lead": "Phân loại theo nhu cầu O₂ (nhóm kỵ khí)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại theo nhu cầu O₂ (nhóm kỵ khí):</strong> <strong>Kỵ khí chịu dưỡng</strong> không cần O₂ nhưng vẫn mọc khi có hoặc không có O₂ (<em>Streptococcus lactis</em>, <em>Lactobacillus lactis</em>); <strong>Kỵ khí bắt buộc</strong> bị O₂ gây hại hoặc chết do thiếu enzym bảo vệ (<em>Clostridium</em>, <em>Fusobacterium</em>, <em>Butyrivibrio</em>)."
+        },
+        {
+          "index": 8,
+          "lead": "pH môi trường",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>pH môi trường:</strong> Đa số VSV sinh trưởng tốt ở <strong>pH 6–8</strong> (trung tính, tối thích 7 như <em>E. coli</em>); nhóm ưa acid chịu pH 3–4 (VK lactic như <em>Lactobacillus acidophilus</em>); nhóm ưa kiềm sống ở pH 9–11 (<em>Vibrio cholerae</em> tối thích 8,5–9, <em>Bacillus firmus</em> tối thích 9); nấm men/nấm sợi có khoảng pH rộng hơn VK, tối thích <strong>5–6</strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Nhầm câu \"5 điều kiện sinh trưởng\"</strong> (Bài 3: độ ẩm, nhiệt độ, áp suất thẩm thấu, khí quyển, pH) với <strong>\"4 nguồn dinh dưỡng chính\"</strong> (Bài 2: carbon, nitơ, khoáng, chất sinh trưởng — từng ra K74, K76)."
+        },
+        {
+          "kind": "trap",
+          "html": "Chỉ kể tên 5 nhóm O₂ mà <strong>quên giải thích gốc oxy độc (O₂⁻, H₂O₂, •OH) và bộ 3 enzym SOD, catalase, peroxidase</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Ghi thiếu con số định lượng đặc trưng (muối 10–15%, đường 50–80%, khoảng nhiệt tối thích từng nhóm, pH nấm 5–6)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q08",
+      "number": 8,
+      "title": "CÂU 8( ƯU TIÊN 1 — TỦ LỚN ): Quy luật 4 pha phát triển của vi khuẩn & Ứng dụng chọn pha lên men",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày quy luật 4 pha phát triển của vi khuẩn trong môi trường dinh dưỡng lỏng, bình kín (kèm công thức tính thời gian thế hệ) và nêu ứng dụng chọn pha kết thúc quá trình lên men trong công nghệ Dược. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Điều kiện hình thành đường cong & Công thức thời gian thế hệ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Điều kiện hình thành đường cong &amp; Công thức thời gian thế hệ:</strong> Nuôi cấy VK trong môi trường lỏng, bình kín (không bổ sung dinh dưỡng, không lấy chất thải) tạo đường cong sinh trưởng 4 pha. Trong giai đoạn lũy thừa: <code>N = N₀ · 2ⁿ</code>; số thế hệ <code>n = (logN − logN₀) / log2 = 3,3 · log(N / N₀)</code>; thời gian thế hệ <code>G = t / n = t / [3,3 · log(N / N₀)]</code>."
+        },
+        {
+          "index": 2,
+          "lead": "Pha 1 — Pha Lag (pha thích ứng / tiềm phát)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Pha 1 — Pha Lag (pha thích ứng / tiềm phát):</strong> Số lượng TB chưa tăng (không đổi), nhưng thành phần hóa học bên trong TB thay đổi mạnh mẽ (tổng hợp enzym, ARN...) để thích nghi với môi trường mới."
+        },
+        {
+          "index": 3,
+          "lead": "Yếu tố quyết định độ dài pha Lag",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Yếu tố quyết định độ dài pha Lag:</strong> Phụ thuộc quyết định vào trạng thái sinh lý của giống cấy: giống là thể sinh dưỡng đang hoạt động mạnh thì pha lag ngắn; giống là dạng không phát triển (bào tử, đính bào tử, VSV từ môi trường nghèo) thì pha lag kéo dài."
+        },
+        {
+          "index": 4,
+          "lead": "Pha 2 — Pha Log (pha lũy thừa)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Pha 2 — Pha Log (pha lũy thừa):</strong> VK phân chia cực đại và ổn định theo cấp số nhân (<code>N = N₀ · 2ⁿ</code>), đường biểu diễn logarit số TB theo thời gian là một đường thẳng đi lên; khi dinh dưỡng bắt đầu cạn, tốc độ sinh trưởng riêng <code>μ = μₘ · S / (Kₛ + S)</code>."
+        },
+        {
+          "index": 5,
+          "lead": "Hiện tượng sinh trưởng kép trong pha Log",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hiện tượng sinh trưởng kép trong pha Log:</strong> Khi nuôi trong môi trường phức hợp có 2 nguồn hydrocacbon (thường có glucose), xuất hiện 2 pha log cách nhau bởi 1 pha lag thứ 2: VSV đồng hóa hết glucose trước (glucose ức chế phân giải chất kia), sau đó mới tổng hợp enzym cảm ứng ở pha lag thứ 2 để phân giải chất còn lại."
+        },
+        {
+          "index": 6,
+          "lead": "Pha 3 — Pha dừng (pha ổn định)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Pha 3 — Pha dừng (pha ổn định):</strong> Số TB sinh mới bằng số TB chết đi, tổng số TB sống đạt cực đại và ổn định; dinh dưỡng giảm dần và xuất hiện <strong>nhiều sản phẩm trao đổi chất thứ cấp có giá trị</strong> (kháng sinh, vitamin...)."
+        },
+        {
+          "index": 7,
+          "lead": "Pha 4 — Pha suy vong (pha suy tàn)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Pha 4 — Pha suy vong (pha suy tàn):</strong> Số TB chết đi lớn hơn số TB sinh mới; dinh dưỡng cạn kiệt, năng lượng TB giảm đến tối thiểu, TB chết và tự phân theo quy luật lũy thừa ngược với pha log."
+        },
+        {
+          "index": 8,
+          "lead": "Ứng dụng chọn pha kết thúc trong công nghệ lên men",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng chọn pha kết thúc trong công nghệ lên men:</strong> Nếu mục tiêu <strong>thu sinh khối TB</strong> (men giống, sinh khối VSV) → kết thúc vào <strong>cuối pha lũy thừa (đầu pha dừng)</strong> khi TB đạt mật độ cao và khỏe nhất; nếu mục tiêu <strong>thu sản phẩm trao đổi chất thứ cấp</strong> (kháng sinh, vitamin...) → duy trì và kết thúc ở <strong>cuối pha dừng (pha ổn định)</strong> (tránh kéo sâu sang pha suy vong gây tự phân, giảm chất lượng)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Trả lời \"nên kết thúc ở pha nào?\" bằng một đáp án cứng duy nhất (chỉ nói pha log hoặc chỉ nói pha dừng) mà <strong>không phân tách 2 mục đích: thu sinh khối vs thu sản phẩm trao đổi chất thứ cấp (kháng sinh)</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Bỏ quên <strong>hiện tượng sinh trưởng kép</strong> và <strong>yếu tố trạng thái sinh lý giống</strong> ở pha lag (hai ý rất hay được chia điểm 0,25 đ riêng)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết sai công thức <code>G = t/n</code> hoặc nhầm ký hiệu <code>N</code>, <code>N₀</code>, <code>n</code>."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q09",
+      "number": 9,
+      "title": "CÂU 9( ƯU TIÊN 1 — TỦ LỚN ): Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dược học",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày các sản phẩm trao đổi chất chính của vi sinh vật và nêu vai trò, ứng dụng hoặc ý nghĩa tương ứng trong ngành Dược. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Ngoại độc tố",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ngoại độc tố:</strong> Do VK sống tiết ra ngoài môi trường, có độc tính cực mạnh — chỉ cần <strong>0,02 mg</strong> ngoại độc tố bạch hầu hoặc <strong>0,0006 mg</strong> ngoại độc tố uốn ván đủ gây chết người (ý nghĩa trong phòng chống bệnh nhiễm độc và bào chế giải độc tố/vaccine)."
+        },
+        {
+          "index": 2,
+          "lead": "Nội độc tố",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nội độc tố:</strong> Là độc chất gắn trong thành TB của <strong>trực khuẩn Gram (−)</strong> và các VK đường ruột, bản chất là <strong>phức hợp glucid–lipid–protein</strong>, độc tính yếu hơn ngoại độc tố nhiều (cần khoảng <strong>400 mg</strong> mới gây chết người)."
+        },
+        {
+          "index": 3,
+          "lead": "Chất gây sốt (Pyrogen)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Chất gây sốt (Pyrogen):</strong> Sản phẩm gây sốt có đặc tính <strong>không bị nhiệt độ phá hủy</strong>; phải loại bỏ bằng cách lọc qua <strong>phễu lọc thủy tinh G5</strong> hoặc <strong>màng lọc amiăng</strong>. Trong Dược học, <strong>nước pha thuốc tiêm</strong> tuyệt đối không được chứa pyrogen."
+        },
+        {
+          "index": 4,
+          "lead": "Các Vitamin nhóm tan trong dầu & B₁, B₂",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các Vitamin nhóm tan trong dầu &amp; B₁, B₂:</strong> VSV dùng sản xuất vitamin quy mô công nghiệp: <strong>Ergocalciferol (Vitamin D)</strong> từ nấm men <em>Saccharomyces cerevisiae</em>; <strong>Thiamin (Vitamin B₁)</strong> từ <em>Pseudomonas fluorescens</em>; <strong>Riboflavin (Vitamin B₂)</strong> từ nấm sợi <em>Ashbya gossypii</em>."
+        },
+        {
+          "index": 5,
+          "lead": "Các Vitamin B₆ & B₁₂",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các Vitamin B₆ &amp; B₁₂:</strong> <strong>Pyridoxin (Vitamin B₆)</strong> do <em>Aerobacter aerogenes</em> (<em>Klebsiella aerogenes</em>) sinh tổng hợp; <strong>Vitamin B₁₂</strong> do <em>Pseudomonas denitrificans</em> sinh tổng hợp."
+        },
+        {
+          "index": 6,
+          "lead": "Kháng sinh — Bản chất & Giai đoạn sinh tổng hợp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng sinh — Bản chất &amp; Giai đoạn sinh tổng hợp:</strong> Là <strong>sản phẩm trao đổi chất thứ cấp</strong> do VSV (vi khuẩn, nấm, xạ khuẩn <em>Actinomycetes</em>) tạo ra, có tác dụng ức chế hoặc tiêu diệt chọn lọc VSV khác ở nồng độ thấp; được tổng hợp mạnh ở giai đoạn muộn (<strong>pha lũy thừa muộn, pha ổn định</strong>, thậm chí đầu pha suy tàn)."
+        },
+        {
+          "index": 7,
+          "lead": "Kháng sinh — Ứng dụng sản xuất thuốc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng sinh — Ứng dụng sản xuất thuốc:</strong> Là nguồn thuốc chủ lực điều trị các bệnh nhiễm khuẩn (VD: <em>Streptomyces griseus</em> sản xuất streptomycin; <em>Streptomyces</em> spp. sản xuất tetracyclin, erythromycin; <em>Bacillus</em> spp. sản xuất peptide kháng khuẩn)."
+        },
+        {
+          "index": 8,
+          "lead": "Enzym và sản phẩm trao đổi chất y dược khác",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Enzym và sản phẩm trao đổi chất y dược khác:</strong> VSV tổng hợp nhiều enzym giá trị điều trị như <strong>streptokinase</strong> (tan huyết khối), <strong>L-asparaginase</strong> (điều trị bạch cầu lympho cấp), <strong>DNase</strong> (điều trị xơ nang), <strong>hyaluronidase</strong> (tăng khuếch tán thuốc), cùng các acid hữu cơ/acid amin từ quá trình lên men."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Quên mục Chất gây sốt (Pyrogen)</strong> — đây là mục đứng ngay cạnh Độc tố trên Slide 36 và cực kỳ đặc thù cho sinh viên Dược (nước pha thuốc tiêm, lọc G5/amiăng)."
+        },
+        {
+          "kind": "trap",
+          "html": "Liệt kê Vitamin chung chung mà <strong>không nhớ cặp tên khoa học VSV tương ứng</strong> (5 cặp ở Slide 37 là mỏ điểm dễ ăn trọn 0,5 đ)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn bản chất/liều gây chết của <strong>ngoại độc tố</strong> (0,02 mg bạch hầu; 0,0006 mg uốn ván) với <strong>nội độc tố</strong> (trực khuẩn Gr−, 400 mg, glucid–lipid–protein)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q10",
+      "number": 10,
+      "title": "CÂU 10( ƯU TIÊN 1 — TỦ RẤT CAO K80 ): Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày phân loại tính kháng kháng sinh, cơ chế di truyền học, cơ chế hóa sinh kháng thuốc mới nhận của vi khuẩn và các nguyên tắc sử dụng kháng sinh hợp lý. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm & Kháng thuốc tự nhiên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm &amp; Kháng thuốc tự nhiên:</strong> Kháng thuốc là hiện tượng VSV mất tính nhạy cảm ban đầu (tạm thời/vĩnh viễn) với KS. <strong>Kháng tự nhiên</strong> là đặc tính vốn có của loài từ trước khi dùng KS (do tính thấm TB hoặc thiếu phân tử đích; VD: <em>Proteus</em> kháng tetracyclin, trực khuẩn Gram (−) kháng penicillin G, <em>Mycoplasma</em> kháng β-lactam)."
+        },
+        {
+          "index": 2,
+          "lead": "Kháng thuốc mới nhận & Đề kháng giả",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng thuốc mới nhận &amp; Đề kháng giả:</strong> <strong>Kháng mới nhận</strong> hình thành ở chủng vốn nhạy cảm qua chọn lọc tự nhiên dưới áp lực KS (gồm <em>đề kháng sinh học</em> và <em>đề kháng điều trị/lâm sàng</em>). Phân biệt với <strong>đề kháng giả</strong> (không do di truyền: VK nằm trong ổ áp xe/hoại tử KS không thấm tới, VK ở trạng thái nghỉ, hoặc miễn dịch/đại thực bào người bệnh suy giảm)."
+        },
+        {
+          "index": 3,
+          "lead": "Cơ chế di truyền — Đột biến NST (~10%)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế di truyền — Đột biến NST (~10%):</strong> Dưới tác dụng của KS xảy ra tuyển chọn ngẫu nhiên các đột biến mới, ít ổn định và ít truyền ngang; xuất hiện theo 2 kiểu: <strong>kiểu streptomycin</strong> (đột ngột, mạnh mẽ) và <strong>kiểu penicillin</strong> (từ từ nhiều bước), thường gặp ở β-lactam, chloramphenicol, aminosid."
+        },
+        {
+          "index": 4,
+          "lead": "Cơ chế di truyền — Plasmid R (~90%) & Kháng chéo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế di truyền — Plasmid R (~90%) &amp; Kháng chéo:</strong> Do <strong>plasmid mang nhân tố R</strong> quy định <strong>đa kháng thuốc</strong>, lan truyền nhanh cùng/khác loài qua <strong>biến nạp, tải nạp, tiếp hợp</strong> (và transposon); gây <strong>kháng chéo</strong> giữa các KS cùng cấu trúc (VD: <em>Staphylococcus</em> kháng penicillin G sẽ kháng luôn ampicillin, cephalosporin)."
+        },
+        {
+          "index": 5,
+          "lead": "Cơ chế hóa sinh (1) — Thay đổi tính thấm & Bơm tống thuốc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế hóa sinh (1) — Thay đổi tính thấm &amp; Bơm tống thuốc:</strong> Thay đổi enzym/kênh quyết định tính thấm làm KS không thấm qua thành/màng TB (VD: kháng β-lactam, tetracyclin; <code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> mất kênh porin <strong>OprD</strong> ở <em>Pseudomonas aeruginosa</em> gây kháng imipenem; đồng thời tăng cường <strong>bơm tống thuốc – efflux pump</strong> đẩy tetracyclin, fluoroquinolon ra ngoài)."
+        },
+        {
+          "index": 6,
+          "lead": "Cơ chế hóa sinh (2) — Vô hiệu hóa KS bằng enzym",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế hóa sinh (2) — Vô hiệu hóa KS bằng enzym:</strong> Vi khuẩn tiết enzym phá hủy/biến đổi cấu trúc thuốc: <strong>β-lactamase</strong> phá vỡ vòng β-lactam; <strong>adenylase, phosphorylase, acetyltransferase</strong> làm mất hoạt tính nhóm <strong>aminosid</strong> (kanamycin); <strong>acetyltransferase</strong> do plasmid mã hóa làm mất hoạt tính <strong>chloramphenicol</strong>."
+        },
+        {
+          "index": 7,
+          "lead": "Cơ chế hóa sinh (3) — Thay đổi phân tử đích & Chuyển hóa thay thế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Cơ chế hóa sinh (3) — Thay đổi phân tử đích &amp; Chuyển hóa thay thế:</strong> Biến đổi vị trí gắn KS làm mất ái lực (VD: đổi protein ribosome gắn streptomycin; <code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> tạo <strong>PBP2a</strong> ở MRSA) hoặc <strong>hoạt hóa con đường trao đổi chất thay thế</strong> (<code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> hấp thu trực tiếp acid folic ngoại bào kháng sulfonamid)."
+        },
+        {
+          "index": 8,
+          "lead": "Nguyên tắc sử dụng kháng sinh hợp lý",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng kháng sinh hợp lý:</strong> Phân lập VK gây bệnh và làm <strong>kháng sinh đồ</strong> (phương pháp khoanh giấy lọc khuếch tán, pha loãng...) → chọn KS có hoạt tính mạnh (<strong>S</strong>, <strong>I</strong>) → xác định đúng liều dùng, đường dùng → phối hợp hợp lý khi cần (corticoid, enzym...) để tăng hiệu quả, giảm tác dụng phụ (<code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> tuân thủ quy tắc <strong>4 chữ Đ</strong>: đúng thuốc, đủ liều, đủ thời gian, đúng cách)."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Nhầm cơ chế tác dụng của kháng sinh</strong> (5 đích: thành, màng, protein, acid nucleic, chuyển hóa) với <strong>cơ chế kháng thuốc hóa sinh của vi khuẩn</strong> (tính thấm, enzym, đổi đích, chuyển hóa thay thế, bơm đẩy). Đọc kỹ đề xem hỏi \"tác dụng\" hay \"kháng thuốc\"!"
+        },
+        {
+          "kind": "trap",
+          "html": "Quên tỷ lệ <strong>10% (đột biến NST) vs 90% (plasmid nhân tố R)</strong> và khái niệm <strong>đề kháng giả</strong>, <strong>kháng chéo</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Nêu enzym bất hoạt chỉ ghi mỗi β-lactamase mà quên <strong>acetyltransferase</strong> (chloramphenicol) và <strong>adenylase/phosphorylase</strong> (aminosid)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q11",
+      "number": 11,
+      "title": "CÂU 11( ƯU TIÊN 1 — TỦ LỚN ): So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý nghĩa",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày và so sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn (biến nạp, tải nạp, tiếp hợp) và nêu ý nghĩa sinh học, y học của các cơ chế này. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Biến nạp — Khái niệm & Điều kiện tự nhiên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Biến nạp — Khái niệm &amp; Điều kiện tự nhiên:</strong> Quá trình VK tiếp nhận <strong>DNA tự do</strong> từ môi trường (không cần tiếp xúc TB, không cần virus), rồi tái tổ hợp vào NST nhờ <strong>protein RecA</strong> hoặc tồn tại dạng plasmid (phát hiện bởi Griffith 1928 trên <em>Streptococcus pneumoniae</em> và Avery–MacLeod–McCarty 1944). Biến nạp tự nhiên đòi hỏi có DNA tự do và TB nhận ở <strong>trạng thái khả biến</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Biến nạp nhân tạo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Biến nạp nhân tạo:</strong> Con người chủ động làm VK khả biến trong phòng thí nghiệm bằng <strong>CaCl₂ + sốc nhiệt 42°C (30–90 giây)</strong> (ion Ca²⁺ trung hòa điện tích âm DNA/màng) hoặc <strong>xung điện (electroporation)</strong> tạo lỗ màng tạm thời để đưa plasmid tái tổ hợp vào TB (VD: <em>E. coli</em> mang gen insulin)."
+        },
+        {
+          "index": 3,
+          "lead": "Tải nạp — Khái niệm & Tải nạp chung",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tải nạp — Khái niệm &amp; Tải nạp chung:</strong> Quá trình chuyển DNA từ VK cho sang VK nhận qua trung gian <strong>thực khuẩn thể (phage)</strong> (không cần tiếp xúc trực tiếp giữa 2 VK; phát hiện bởi Zinder &amp; Lederberg 1952 với phage P22). <strong>Tải nạp chung</strong> xảy ra ở <strong>chu trình tan</strong>: đóng gói nhầm ngẫu nhiên bất kỳ mảnh DNA VK nào vào đầu phage (VD: phage P1 ở <em>E. coli</em>, P22 ở <em>Salmonella</em>)."
+        },
+        {
+          "index": 4,
+          "lead": "Tải nạp đặc hiệu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tải nạp đặc hiệu:</strong> Xảy ra ở <strong>chu trình tiềm tan</strong> của <strong>phage ôn hòa</strong> (VD: <strong>phage λ</strong> ở <em>E. coli</em>): DNA phage tích hợp vào NST tạo prophage; khi tách ra bị cắt không chính xác nên chỉ mang theo các gen nằm sát vị trí tích hợp (như gen <strong><code>gal</code></strong> hoặc <strong><code>bio</code></strong>) truyền sang TB nhận với hiệu quả cao."
+        },
+        {
+          "index": 5,
+          "lead": "Tiếp hợp — Khái niệm & Thành phần tham gia",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tiếp hợp — Khái niệm &amp; Thành phần tham gia:</strong> Cơ chế <strong>duy nhất đòi hỏi tiếp xúc trực tiếp tế bào – tế bào</strong> nhờ <strong>pili giới tính</strong> (chứng minh qua thí nghiệm Lederberg–Tatum 1946 và ống chữ U màng lọc 0,22 µm của Davis 1950). Gồm 4 thành phần: <strong>TB cho (<code>F⁺</code>)</strong>, <strong>TB nhận (<code>F⁻</code>)</strong>, <strong>plasmid F</strong> (mang gen <code>tra</code>, điểm khởi đầu <code>oriT</code>) và <strong>pili giới tính</strong> tạo cầu tiếp hợp."
+        },
+        {
+          "index": 6,
+          "lead": "3 kiểu tiếp hợp kinh điển",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>3 kiểu tiếp hợp kinh điển:</strong> (a) <strong><code>F⁺ × F⁻ → F⁺ + F⁺</code></strong> (sao chép vòng lăn, chỉ truyền plasmid F, tái tổ hợp NST thấp); (b) <strong><code>Hfr × F⁻ → F⁻</code></strong> (yếu tố F tích hợp trong NST, truyền nhiều gen NST nên tần suất tái tổ hợp rất cao nhưng ít khi truyền hết F); (c) <strong><code>F' × F⁻ → F'</code></strong> (F tách sai mang theo gen NST, tạo trạng thái **lưỡng bội một phần – *merozygote***)."
+        },
+        {
+          "index": 7,
+          "lead": "Bảng/Ý đối chiếu cốt lõi giữa 3 cơ chế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Bảng/Ý đối chiếu cốt lõi giữa 3 cơ chế:</strong> Phân biệt rõ theo 3 trục: <strong>Nguồn DNA</strong> (Biến nạp: DNA tự do; Tải nạp: DNA trong hạt phage; Tiếp hợp: từ TB cho), <strong>Trung gian</strong> (Không / Phage / Pili giới tính) và <strong>Tiếp xúc 2 TB</strong> (Không / Không / Bắt buộc có)."
+        },
+        {
+          "index": 8,
+          "lead": "Ý nghĩa sinh học & Y học",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ý nghĩa sinh học &amp; Y học:</strong> Tăng đa dạng di truyền, thích nghi và tiến hóa VK. Trong y học: <strong>biến nạp</strong> là nền tảng công nghệ DNA tái tổ hợp sản xuất thuốc; <strong>tải nạp</strong> lan truyền <strong>gen độc lực trên prophage</strong> (độc tố bạch hầu ở <em>C. diphtheriae</em>, tả CTX ở <em>V. cholerae</em>, Shiga Stx ở <em>E. coli</em> O157:H7); <strong>tiếp hợp</strong> là con đường chính lan truyền <strong>plasmid R đa kháng kháng sinh</strong> giữa VK cùng và khác loài."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Nhầm kết quả 3 kiểu tiếp hợp:</strong> rất hay viết nhầm <code>Hfr × F⁻</code> tạo ra <code>Hfr</code> (thực tế TB nhận hầu hết vẫn là <strong><code>F⁻</code></strong> vì không đủ thời gian chuyển hết yếu tố F!)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn <strong>tải nạp chung</strong> (chu trình tan, bất kỳ gen nào, P1/P22) với <strong>tải nạp đặc hiệu</strong> (chu trình tiềm tan, phage ôn hòa λ, chỉ gen kế cận <code>gal</code>/<code>bio</code>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Không nhắc tới yếu tố <strong>tiếp xúc trực tiếp tế bào – tế bào</strong> (điểm phân biệt sống còn giữa tiếp hợp với biến nạp và tải nạp)."
+        }
+      ]
+    },
+    {
+      "id": "ch15-q12",
+      "number": 12,
+      "title": "CÂU 12( ƯU TIÊN 2 ): Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "priority": 2,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày khái niệm, phân loại đột biến (tự nhiên và nhân tạo), các tác nhân gây đột biến nhân tạo ở vi sinh vật và các ứng dụng chính của di truyền – biến dị vi sinh vật trong sản xuất kháng sinh và dược phẩm tái tổ hợp. <em>(2,00 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm & Đặc điểm chung của đột biến",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm &amp; Đặc điểm chung của đột biến:</strong> Đột biến là sự thay đổi đột ngột (ngẫu nhiên hoặc có chủ đích) trong cấu trúc DNA (trên gen, NST hoặc plasmid), có khả năng di truyền; tần số tự nhiên thấp (<strong>10⁻⁶–10⁻⁹</strong>/gen/lần phân bào), đa số có hại hoặc trung tính. Ở VK phổ biến nhất là <strong>đột biến gen</strong> (thay thế nucleotide gây đồng nghĩa/sai nghĩa/vô nghĩa; mất hoặc thêm nucleotide gây <strong>dịch khung đọc</strong>)."
+        },
+        {
+          "index": 2,
+          "lead": "Đột biến tự nhiên & Các nguyên nhân nội tại",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đột biến tự nhiên &amp; Các nguyên nhân nội tại:</strong> Xảy ra không chủ đích trong quá trình sống bình thường do 5 nguyên nhân nội tại: (1) sai sót của DNA polymerase khi nhân đôi DNA (phổ biến nhất); (2) biến đổi hóa học tự nhiên của base (khử amin, mất purin/AP site); (3) chuyển dạng hỗ biến (tautomer); (4) tổn thương do gốc oxy hóa tự do ROS (O₂⁻, H₂O₂, •OH tạo 8-oxoG); (5) hoạt động của gen nhảy (<strong>transposon</strong>)."
+        },
+        {
+          "index": 3,
+          "lead": "Đột biến nhân tạo & Đặc điểm",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đột biến nhân tạo &amp; Đặc điểm:</strong> Do con người chủ động tạo ra bằng tác nhân vật lý, hóa học, sinh học nhằm tăng năng suất và tạo chủng có đặc tính mong muốn; <strong>tần số cao hơn nhiều</strong> đột biến tự nhiên nhưng phần lớn có hại nên <strong>bắt buộc phải nuôi hồi phục, sàng lọc chọn lọc và kiểm tra tính ổn định di truyền</strong>."
+        },
+        {
+          "index": 4,
+          "lead": "Tác nhân vật lý & sinh học gây đột biến",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tác nhân vật lý &amp; sinh học gây đột biến:</strong> <strong>Vật lý:</strong> tia <strong>UV</strong> tạo <strong>dimer thymine (T=T)</strong> cản trở sao chép DNA; tia X, tia gamma, chùm electron gây đứt gãy DNA. <strong>Sinh học:</strong> virus, thực khuẩn thể, plasmid và <strong>transposon (gen nhảy)</strong> chèn vào gen làm bất hoạt hoặc đổi mức biểu hiện gen."
+        },
+        {
+          "index": 5,
+          "lead": "Tác nhân hóa học gây đột biến",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tác nhân hóa học gây đột biến:</strong> <strong>Chất alkyl hóa</strong> (<em>EMS</em>, <em>NTG</em>): EMS gắn nhóm ethyl vào G làm bắt cặp sai với T → đột biến <code>G:C → A:T</code>; <strong>Hydroxylamine</strong> biến đổi C; <strong>Chất chèn base</strong> (<em>Acridine orange</em>, <em>Proflavin</em>) gây thêm/mất base dẫn đến <strong>dịch khung đọc</strong>; <strong>Base tương tự</strong> (<em>5-Bromouracil</em>, <em>2-Aminopurine</em>) thay thế base tự nhiên rồi bắt cặp sai gây <code>T:A → C:G</code>."
+        },
+        {
+          "index": 6,
+          "lead": "Ứng dụng 1 — Sản xuất kháng sinh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng 1 — Sản xuất kháng sinh:</strong> Dùng đột biến tự nhiên/nhân tạo kết hợp tái tổ hợp di truyền → sàng lọc chủng tạo nhiều KS, sinh trưởng ổn định, chịu nồng độ sản phẩm cao → lên men công nghiệp (<em>Streptomyces griseus</em> → streptomycin; <em>Streptomyces</em> spp. → tetracyclin, erythromycin; <em>Bacillus</em> spp. → peptide kháng khuẩn)."
+        },
+        {
+          "index": 7,
+          "lead": "Ứng dụng 2 — Sản xuất protein, dược phẩm & vaccine tái tổ hợp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng 2 — Sản xuất protein, dược phẩm &amp; vaccine tái tổ hợp:</strong> Đưa gen mục tiêu vào plasmid → biến nạp nhân tạo vào VK/nấm men → chọn lọc, biểu hiện và tinh sạch: sản xuất <strong>insulin người</strong> (đái tháo đường), <strong>hGH</strong> (thiếu hormone tăng trưởng), <strong>interferon</strong> (viêm gan virus, ung thư) trên <em>E. coli</em>; sản xuất <strong>kháng nguyên vaccine tái tổ hợp</strong> (VD: nấm men mang gen <strong>HBsAg</strong>)."
+        },
+        {
+          "index": 8,
+          "lead": "Ứng dụng 3 — Enzym y học & Công nghệ điều trị hiện đại",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng 3 — Enzym y học &amp; Công nghệ điều trị hiện đại:</strong> Sản xuất enzym y dược (<strong>streptokinase</strong> tan huyết khối, <strong>L-asparaginase</strong> trị bạch cầu lympho cấp, <strong>DNase</strong> trị xơ nang, <strong>hyaluronidase</strong> tăng khuếch tán thuốc); giám sát gen kháng thuốc (<code>bla</code>, <code>mecA</code>, <code>vanA</code>, <code>mcr-1</code>); **liệu pháp thực khuẩn thể (<em>Phage therapy</em>)** trị VK đa kháng (<em>P. aeruginosa</em>, <em>K. pneumoniae</em>, <em>A. baumannii</em>); <strong>chỉnh sửa gen (CRISPR-Cas)</strong> và <strong>liệu pháp gen</strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "<strong>Nhầm cơ chế các hóa chất đột biến:</strong> <em>EMS</em> gây thay thế cặp base (<code>G:C → A:T</code>), <em>5-BU</em> là base tương tự gây thay thế (<code>T:A → C:G</code>), còn <em>Acridine orange / Proflavin</em> là chất chèn gây <strong>dịch khung đọc</strong> (thêm/mất base)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết phần đột biến nhân tạo mà quên nêu bước bắt buộc <strong>sàng lọc – chọn lọc – đánh giá độ ổn định di truyền</strong> (vì phần lớn đột biến tạo ra là có hại)."
+        },
+        {
+          "kind": "trap",
+          "html": "Ở phần ứng dụng Dược học, chỉ kể mỗi insulin mà bỏ quên <strong>sản xuất kháng sinh</strong> (<em>Streptomyces</em>), <strong>4 enzym y học</strong> và các hướng mới trên slide 2026 (<strong>gen kháng thuốc, Phage therapy, CRISPR-Cas</strong>)."
+        }
+      ]
+    }
+  ],
+  "clozeCards": [
+    {
+      "id": "ch15-cloze-001",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Đặc điểm kích thước chung & phân loại theo hình dạng — Cầu khuẩn",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm kích thước chung &amp; phân loại theo hình dạng — Cầu khuẩn:</strong> Tế bào vi khuẩn rất nhỏ (0,5–2,0 µm; 1 tỷ TB <span class=\"cloze-blank\" data-idx=\"0\"></span> nặng 1 mg). <strong>Cầu khuẩn</strong> (<span class=\"cloze-blank\" data-idx=\"1\"></span>) hình cầu, bầu dục hoặc lõm một cạnh (đường kính 0,2–2 µm), sắp xếp đơn (<span class=\"cloze-blank\" data-idx=\"2\"></span>), song cầu (<em>Streptococcus pneumoniae</em>, <em>Neisseria gonorrhoeae</em> hình hạt cà phê), liên cầu (<em>Streptococcus</em>), tứ cầu (<em>Tetracocci</em>), bát cầu (<em>Sarcina</em>), tụ cầu (<em>Staphylococcus aureus</em>).",
+      "answers": ["E. coli", "Coccus", "Micrococcus"]
+    },
+    {
+      "id": "ch15-cloze-002",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Trực khuẩn",
+      "priority": 2,
+      "promptHtml": "<strong>Trực khuẩn:</strong> Hình que thẳng hoặc hơi cong, kích thước 2–10 µm (que nhỏ 2–4 µm, que dài 5–10 µm), đứng đơn hoặc xếp chuỗi (<span class=\"cloze-blank\" data-idx=\"0\"></span>). Ví dụ: Gram (−) không sinh nha bào (<span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Shigella flexneri</em>); hiếu khí sinh nha bào (<em>Bacillus subtilis</em>, <em>B. anthracis</em>); kỵ khí sinh nha bào (<em>Clostridium tetani</em>, <em>C. botulinum</em>).",
+      "answers": ["Streptobacillus", "E. coli", "Salmonella typhi"]
+    },
+    {
+      "id": "ch15-cloze-003",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Xoắn khuẩn",
+      "priority": 2,
+      "promptHtml": "<strong>Xoắn khuẩn:</strong> Hình cong dấu phẩy hoặc nhiều vòng xoắn lò xo (Spirochaetes dài 0,2–15 µm), gồm 3 nhóm: <strong>Vibrio</strong> (phẩy khuẩn hình dấu phẩy: <span class=\"cloze-blank\" data-idx=\"0\"></span>); <strong>Spirilla</strong> (xoắn thưa: <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>); <strong>Spirochaetes</strong> (xoắn khít lò xo: <em>Treponema pallidum</em> 6–14 nút xoắn, <em>Leptospira interrogans</em>, <em>Borrelia recurrentis</em>).",
+      "answers": ["Vibrio cholerae", "Spirillum minus", "Helicobacter pylori"]
+    },
+    {
+      "id": "ch15-cloze-004",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Phân loại theo tính chất bắt màu Gram — Vi khuẩn Gram (+)",
+      "priority": 2,
+      "promptHtml": "<strong>Phân loại theo tính chất bắt màu Gram — Vi khuẩn Gram (+):</strong> Thành tế bào dày (1 lớp, peptidoglycan dày ~25 nm chiếm 30–90%, có acid teichoic), bắt màu <strong>tím đậm</strong> khi nhuộm Gram. Ví dụ: <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Clostridium tetani</em>.",
+      "answers": [
+        "Staphylococcus aureus",
+        "Streptococcus pneumoniae",
+        "Bacillus anthracis"
+      ]
+    },
+    {
+      "id": "ch15-cloze-005",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Vi khuẩn Gram (−)",
+      "priority": 2,
+      "promptHtml": "<strong>Vi khuẩn Gram (−):</strong> Thành tế bào mỏng (2 lớp: lớp peptidoglycan mỏng 5–20% kèm khoang chu chất và màng ngoài giàu lipid/LPS), bắt màu <strong>đỏ hoặc hồng</strong> khi nhuộm Gram. Ví dụ: <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Vibrio cholerae</em>.",
+      "answers": [
+        "Escherichia coli",
+        "Salmonella typhi",
+        "Neisseria gonorrhoeae"
+      ]
+    },
+    {
+      "id": "ch15-cloze-006",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Các nhóm đặc biệt ngoài phân loại Gram thông thường",
+      "priority": 2,
+      "promptHtml": "<strong>Các nhóm đặc biệt ngoài phân loại Gram thông thường:</strong> Ngoài cầu/trực khuẩn Gram (+) và Gram (−), khóa phân loại theo hình dạng &amp; bắt màu còn tách riêng: <span class=\"cloze-blank\" data-idx=\"0\"></span> (rất mảnh, nhuộm thấm bạc Fontana–Tribondeau màu nâu đen trên nền nâu vàng), <strong>Vi khuẩn kháng acid–cồn</strong> (<span class=\"cloze-blank\" data-idx=\"1\"></span> thành nhiều sáp, nhuộm Ziehl–Neelsen bắt màu hồng đỏ) và <strong>Vi khuẩn thiếu vách tế bào</strong> (<span class=\"cloze-blank\" data-idx=\"2\"></span> spp., dạng L, protoplast).",
+      "answers": ["Xoắn khuẩn", "Mycobacterium tuberculosis", "Mycoplasma"]
+    },
+    {
+      "id": "ch15-cloze-007",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Cơ chế nhuộm Gram — Giai đoạn nhuộm chính & cố định màu",
+      "priority": 2,
+      "promptHtml": "<strong>Cơ chế nhuộm Gram — Giai đoạn nhuộm chính &amp; cố định màu:</strong> (1) Nhuộm <span class=\"cloze-blank\" data-idx=\"0\"></span> làm cả VK Gram (+) và Gram (−) bắt màu tím; (2) Nhỏ dung dịch <span class=\"cloze-blank\" data-idx=\"1\"></span> tạo phức hợp <span class=\"cloze-blank\" data-idx=\"2\"></span> phân tử lớn bên trong tế bào.",
+      "answers": ["tím kết tinh", "Lugol (Iod)", "tím kết tinh–iod"]
+    },
+    {
+      "id": "ch15-cloze-008",
+      "topic": "Câu 1: HÌNH THÁI, PHÂN LOẠI VI KHUẨN & CƠ CHẾ NHUỘM GRAM",
+      "lead": "Cơ chế nhuộm Gram — Giai đoạn tẩy cồn & nhuộm bổ sung (bước quyết định)",
+      "priority": 2,
+      "promptHtml": "<strong>Cơ chế nhuộm Gram — Giai đoạn tẩy cồn &amp; nhuộm bổ sung (bước quyết định):</strong> (3) Tẩy bằng <span class=\"cloze-blank\" data-idx=\"0\"></span>: ở Gram (+), lớp peptidoglycan dày bị mất nước co khít lỗ nên giữ chặt phức hợp tím–iod (vẫn <strong>tím</strong>); ở Gram (−), cồn hòa tan lipid màng ngoài và lớp PG quá mỏng khiến phức hợp bị rửa trôi (mất màu); (4) Nhuộm bổ sung <span class=\"cloze-blank\" data-idx=\"1\"></span>: Gram (+) giữ màu <span class=\"cloze-blank\" data-idx=\"2\"></span>, Gram (−) bắt màu <strong>đỏ/hồng</strong>.",
+      "answers": ["cồn/aceton", "safranin/fuchsin", "tím đậm"]
+    },
+    {
+      "id": "ch15-cloze-009",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Cấu tạo chung của Peptidoglycan (PG)",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu tạo chung của Peptidoglycan (PG):</strong> Là bộ khung chính của thành TB VK; gồm dây glycan (\"xương sống\") tạo từ <span class=\"cloze-blank\" data-idx=\"0\"></span> và <span class=\"cloze-blank\" data-idx=\"1\"></span> liên kết xen kẽ nhau, nối chéo qua cầu peptid (<span class=\"cloze-blank\" data-idx=\"2\"></span>, chuỗi tetrapeptid và pentapeptid) thành mạng lưới bền vững. Sự khác nhau về PG giữa các loài do dây glycan, mucopeptid và chuỗi acid amin quyết định.",
+      "answers": [
+        "N-acetylglucosamin (NAG)",
+        "acid N-acetylmuramic (NAM)",
+        "mucopeptid"
+      ]
+    },
+    {
+      "id": "ch15-cloze-010",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Cấu tạo thành tế bào Gram (+)",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu tạo thành tế bào Gram (+):</strong> Gồm <span class=\"cloze-blank\" data-idx=\"0\"></span> (~25 nm), trong đó <span class=\"cloze-blank\" data-idx=\"1\"></span> khối lượng thành TB (nhiều lớp nối chéo chặt chẽ); hầu như không có lipid/LPS, hàm lượng protein không có hoặc rất ít.",
+      "answers": ["1 lớp dày", "peptidoglycan chiếm 30–90%"]
+    },
+    {
+      "id": "ch15-cloze-011",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Thành phần đặc trưng của thành Gram (+)",
+      "priority": 1,
+      "promptHtml": "<strong>Thành phần đặc trưng của thành Gram (+):</strong> Chứa hàm lượng cao <span class=\"cloze-blank\" data-idx=\"0\"></span> (polymer của D-alanin, D-glucose và glycerol/ribitol phosphat gắn với peptidoglycan) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (gắn xuyên vào màng TBC) — đóng vai trò kháng nguyên và đặc trưng chỉ có ở VK Gram (+).",
+      "answers": ["acid teichoic", "acid lipoteichoic"]
+    },
+    {
+      "id": "ch15-cloze-012",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Cấu tạo thành tế bào Gram (−) — Lớp PG, khoang chu chất & màng ngoài",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu tạo thành tế bào Gram (−) — Lớp PG, khoang chu chất &amp; màng ngoài:</strong> Cấu trúc <span class=\"cloze-blank\" data-idx=\"0\"></span>, không có acid teichoic: (1) <span class=\"cloze-blank\" data-idx=\"1\"></span> bên trong (5–20%); (2) <strong>Khoang chu chất (Periplasma)</strong> nằm giữa màng ngoài và màng TBC, chứa độc tố và enzyme phá hủy kháng sinh; (3) <strong>Lớp màng ngoài</strong> giàu lipoid (~20%), chứa <span class=\"cloze-blank\" data-idx=\"2\"></span> và hàm lượng protein cao gồm <strong>porin</strong> (protein xuyên màng vận chuyển vật chất) và protein gắn màng ngoài vào lớp PG.",
+      "answers": ["2 lớp", "Lớp peptidoglycan rất mỏng", "LPS"]
+    },
+    {
+      "id": "ch15-cloze-013",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Cấu tạo lớp Lipopolysaccharid (LPS) ở màng ngoài Gram (−)",
+      "priority": 1,
+      "promptHtml": "<strong>Cấu tạo lớp Lipopolysaccharid (LPS) ở màng ngoài Gram (−):</strong> Gồm 3 phần: (1) <span class=\"cloze-blank\" data-idx=\"0\"></span> (6 chuỗi acid béo dài + 2 N-acetylglucosamin) là <span class=\"cloze-blank\" data-idx=\"1\"></span> gây sốt, tiêu chảy, tan máu, sốc; (2) <span class=\"cloze-blank\" data-idx=\"2\"></span> (lõi trong: 3 KDO + 2 Hep; lõi ngoài: các hexose); (3) <strong>Kháng nguyên O</strong> (galactose, rhamnose, mannose, abequose vươn ra ngoài) quyết định đặc tính kháng nguyên thân và là thụ thể của bacteriophage.",
+      "answers": ["Lipid A", "nội độc tố", "Polysaccharid lõi"]
+    },
+    {
+      "id": "ch15-cloze-014",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Chức năng duy trì hình dạng & bảo vệ thẩm thấu",
+      "priority": 1,
+      "promptHtml": "<strong>Chức năng duy trì hình dạng &amp; bảo vệ thẩm thấu:</strong> Duy trì hình dạng đặc trưng của TB và giúp TB đề kháng áp suất thẩm thấu/tác động cơ học: trong dung dịch <span class=\"cloze-blank\" data-idx=\"0\"></span> không có dòng nước ròng; <span class=\"cloze-blank\" data-idx=\"1\"></span> nước vào TB (thành khỏe chịu trương phồng, thành hư hỏng gây vỡ — phân giải thẩm thấu); <span class=\"cloze-blank\" data-idx=\"2\"></span> nước thoát ra gây co nguyên sinh.",
+      "answers": ["đẳng trương", "nhược trương", "ưu trương"]
+    },
+    {
+      "id": "ch15-cloze-015",
+      "topic": "Câu 2: : THÀNH TẾ BÀO VI KHUẨN GRAM VÀ GRAM",
+      "lead": "Tác nhân phá hủy thành TB & ý nghĩa Y–Dược",
+      "priority": 1,
+      "promptHtml": "<strong>Tác nhân phá hủy thành TB &amp; ý nghĩa Y–Dược:</strong> Penicillin ức chế tổng hợp thành TB làm vỡ VK; lysozyme trong dung dịch đẳng trương biến VK Gram (+) thành <span class=\"cloze-blank\" data-idx=\"0\"></span> và EDTA + lysozyme biến VK Gram (−) thành <span class=\"cloze-blank\" data-idx=\"1\"></span>. Khi các thể này tăng trưởng được gọi là <span class=\"cloze-blank\" data-idx=\"2\"></span> — gây nhiễm trùng mạn tính và không nhạy kháng sinh tác động lên thành TB.",
+      "answers": [
+        "thể nguyên sinh (protoplast)",
+        "thể cầu (spheroplast)",
+        "VK dạng L"
+      ]
+    },
+    {
+      "id": "ch15-cloze-016",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Vỏ (Capsule) & Glycocalyx — Cấu tạo",
+      "priority": 2,
+      "promptHtml": "<strong>Vỏ (Capsule) &amp; Glycocalyx — Cấu tạo:</strong> Lớp bao ngoài thành TB có bản chất là <span class=\"cloze-blank\" data-idx=\"0\"></span>; <span class=\"cloze-blank\" data-idx=\"1\"></span> có cấu trúc tương tự lớp vỏ, tạo lớp nhớt bao quanh bề mặt tế bào.",
+      "answers": ["polysaccharid, polypeptid hoặc protein", "Glycocalyx"]
+    },
+    {
+      "id": "ch15-cloze-017",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Vỏ & Glycocalyx — Chức năng",
+      "priority": 2,
+      "promptHtml": "<strong>Vỏ &amp; Glycocalyx — Chức năng:</strong> Bảo vệ VK chống mất nước và mất chất dinh dưỡng; <span class=\"cloze-blank\" data-idx=\"0\"></span> nên VK có vỏ thường là <strong>VK độc</strong> (VD: <span class=\"cloze-blank\" data-idx=\"1\"></span>); là kho dự trữ ngoại bào và tăng khả năng bám dính (Glycocalyx giúp VK gắn chắc vào bề mặt TB vật chủ, VD: <span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": [
+        "chống lại sự thực bào",
+        "Streptococcus pneumoniae",
+        "Streptococcus mutans"
+      ]
+    },
+    {
+      "id": "ch15-cloze-018",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Tiên mao (Roi – Flagella) — Cấu tạo & phân bố",
+      "priority": 2,
+      "promptHtml": "<strong>Tiên mao (Roi – Flagella) — Cấu tạo &amp; phân bố:</strong> Sợi protein dài uốn cong/xoắn từ các acid amin dạng D (đường kính <span class=\"cloze-blank\" data-idx=\"0\"></span>, dài <span class=\"cloze-blank\" data-idx=\"1\"></span>), gồm 3 phần: <strong>sợi</strong> (ống rỗng), <strong>móc</strong> (gắn cuối sợi) và <strong>gốc</strong> (gắn vào vách và màng TBC). Phân bố 4 kiểu: đơn (<span class=\"cloze-blank\" data-idx=\"2\"></span>), chùm (<em>Bacillus brevis</em>), lưỡng cực, chu mao (<em>Bacillus cereus</em>).",
+      "answers": ["13,5–17 nm", "10–20 µm", "Vibrio cholerae"]
+    },
+    {
+      "id": "ch15-cloze-019",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Tiên mao — Chức năng",
+      "priority": 2,
+      "promptHtml": "<strong>Tiên mao — Chức năng:</strong> Giúp vi khuẩn <strong>chuyển động (di động)</strong> (nhờ năng lượng từ màng TBC); mang tính kháng nguyên đặc hiệu (<strong>Kháng nguyên H</strong>); sự phân bố tiên mao dùng để phân loại VK (thường gặp ở trực khuẩn, xoắn khuẩn như <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Salmonella</em>; ít gặp ở cầu khuẩn).",
+      "answers": ["Vibrio", "Spirillum", "E. coli"]
+    },
+    {
+      "id": "ch15-cloze-020",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Khuẩn mao (Lông / Pili / Fimbria) — Cấu tạo",
+      "priority": 2,
+      "promptHtml": "<strong>Khuẩn mao (Lông / Pili / Fimbria) — Cấu tạo:</strong> Là các sợi bản chất <span class=\"cloze-blank\" data-idx=\"0\"></span>, rất nhỏ và ngắn, cấu tạo đơn giản hơn tiên mao; <span class=\"cloze-blank\" data-idx=\"1\"></span> có nhiệm vụ trong sự di động của vi khuẩn.",
+      "answers": ["protein, rỗng", "không"]
+    },
+    {
+      "id": "ch15-cloze-021",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Khuẩn mao — Phân loại & chức năng",
+      "priority": 2,
+      "promptHtml": "<strong>Khuẩn mao — Phân loại &amp; chức năng:</strong> Gồm 2 loại: (1) <span class=\"cloze-blank\" data-idx=\"0\"></span> có <span class=\"cloze-blank\" data-idx=\"1\"></span> giúp VK bám dính chuyên biệt vào giá thể tế bào nhân thật (màng nhầy đường hô hấp, tiêu hóa, tiết niệu...); (2) <span class=\"cloze-blank\" data-idx=\"2\"></span> tạo cầu nối giữa hai tế bào VK để chuyển thông tin di truyền khi tiếp hợp.",
+      "answers": [
+        "Khuẩn mao chung (thường)",
+        "lectin",
+        "Khuẩn mao giới tính (Pili phái)"
+      ]
+    },
+    {
+      "id": "ch15-cloze-022",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Plasmid — Đặc điểm cấu tạo & di truyền",
+      "priority": 2,
+      "promptHtml": "<strong>Plasmid — Đặc điểm cấu tạo &amp; di truyền:</strong> Là các phân tử <span class=\"cloze-blank\" data-idx=\"0\"></span>, kích thước nhỏ nằm ngoài nhiễm sắc thể (trong tế bào chất); có khả năng <span class=\"cloze-blank\" data-idx=\"1\"></span> với NST và <span class=\"cloze-blank\" data-idx=\"2\"></span> sang tế bào khác qua hiện tượng giao phối (tiếp hợp).",
+      "answers": [
+        "DNA xoắn kép, dạng vòng khép kín",
+        "sao chép độc lập",
+        "di truyền"
+      ]
+    },
+    {
+      "id": "ch15-cloze-023",
+      "topic": "Câu 3: CÁC BỘ PHẬN PHỤ VÀ PLASMID CỦA VI KHUẨN",
+      "lead": "Plasmid — Vai trò sinh học & Y–Dược",
+      "priority": 2,
+      "promptHtml": "<strong>Plasmid — Vai trò sinh học &amp; Y–Dược:</strong> Không bắt buộc cho sự sống còn thông thường của VK nhưng mang thêm các đặc tính quan trọng: <span class=\"cloze-blank\" data-idx=\"0\"></span> quy định tính trạng giới tính (tiếp hợp) và <span class=\"cloze-blank\" data-idx=\"1\"></span> quy định tính trạng <span class=\"cloze-blank\" data-idx=\"2\"></span> (vấn đề cốt lõi trong kháng thuốc lâm sàng).",
+      "answers": ["Yếu tố F (F⁺/F⁻)", "Yếu tố R", "đề kháng kháng sinh"]
+    },
+    {
+      "id": "ch15-cloze-024",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Khái niệm & đặc điểm sinh học cốt lõi",
+      "priority": 2,
+      "promptHtml": "<strong>Khái niệm &amp; đặc điểm sinh học cốt lõi:</strong> Xạ khuẩn (<span class=\"cloze-blank\" data-idx=\"0\"></span>) là nhóm <strong>vi khuẩn Gram (+)</strong> có tỷ lệ <span class=\"cloze-blank\" data-idx=\"1\"></span>, sống <strong>hiếu khí, hoại sinh</strong> (thường gặp trong đất), có cấu tạo dạng sợi phân nhánh. Thuộc lớp <em>Actinomycetes</em>, bộ <span class=\"cloze-blank\" data-idx=\"2\"></span> (các họ chính: <em>Streptomycetaceae</em>, <em>Actinomycetaceae</em>, <em>Actinoplanaceae</em>, <em>Nocardiaceae</em>, <em>Micromonosporaceae</em>).",
+      "answers": ["Actinomycetes", "G+C > 55%", "Actinomycetales"]
+    },
+    {
+      "id": "ch15-cloze-025",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Đặc điểm hình thái khuẩn lạc",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm hình thái khuẩn lạc:</strong> Bề mặt khuẩn lạc <span class=\"cloze-blank\" data-idx=\"0\"></span>, có các <span class=\"cloze-blank\" data-idx=\"1\"></span>; màu sắc khuẩn ty rất phong phú (da cam, đen, đỏ, lục lam, nâu, trắng, vàng, xám...); đa số khuẩn ty <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": [
+        "khô ráp, dạng phấn, không trong suốt",
+        "nếp gấp tỏa hình phóng xạ",
+        "không có vách ngăn"
+      ]
+    },
+    {
+      "id": "ch15-cloze-026",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Đặc điểm hệ sợi (khuẩn ty)",
+      "priority": 2,
+      "promptHtml": "<strong>Đặc điểm hệ sợi (khuẩn ty):</strong> Gồm 2 loại: <span class=\"cloze-blank\" data-idx=\"0\"></span> (là khuẩn ty cơ bản phát triển bám vào cơ chất) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (hình thành khi khuẩn ty cơ chất vươn lên không khí, phát triển mạnh/yếu tùy chi, loài).",
+      "answers": ["khuẩn ty cơ chất", "khuẩn ty khí sinh"]
+    },
+    {
+      "id": "ch15-cloze-027",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "**Chuỗi bào tử & cơ quan sinh sản (họ Streptomycetaceae )",
+      "priority": 2,
+      "promptHtml": "**Chuỗi bào tử &amp; cơ quan sinh sản (họ <span class=\"cloze-blank\" data-idx=\"0\"></span>):<strong> Khi dinh dưỡng cạn kiệt, khuẩn ty khí sinh phân hóa tạo chuỗi bào tử (dạng thẳng, uốn cong, móc câu, vòng đơn/đôi có hoặc không xoắn, xoắn lò xo, xoắn kép) rồi phân cắt tạo </strong>bào tử trần** — là cơ quan sinh sản chính (hình cầu, elip, trụ; bề mặt nhẵn, sần sùi da cóc, có gai hoặc có tóc).",
+      "answers": ["Streptomycetaceae"]
+    },
+    {
+      "id": "ch15-cloze-028",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Cấu tạo tế bào & 4 nhóm thành tế bào xạ khuẩn",
+      "priority": 2,
+      "promptHtml": "<strong>Cấu tạo tế bào &amp; 4 nhóm thành tế bào xạ khuẩn:</strong> Thành TB dạng lưới duy trì hình dáng khuẩn ty và bảo vệ TB, chia thành <span class=\"cloze-blank\" data-idx=\"0\"></span>: <strong>CW I</strong> (L-DAP + glycin: <span class=\"cloze-blank\" data-idx=\"1\"></span>), <strong>CW II</strong> (meso-DAP + glycin: <span class=\"cloze-blank\" data-idx=\"2\"></span>), <strong>CW III</strong> (chỉ meso-DAP: <em>Nocardiopsis</em>), <strong>CW IV</strong> (meso-DAP + arabinose + galactose: <em>Nocardia</em>). Màng TBC giống VK chung, có mesosome và thể ẩn nhập (hạt phosphat, polysaccharid).",
+      "answers": ["4 nhóm hóa học", "Streptomyces", "Micromonospora"]
+    },
+    {
+      "id": "ch15-cloze-029",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Phân loại & định danh xạ khuẩn",
+      "priority": 2,
+      "promptHtml": "<strong>Phân loại &amp; định danh xạ khuẩn:</strong> Sử dụng khóa phân loại kinh điển (Waksman, Krassilnhikov, Gauze; phổ biến nhất cho <span class=\"cloze-blank\" data-idx=\"0\"></span> là <span class=\"cloze-blank\" data-idx=\"1\"></span> dựa trên màu sắc, sắc tố, dạng chuỗi/bề mặt bào tử, đồng hóa 5 loại đường) kết hợp định danh chính xác bằng trình tự <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": [
+        "Streptomyces",
+        "khóa ISP của Shirling & Gotlieb, 1970",
+        "16S rRNA"
+      ]
+    },
+    {
+      "id": "ch15-cloze-030",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Vai trò tổng quát trong Y–Dược học",
+      "priority": 2,
+      "promptHtml": "<strong>Vai trò tổng quát trong Y–Dược học:</strong> Xạ khuẩn (đặc biệt chi <span class=\"cloze-blank\" data-idx=\"0\"></span>) là nguồn sinh tổng hợp kháng sinh lớn nhất trong tự nhiên — trong <span class=\"cloze-blank\" data-idx=\"1\"></span> đã phát hiện, có <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": [
+        "Streptomyces",
+        ">15.000 kháng sinh",
+        "khoảng 60% có nguồn gốc từ xạ khuẩn"
+      ]
+    },
+    {
+      "id": "ch15-cloze-031",
+      "topic": "Câu 4: ĐẶC ĐIỂM HÌNH THÁI, SINH HỌC VÀ VAI TRÒ CỦA XẠ KHUẨN TRONG Y–DƯỢC",
+      "lead": "Các nhóm kháng sinh điển hình từ xạ khuẩn & phổ tác dụng",
+      "priority": 2,
+      "promptHtml": "<strong>Các nhóm kháng sinh điển hình từ xạ khuẩn &amp; phổ tác dụng:</strong><ul><li><em>Aminoglycosides:</em> Streptomycin (<span class=\"cloze-blank\" data-idx=\"0\"></span> — Gram −), Neomycin (<span class=\"cloze-blank\" data-idx=\"1\"></span> — phổ rộng tại chỗ), Spectinomycin (<span class=\"cloze-blank\" data-idx=\"2\"></span> spp.).</li><li><em>Tetracyclines:</em> Tetracycline, Chlortetracycline (<em>S. aureofaciens</em> — phổ rộng).</li><li><em>Macrolides/Lincosamid:</em> Erythromycin (<em>Saccharopolyspora erythraea</em> — Gram +), Clindamycin (<em>S. lincolnensis</em> — kỵ khí <em>Bacteroides fragilis</em>).</li><li><em>Polyenes &amp; Phenicol:</em> Nystatin (<em>S. noursei</em>), Amphotericin B (<em>S. nodosus</em> — kháng nấm); Chloramphenicol (<em>S. venezuelae</em> — phổ rộng, sốt thương hàn).</li></ul>",
+      "answers": ["Streptomyces griseus", "S. fradiae", "Streptomyces"]
+    },
+    {
+      "id": "ch15-cloze-032",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn Carbon (C) — Vai trò & nhóm VSV tự dưỡng Carbon",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn Carbon (C) — Vai trò &amp; nhóm VSV tự dưỡng Carbon:</strong> Carbon chiếm <span class=\"cloze-blank\" data-idx=\"0\"></span> TB, cấu trúc protein, lipid, polysaccharid, acid nucleic và cung cấp năng lượng. <strong>VSV tự dưỡng carbon</strong> sử dụng C vô cơ (<strong>CO₂, HCO₃⁻</strong>), gồm <strong>quang tự dưỡng</strong> (dùng ánh sáng: vi khuẩn lam, tảo) và <strong>hóa tự dưỡng</strong> (dùng NL hóa học vô cơ: <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["~50% khối lượng khô", "Nitrosomonas", "Nitrobacter"]
+    },
+    {
+      "id": "ch15-cloze-033",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn Carbon — Nhóm VSV dị dưỡng Carbon",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn Carbon — Nhóm VSV dị dưỡng Carbon:</strong> Sử dụng C hữu cơ (glucose, fructose, lactose, ethanol, acid hữu cơ), gồm <strong>quang dị dưỡng</strong> (NL ánh sáng: VK tím không lưu huỳnh) và <strong>hóa dị dưỡng</strong> (NL chất hữu cơ: <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, nấm men), bao gồm cả VSV <strong>hoại sinh</strong> (sử dụng chất hữu cơ chết) và <strong>ký sinh</strong> (sống nhờ vật chủ).",
+      "answers": ["E. coli", "Bacillus", "Salmonella"]
+    },
+    {
+      "id": "ch15-cloze-034",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn Nitơ (N) — Vai trò & nguồn Nitơ vô cơ",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn Nitơ (N) — Vai trò &amp; nguồn Nitơ vô cơ:</strong> Nitơ chiếm <span class=\"cloze-blank\" data-idx=\"0\"></span> TB, cần cho tổng hợp protein, acid nucleic, ATP, NAD(P), coenzyme. <strong>Nguồn N vô cơ</strong> gồm <strong>NH₄⁺, NO₃⁻, NO₂⁻, N₂</strong> (VD: <span class=\"cloze-blank\" data-idx=\"1\"></span> cố định N₂ thành NH₃/NH₄⁺; <span class=\"cloze-blank\" data-idx=\"2\"></span>/<em>Nitrobacter</em> nitrat hóa; VK khử nitrat).",
+      "answers": ["12–15% khối lượng khô", "Rhizobium", "Nitrosomonas"]
+    },
+    {
+      "id": "ch15-cloze-035",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn Nitơ — Nguồn Nitơ hữu cơ & cơ chế hấp thu Nitơ",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn Nitơ — Nguồn Nitơ hữu cơ &amp; cơ chế hấp thu Nitơ:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> gồm <strong>acid amin, cao thịt, trypton, pepton, casein, cao nấm men</strong>. Về hấp thu: VSV ưu tiên hấp thu trực tiếp <span class=\"cloze-blank\" data-idx=\"1\"></span>; NO₃⁻/NO₂⁻ cần khử về NH₄⁺; N₂ nhờ enzyme nitrogenase; protein/peptid lớn phải nhờ <span class=\"cloze-blank\" data-idx=\"2\"></span> thủy phân thành peptid nhỏ và acid amin rồi mới hấp thu vào tế bào.",
+      "answers": ["Nguồn N hữu cơ", "NH₄⁺", "protease ngoại bào"]
+    },
+    {
+      "id": "ch15-cloze-036",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn khoáng đa lượng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn khoáng đa lượng:</strong> Gồm <span class=\"cloze-blank\" data-idx=\"0\"></span>:<ul><li><em>P</em> (KH₂PO₄, Na₂HPO₄, Ca₃(PO₄)₂): cấu trúc acid nucleic, ATP, phospholipid, phosphoryl hóa.</li><li><em>S</em> (MgSO₄, Na₂SO₄, FeSO₄, pepton): tổng hợp methionin, cystein, biotin, CoA.</li><li><span class=\"cloze-blank\" data-idx=\"1\"></span> (K₂HPO₄, NaCl, CaCl₂, MgCl₂): cân bằng thẩm thấu/ion, hoạt hóa enzyme, ổn định màng và ribosom.</li></ul>",
+      "answers": ["P, S, K, Mg, Ca, Na, Cl", "K⁺, Na⁺, Mg²⁺, Ca²⁺, Cl⁻"]
+    },
+    {
+      "id": "ch15-cloze-037",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Nguồn khoáng vi lượng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn khoáng vi lượng:</strong> Gồm <strong>Fe²⁺, Zn²⁺, Mn²⁺, Co²⁺, Cu²⁺, Mo⁶⁺, Ni²⁺, Se</strong> (cần lượng rất ít nhưng không thể thiếu). Vai trò làm <span class=\"cloze-blank\" data-idx=\"0\"></span>, tham gia hô hấp, quang hợp, cố định nitơ; cung cấp qua muối (FeSO₄, ZnCl₂, CuSO₄, MnCl₂) hoặc pepton/men bia.",
+      "answers": ["đồng yếu tố enzyme (cofactor)"]
+    },
+    {
+      "id": "ch15-cloze-038",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Các chất sinh trưởng — Khái niệm, phân nhóm & ví dụ",
+      "priority": 1,
+      "promptHtml": "<strong>Các chất sinh trưởng — Khái niệm, phân nhóm &amp; ví dụ:</strong> Là các <strong>hợp chất hữu cơ VSV không tự tổng hợp được</strong> nhưng bắt buộc cần cho sự sống (coenzyme, tiền chất tổng hợp), gồm 4 nhóm: <span class=\"cloze-blank\" data-idx=\"0\"></span> (vitamin B12, biotin, thiamin), <strong>Acid amin</strong> (β-alanin), <strong>Purin &amp; pyrimidin</strong>, <strong>Acid béo</strong> mạch dài (C14, C16). Ví dụ: <span class=\"cloze-blank\" data-idx=\"1\"></span> cần <strong>biotin + thiamin</strong> khi sống kỵ khí; <span class=\"cloze-blank\" data-idx=\"2\"></span> cần <strong>acid pantothenic</strong> (bổ sung <strong>β-alanin</strong>).",
+      "answers": ["Vitamin", "Mucor rouxii", "Corynebacterium diphtheriae"]
+    },
+    {
+      "id": "ch15-cloze-039",
+      "topic": "Câu 5: : 4 NGUỒN DINH DƯỠNG CHÍNH CHO SỰ SINH TRƯỞNG CỦA VI SINH VẬT",
+      "lead": "Các chất sinh trưởng — Nguồn cung cấp & đặc điểm",
+      "priority": 1,
+      "promptHtml": "<strong>Các chất sinh trưởng — Nguồn cung cấp &amp; đặc điểm:</strong> Cung cấp trong môi trường nuôi cấy qua <strong>cao nấm men, pepton, dịch chiết thịt, dịch thủy phân casein</strong>. Đặc điểm: chỉ cần với <span class=\"cloze-blank\" data-idx=\"0\"></span>, nhưng có <span class=\"cloze-blank\" data-idx=\"1\"></span> (chủng khuyết dưỡng bắt buộc phải bổ sung, chủng nguyên dưỡng tự tổng hợp được).",
+      "answers": ["lượng rất nhỏ", "tính đặc hiệu cao theo loài/chủng"]
+    },
+    {
+      "id": "ch15-cloze-040",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Con đường đường phân (EMP) & vai trò mở đầu",
+      "priority": 1,
+      "promptHtml": "<strong>Con đường đường phân (EMP) &amp; vai trò mở đầu:</strong> Diễn ra tại <strong>tế bào chất</strong>, phổ biến nhất ở VK (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>), gồm giai đoạn đầu tư NL (−2 ATP) và thu NL (+4 ATP, +2 NADH/H⁺) → kết quả: <span class=\"cloze-blank\" data-idx=\"2\"></span>. Vai trò: cung cấp ATP nhanh, tạo <strong>pyruvate</strong> (đi tiếp vào chu trình Krebs/hô hấp hoặc lên men) và cung cấp <strong>NADH/H⁺</strong> cho chuỗi hô hấp (hoặc tái oxy hóa trong lên men).",
+      "answers": [
+        "E. coli",
+        "Bacillus subtilis",
+        "1 Glucose → 2 Pyruvate + 2 ATP + 2 NADH/H⁺"
+      ]
+    },
+    {
+      "id": "ch15-cloze-041",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Hô hấp kỵ khí — Khái niệm & cơ chế",
+      "priority": 1,
+      "promptHtml": "<strong>Hô hấp kỵ khí — Khái niệm &amp; cơ chế:</strong> Là quá trình oxy hóa chất hữu cơ tạo ATP <span class=\"cloze-blank\" data-idx=\"0\"></span> làm chất nhận e⁻ cuối cùng trong chuỗi truyền electron (ETC), mà thay bằng chất vô cơ (NO₃⁻, SO₄²⁻, CO₂, Fe³⁺, Mn⁴⁺) hoặc fumarate. Cơ chế: NADH/H⁺, FADH₂ truyền e⁻ qua ETC trên màng sinh chất → bơm H⁺ tạo động lực proton (PMF) → <span class=\"cloze-blank\" data-idx=\"1\"></span> tạo ATP qua <strong>phosphoryl hóa oxy hóa</strong> (<span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["không sử dụng O₂", "ATP synthase", "10–28 ATP/glucose"]
+    },
+    {
+      "id": "ch15-cloze-042",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Các kiểu hô hấp kỵ khí phổ biến & vai trò sinh thái",
+      "priority": 1,
+      "promptHtml": "<strong>Các kiểu hô hấp kỵ khí phổ biến &amp; vai trò sinh thái:</strong><ul><li>Khử <strong>NO₃⁻</strong> → NO₂⁻, N₂, NH₃ (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span> — chu trình nitơ, xử lý nước thải).</li><li>Khử <strong>SO₄²⁻</strong> → H₂S (<span class=\"cloze-blank\" data-idx=\"2\"></span> — chu trình lưu huỳnh).</li><li>Khử <strong>CO₂</strong> → CH₄ (<em>Methanobacterium</em> — sinh khí metan/biogas).</li><li>Khử <strong>Fumarate</strong> → Succinate (<em>E. coli</em>) và khử <strong>Fe³⁺</strong> → Fe²⁺ (<em>Geobacter</em>, <em>Shewanella</em>).</li></ul>",
+      "answers": ["Pseudomonas", "Paracoccus", "Desulfovibrio"]
+    },
+    {
+      "id": "ch15-cloze-043",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Lên men kỵ khí — Khái niệm & cơ chế tạo năng lượng",
+      "priority": 1,
+      "promptHtml": "<strong>Lên men kỵ khí — Khái niệm &amp; cơ chế tạo năng lượng:</strong> Quá trình chuyển hóa năng lượng trong điều kiện <span class=\"cloze-blank\" data-idx=\"0\"></span>, phân giải chất hữu cơ (chủ yếu glucose), <strong>không có chuỗi truyền electron (ETC)</strong>; chất nhận e⁻ cuối là <strong>chất hữu cơ nội bào (pyruvate hoặc dẫn xuất)</strong>; tạo ATP duy nhất qua <span class=\"cloze-blank\" data-idx=\"1\"></span> nên hiệu suất rất thấp (<span class=\"cloze-blank\" data-idx=\"2\"></span>), sản phẩm cuối còn giàu năng lượng.",
+      "answers": ["thiếu oxy", "phosphoryl hóa mức cơ chất", "2 ATP/glucose"]
+    },
+    {
+      "id": "ch15-cloze-044",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Các quá trình lên men kỵ khí — Lên men rượu & Lên men lactic",
+      "priority": 1,
+      "promptHtml": "<strong>Các quá trình lên men kỵ khí — Lên men rượu &amp; Lên men lactic:</strong><ul><li><em>Lên men rượu (ethanol):</em> Glucose → <strong>Ethanol + CO₂</strong> (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>) → sản xuất cồn dược dụng, rượu, bia, bánh mì.</li><li><em>Lên men lactic:</em> Đồng hình tạo <strong>Acid lactic</strong> (<span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Streptococcus</em>); dị hình tạo <strong>Acid lactic + Ethanol + CO₂</strong> (<em>Leuconostoc</em>) → sản xuất chế phẩm probiotic (men vi sinh), sữa chua, acid lactic dược phẩm.</li></ul>",
+      "answers": [
+        "Saccharomyces cerevisiae",
+        "Zymomonas mobilis",
+        "Lactobacillus"
+      ]
+    },
+    {
+      "id": "ch15-cloze-045",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Các quá trình lên men kỵ khí khác & ứng dụng",
+      "priority": 1,
+      "promptHtml": "<strong>Các quá trình lên men kỵ khí khác &amp; ứng dụng:</strong><ul><li><em>Lên men propionic:</em> tạo <strong>acid propionic, acid acetic, CO₂</strong> (<span class=\"cloze-blank\" data-idx=\"0\"></span> → phô mai, bảo quản, vitamin B12).</li><li><em>Lên men butyric / aceton–butanol:</em> tạo <strong>acid butyric, butanol, aceton, H₂, CO₂</strong> (<span class=\"cloze-blank\" data-idx=\"1\"></span> → dung môi công nghiệp).</li><li><em>Lên men acid hỗn hợp / butanediol:</em> tạo hỗn hợp acid hữu cơ, 2,3-butanediol (<span class=\"cloze-blank\" data-idx=\"2\"></span> → ứng dụng định danh sinh hóa VK).</li></ul>",
+      "answers": ["Propionibacterium", "Clostridium", "Enterobacteriaceae"]
+    },
+    {
+      "id": "ch15-cloze-046",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "Tóm lược hô hấp hiếu khí (cơ sở so sánh)",
+      "priority": 1,
+      "promptHtml": "<strong>Tóm lược hô hấp hiếu khí (cơ sở so sánh):</strong> Pyruvate được oxy hóa thành Acetyl-CoA rồi đi vào <span class=\"cloze-blank\" data-idx=\"0\"></span> (1 Acetyl-CoA → 3 NADH/H⁺ + 1 FADH₂ + 1 GTP/ATP + 2 CO₂); toàn bộ NADH/H⁺ và FADH₂ đi qua <span class=\"cloze-blank\" data-idx=\"1\"></span> (FP, CoQ, Cyt, Fe–S) với <strong>O₂ là chất nhận e⁻ cuối tạo H₂O</strong>, tổng hợp ATP qua <strong>phosphoryl hóa oxy hóa</strong> đạt hiệu suất cao nhất (<span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["chu trình Krebs", "chuỗi ETC", "~32 ATP/glucose"]
+    },
+    {
+      "id": "ch15-cloze-047",
+      "topic": "Câu 6: : ĐƯỜNG PHÂN EMP, HÔ HẤP KỴ KHÍ, LÊN MEN KỴ KHÍ & SO SÁNH VỚI HÔ ",
+      "lead": "So sánh tổng hợp Hô hấp hiếu khí – Hô hấp kỵ khí – Lên men kỵ khí",
+      "priority": 1,
+      "promptHtml": "<strong>So sánh tổng hợp Hô hấp hiếu khí – Hô hấp kỵ khí – Lên men kỵ khí:</strong><ul><li><em>Oxy &amp; ETC:</em> Hiếu khí (cần O₂, có ETC) vs Hô hấp kỵ khí (không O₂, có ETC) vs Lên men (không O₂, <strong>không ETC</strong>).</li><li><em>Chất nhận e⁻ cuối:</em> O₂ (hiếu khí) vs chất vô cơ NO₃⁻/SO₄²⁻/CO₂... (hô hấp kỵ khí) vs chất hữu cơ nội bào pyruvate/dẫn xuất (lên men).</li><li><em>Cơ chế &amp; hiệu suất ATP:</em> Phosphoryl hóa oxy hóa ~<span class=\"cloze-blank\" data-idx=\"0\"></span> (hiếu khí) &gt; <span class=\"cloze-blank\" data-idx=\"1\"></span> (hô hấp kỵ khí) &gt;&gt; chỉ phosphoryl hóa mức cơ chất <span class=\"cloze-blank\" data-idx=\"2\"></span> (lên men).</li><li><em>Sản phẩm cuối:</em> Oxy hóa hoàn toàn (CO₂, H₂O) vs chất vô cơ khử (N₂, H₂S, CH₄) vs chất hữu cơ giàu NL (ethanol, acid lactic, acid hữu cơ, H₂, CO₂).</li></ul>",
+      "answers": ["32 ATP", "10–28 ATP", "2 ATP"]
+    },
+    {
+      "id": "ch15-cloze-048",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Độ ẩm",
+      "priority": 1,
+      "promptHtml": "<strong>Độ ẩm:</strong> Đa số VSV ưa nước, cần nước ở dạng tự do dễ hấp thụ; thiếu nước gây loại nước khỏi TB làm VSV chết (ngoại lệ chịu khô tốt: <span class=\"cloze-blank\" data-idx=\"0\"></span>).",
+      "answers": ["Mycobacterium tuberculosis"]
+    },
+    {
+      "id": "ch15-cloze-049",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Nhiệt độ — 3 ngưỡng & Nhóm ưa lạnh, ưa ấm",
+      "priority": 1,
+      "promptHtml": "<strong>Nhiệt độ — 3 ngưỡng &amp; Nhóm ưa lạnh, ưa ấm:</strong> Mỗi VSV có 3 ngưỡng nhiệt (cực tiểu – tối thích – cực đại). <span class=\"cloze-blank\" data-idx=\"0\"></span> (<span class=\"cloze-blank\" data-idx=\"1\"></span>): 0–20°C, tối thích 5–15°C (nước, vùng lạnh); <strong>Ưa ấm</strong> (<span class=\"cloze-blank\" data-idx=\"2\"></span>): 10–45°C, tối thích 20–40°C (đất, ký sinh trùng, đa số VK gây bệnh).",
+      "answers": ["Ưa lạnh", "psychrophilic", "mesophilic"]
+    },
+    {
+      "id": "ch15-cloze-050",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Nhiệt độ — Nhóm ưa nóng & cực ưa nhiệt",
+      "priority": 1,
+      "promptHtml": "<strong>Nhiệt độ — Nhóm ưa nóng &amp; cực ưa nhiệt:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> (<span class=\"cloze-blank\" data-idx=\"1\"></span>): 25–80°C, tối thích 45–60°C (suối nước nóng, phân ủ); <span class=\"cloze-blank\" data-idx=\"2\"></span>: sống ở nhiệt độ rất cao (VD: VSV đáy Thái Bình Dương chịu được 250–300°C).",
+      "answers": ["Ưa nóng/ưa nhiệt", "thermophilic", "Cực ưa nhiệt"]
+    },
+    {
+      "id": "ch15-cloze-051",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Khí quyển — Độc tính của O₂ & vai trò enzym bảo vệ",
+      "priority": 1,
+      "promptHtml": "<strong>Khí quyển — Độc tính của O₂ &amp; vai trò enzym bảo vệ:</strong> Hô hấp tạo các dạng oxy độc tính cao như superoxide (<strong>O₂⁻</strong>), hydroxyl (<strong>•OH</strong>), <span class=\"cloze-blank\" data-idx=\"0\"></span> có khả năng oxy hóa chất hữu cơ TB. VSV hiếu khí tồn tại được nhờ có hệ enzym phân hủy oxy độc gồm <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span> và <strong>peroxidase</strong>.",
+      "answers": ["H₂O₂", "SOD (superoxide dismutase)", "catalase"]
+    },
+    {
+      "id": "ch15-cloze-052",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Phân loại theo nhu cầu O₂ (nhóm hiếu khí & vi hiếu khí)",
+      "priority": 1,
+      "promptHtml": "<strong>Phân loại theo nhu cầu O₂ (nhóm hiếu khí &amp; vi hiếu khí):</strong> <strong>Hiếu khí bắt buộc</strong> cần O₂, có SOD và peroxidase/catalase; <strong>Hiếu khí không bắt buộc</strong> sống khi có hoặc không có O₂, có SOD và peroxidase (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>); <strong>Vi hiếu khí</strong> cần nồng độ O₂ thấp (<span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Bacteroides</em> spp.).",
+      "answers": ["E. coli", "S. cerevisiae", "Vibrio cholerae"]
+    },
+    {
+      "id": "ch15-cloze-053",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "Phân loại theo nhu cầu O₂ (nhóm kỵ khí)",
+      "priority": 1,
+      "promptHtml": "<strong>Phân loại theo nhu cầu O₂ (nhóm kỵ khí):</strong> <strong>Kỵ khí chịu dưỡng</strong> không cần O₂ nhưng vẫn mọc khi có hoặc không có O₂ (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>); <strong>Kỵ khí bắt buộc</strong> bị O₂ gây hại hoặc chết do thiếu enzym bảo vệ (<span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>Fusobacterium</em>, <em>Butyrivibrio</em>).",
+      "answers": ["Streptococcus lactis", "Lactobacillus lactis", "Clostridium"]
+    },
+    {
+      "id": "ch15-cloze-054",
+      "topic": "Câu 7: : 5 điều kiện cần thiết cho sự sinh trưởng của vi sinh vật",
+      "lead": "pH môi trường",
+      "priority": 1,
+      "promptHtml": "<strong>pH môi trường:</strong> Đa số VSV sinh trưởng tốt ở <span class=\"cloze-blank\" data-idx=\"0\"></span> (trung tính, tối thích 7 như <span class=\"cloze-blank\" data-idx=\"1\"></span>); nhóm ưa acid chịu pH 3–4 (VK lactic như <span class=\"cloze-blank\" data-idx=\"2\"></span>); nhóm ưa kiềm sống ở pH 9–11 (<em>Vibrio cholerae</em> tối thích 8,5–9, <em>Bacillus firmus</em> tối thích 9); nấm men/nấm sợi có khoảng pH rộng hơn VK, tối thích <strong>5–6</strong>.",
+      "answers": ["pH 6–8", "E. coli", "Lactobacillus acidophilus"]
+    },
+    {
+      "id": "ch15-cloze-055",
+      "topic": "Câu 8: : Quy luật 4 pha phát triển của vi khuẩn & Ứng dụng chọn pha lên ",
+      "lead": "Ứng dụng chọn pha kết thúc trong công nghệ lên men",
+      "priority": 1,
+      "promptHtml": "<strong>Ứng dụng chọn pha kết thúc trong công nghệ lên men:</strong> Nếu mục tiêu <span class=\"cloze-blank\" data-idx=\"0\"></span> (men giống, sinh khối VSV) → kết thúc vào <span class=\"cloze-blank\" data-idx=\"1\"></span> khi TB đạt mật độ cao và khỏe nhất; nếu mục tiêu <strong>thu sản phẩm trao đổi chất thứ cấp</strong> (kháng sinh, vitamin...) → duy trì và kết thúc ở <span class=\"cloze-blank\" data-idx=\"2\"></span> (tránh kéo sâu sang pha suy vong gây tự phân, giảm chất lượng).",
+      "answers": [
+        "thu sinh khối TB",
+        "cuối pha lũy thừa (đầu pha dừng)",
+        "cuối pha dừng (pha ổn định)"
+      ]
+    },
+    {
+      "id": "ch15-cloze-056",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Ngoại độc tố",
+      "priority": 1,
+      "promptHtml": "<strong>Ngoại độc tố:</strong> Do VK sống tiết ra ngoài môi trường, có độc tính cực mạnh — chỉ cần <span class=\"cloze-blank\" data-idx=\"0\"></span> ngoại độc tố bạch hầu hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span> ngoại độc tố uốn ván đủ gây chết người (ý nghĩa trong phòng chống bệnh nhiễm độc và bào chế giải độc tố/vaccine).",
+      "answers": ["0,02 mg", "0,0006 mg"]
+    },
+    {
+      "id": "ch15-cloze-057",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Nội độc tố",
+      "priority": 1,
+      "promptHtml": "<strong>Nội độc tố:</strong> Là độc chất gắn trong thành TB của <span class=\"cloze-blank\" data-idx=\"0\"></span> và các VK đường ruột, bản chất là <span class=\"cloze-blank\" data-idx=\"1\"></span>, độc tính yếu hơn ngoại độc tố nhiều (cần khoảng <span class=\"cloze-blank\" data-idx=\"2\"></span> mới gây chết người).",
+      "answers": [
+        "trực khuẩn Gram (−)",
+        "phức hợp glucid–lipid–protein",
+        "400 mg"
+      ]
+    },
+    {
+      "id": "ch15-cloze-058",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Chất gây sốt (Pyrogen)",
+      "priority": 1,
+      "promptHtml": "<strong>Chất gây sốt (Pyrogen):</strong> Sản phẩm gây sốt có đặc tính <span class=\"cloze-blank\" data-idx=\"0\"></span>; phải loại bỏ bằng cách lọc qua <span class=\"cloze-blank\" data-idx=\"1\"></span> hoặc <span class=\"cloze-blank\" data-idx=\"2\"></span>. Trong Dược học, <strong>nước pha thuốc tiêm</strong> tuyệt đối không được chứa pyrogen.",
+      "answers": [
+        "không bị nhiệt độ phá hủy",
+        "phễu lọc thủy tinh G5",
+        "màng lọc amiăng"
+      ]
+    },
+    {
+      "id": "ch15-cloze-059",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Các Vitamin nhóm tan trong dầu & B₁, B₂",
+      "priority": 1,
+      "promptHtml": "<strong>Các Vitamin nhóm tan trong dầu &amp; B₁, B₂:</strong> VSV dùng sản xuất vitamin quy mô công nghiệp: <strong>Ergocalciferol (Vitamin D)</strong> từ nấm men <span class=\"cloze-blank\" data-idx=\"0\"></span>; <strong>Thiamin (Vitamin B₁)</strong> từ <span class=\"cloze-blank\" data-idx=\"1\"></span>; <strong>Riboflavin (Vitamin B₂)</strong> từ nấm sợi <span class=\"cloze-blank\" data-idx=\"2\"></span>.",
+      "answers": [
+        "Saccharomyces cerevisiae",
+        "Pseudomonas fluorescens",
+        "Ashbya gossypii"
+      ]
+    },
+    {
+      "id": "ch15-cloze-060",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Các Vitamin B₆ & B₁₂",
+      "priority": 1,
+      "promptHtml": "<strong>Các Vitamin B₆ &amp; B₁₂:</strong> <strong>Pyridoxin (Vitamin B₆)</strong> do <span class=\"cloze-blank\" data-idx=\"0\"></span> (<span class=\"cloze-blank\" data-idx=\"1\"></span>) sinh tổng hợp; <strong>Vitamin B₁₂</strong> do <span class=\"cloze-blank\" data-idx=\"2\"></span> sinh tổng hợp.",
+      "answers": [
+        "Aerobacter aerogenes",
+        "Klebsiella aerogenes",
+        "Pseudomonas denitrificans"
+      ]
+    },
+    {
+      "id": "ch15-cloze-061",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Kháng sinh — Bản chất & Giai đoạn sinh tổng hợp",
+      "priority": 1,
+      "promptHtml": "<strong>Kháng sinh — Bản chất &amp; Giai đoạn sinh tổng hợp:</strong> Là <span class=\"cloze-blank\" data-idx=\"0\"></span> do VSV (vi khuẩn, nấm, xạ khuẩn <span class=\"cloze-blank\" data-idx=\"1\"></span>) tạo ra, có tác dụng ức chế hoặc tiêu diệt chọn lọc VSV khác ở nồng độ thấp; được tổng hợp mạnh ở giai đoạn muộn (<span class=\"cloze-blank\" data-idx=\"2\"></span>, thậm chí đầu pha suy tàn).",
+      "answers": [
+        "sản phẩm trao đổi chất thứ cấp",
+        "Actinomycetes",
+        "pha lũy thừa muộn, pha ổn định"
+      ]
+    },
+    {
+      "id": "ch15-cloze-062",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Kháng sinh — Ứng dụng sản xuất thuốc",
+      "priority": 1,
+      "promptHtml": "<strong>Kháng sinh — Ứng dụng sản xuất thuốc:</strong> Là nguồn thuốc chủ lực điều trị các bệnh nhiễm khuẩn (VD: <span class=\"cloze-blank\" data-idx=\"0\"></span> sản xuất streptomycin; <span class=\"cloze-blank\" data-idx=\"1\"></span> spp. sản xuất tetracyclin, erythromycin; <span class=\"cloze-blank\" data-idx=\"2\"></span> spp. sản xuất peptide kháng khuẩn).",
+      "answers": ["Streptomyces griseus", "Streptomyces", "Bacillus"]
+    },
+    {
+      "id": "ch15-cloze-063",
+      "topic": "Câu 9: : Các sản phẩm trao đổi chất chính của vi sinh vật & Ứng dụng Dượ",
+      "lead": "Enzym và sản phẩm trao đổi chất y dược khác",
+      "priority": 1,
+      "promptHtml": "<strong>Enzym và sản phẩm trao đổi chất y dược khác:</strong> VSV tổng hợp nhiều enzym giá trị điều trị như <span class=\"cloze-blank\" data-idx=\"0\"></span> (tan huyết khối), <span class=\"cloze-blank\" data-idx=\"1\"></span> (điều trị bạch cầu lympho cấp), <span class=\"cloze-blank\" data-idx=\"2\"></span> (điều trị xơ nang), <strong>hyaluronidase</strong> (tăng khuếch tán thuốc), cùng các acid hữu cơ/acid amin từ quá trình lên men.",
+      "answers": ["streptokinase", "L-asparaginase", "DNase"]
+    },
+    {
+      "id": "ch15-cloze-064",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Khái niệm & Kháng thuốc tự nhiên",
+      "priority": 1,
+      "promptHtml": "<strong>Khái niệm &amp; Kháng thuốc tự nhiên:</strong> Kháng thuốc là hiện tượng VSV mất tính nhạy cảm ban đầu (tạm thời/vĩnh viễn) với KS. <span class=\"cloze-blank\" data-idx=\"0\"></span> là đặc tính vốn có của loài từ trước khi dùng KS (do tính thấm TB hoặc thiếu phân tử đích; VD: <span class=\"cloze-blank\" data-idx=\"1\"></span> kháng tetracyclin, trực khuẩn Gram (−) kháng penicillin G, <span class=\"cloze-blank\" data-idx=\"2\"></span> kháng β-lactam).",
+      "answers": ["Kháng tự nhiên", "Proteus", "Mycoplasma"]
+    },
+    {
+      "id": "ch15-cloze-065",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Kháng thuốc mới nhận & Đề kháng giả",
+      "priority": 1,
+      "promptHtml": "<strong>Kháng thuốc mới nhận &amp; Đề kháng giả:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> hình thành ở chủng vốn nhạy cảm qua chọn lọc tự nhiên dưới áp lực KS (gồm <span class=\"cloze-blank\" data-idx=\"1\"></span> và <span class=\"cloze-blank\" data-idx=\"2\"></span>). Phân biệt với <strong>đề kháng giả</strong> (không do di truyền: VK nằm trong ổ áp xe/hoại tử KS không thấm tới, VK ở trạng thái nghỉ, hoặc miễn dịch/đại thực bào người bệnh suy giảm).",
+      "answers": [
+        "Kháng mới nhận",
+        "đề kháng sinh học",
+        "đề kháng điều trị/lâm sàng"
+      ]
+    },
+    {
+      "id": "ch15-cloze-066",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Cơ chế di truyền — Đột biến NST (~10%)",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế di truyền — Đột biến NST (~10%):</strong> Dưới tác dụng của KS xảy ra tuyển chọn ngẫu nhiên các đột biến mới, ít ổn định và ít truyền ngang; xuất hiện theo 2 kiểu: <span class=\"cloze-blank\" data-idx=\"0\"></span> (đột ngột, mạnh mẽ) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (từ từ nhiều bước), thường gặp ở β-lactam, chloramphenicol, aminosid.",
+      "answers": ["kiểu streptomycin", "kiểu penicillin"]
+    },
+    {
+      "id": "ch15-cloze-067",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Cơ chế di truyền — Plasmid R (~90%) & Kháng chéo",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế di truyền — Plasmid R (~90%) &amp; Kháng chéo:</strong> Do <span class=\"cloze-blank\" data-idx=\"0\"></span> quy định <span class=\"cloze-blank\" data-idx=\"1\"></span>, lan truyền nhanh cùng/khác loài qua <strong>biến nạp, tải nạp, tiếp hợp</strong> (và transposon); gây <strong>kháng chéo</strong> giữa các KS cùng cấu trúc (VD: <span class=\"cloze-blank\" data-idx=\"2\"></span> kháng penicillin G sẽ kháng luôn ampicillin, cephalosporin).",
+      "answers": ["plasmid mang nhân tố R", "đa kháng thuốc", "Staphylococcus"]
+    },
+    {
+      "id": "ch15-cloze-068",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Cơ chế hóa sinh (1) — Thay đổi tính thấm & Bơm tống thuốc",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế hóa sinh (1) — Thay đổi tính thấm &amp; Bơm tống thuốc:</strong> Thay đổi enzym/kênh quyết định tính thấm làm KS không thấm qua thành/màng TB (VD: kháng β-lactam, tetracyclin; <code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> mất kênh porin <span class=\"cloze-blank\" data-idx=\"0\"></span> ở <span class=\"cloze-blank\" data-idx=\"1\"></span> gây kháng imipenem; đồng thời tăng cường <span class=\"cloze-blank\" data-idx=\"2\"></span> đẩy tetracyclin, fluoroquinolon ra ngoài).",
+      "answers": [
+        "OprD",
+        "Pseudomonas aeruginosa",
+        "bơm tống thuốc – efflux pump"
+      ]
+    },
+    {
+      "id": "ch15-cloze-069",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Cơ chế hóa sinh (2) — Vô hiệu hóa KS bằng enzym",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế hóa sinh (2) — Vô hiệu hóa KS bằng enzym:</strong> Vi khuẩn tiết enzym phá hủy/biến đổi cấu trúc thuốc: <span class=\"cloze-blank\" data-idx=\"0\"></span> phá vỡ vòng β-lactam; <strong>adenylase, phosphorylase, acetyltransferase</strong> làm mất hoạt tính nhóm <span class=\"cloze-blank\" data-idx=\"1\"></span> (kanamycin); <span class=\"cloze-blank\" data-idx=\"2\"></span> do plasmid mã hóa làm mất hoạt tính <strong>chloramphenicol</strong>.",
+      "answers": ["β-lactamase", "aminosid", "acetyltransferase"]
+    },
+    {
+      "id": "ch15-cloze-070",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Cơ chế hóa sinh (3) — Thay đổi phân tử đích & Chuyển hóa thay thế",
+      "priority": 1,
+      "promptHtml": "<strong>Cơ chế hóa sinh (3) — Thay đổi phân tử đích &amp; Chuyển hóa thay thế:</strong> Biến đổi vị trí gắn KS làm mất ái lực (VD: đổi protein ribosome gắn streptomycin; <code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> tạo <span class=\"cloze-blank\" data-idx=\"0\"></span> ở MRSA) hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span> (<code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> hấp thu trực tiếp acid folic ngoại bào kháng sulfonamid).",
+      "answers": ["PBP2a", "hoạt hóa con đường trao đổi chất thay thế"]
+    },
+    {
+      "id": "ch15-cloze-071",
+      "topic": "Câu 10: : Tính kháng kháng sinh & Nguyên tắc sử dụng kháng sinh",
+      "lead": "Nguyên tắc sử dụng kháng sinh hợp lý",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên tắc sử dụng kháng sinh hợp lý:</strong> Phân lập VK gây bệnh và làm <span class=\"cloze-blank\" data-idx=\"0\"></span> (phương pháp khoanh giấy lọc khuếch tán, pha loãng...) → chọn KS có hoạt tính mạnh (<strong>S</strong>, <strong>I</strong>) → xác định đúng liều dùng, đường dùng → phối hợp hợp lý khi cần (corticoid, enzym...) để tăng hiệu quả, giảm tác dụng phụ (<code><span class=\"tag-ref\">[THAM KHẢO / BỔ SUNG]</span></code> tuân thủ quy tắc <span class=\"cloze-blank\" data-idx=\"1\"></span>: đúng thuốc, đủ liều, đủ thời gian, đúng cách).",
+      "answers": ["kháng sinh đồ", "4 chữ Đ"]
+    },
+    {
+      "id": "ch15-cloze-072",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Biến nạp — Khái niệm & Điều kiện tự nhiên",
+      "priority": 1,
+      "promptHtml": "<strong>Biến nạp — Khái niệm &amp; Điều kiện tự nhiên:</strong> Quá trình VK tiếp nhận <span class=\"cloze-blank\" data-idx=\"0\"></span> từ môi trường (không cần tiếp xúc TB, không cần virus), rồi tái tổ hợp vào NST nhờ <span class=\"cloze-blank\" data-idx=\"1\"></span> hoặc tồn tại dạng plasmid (phát hiện bởi Griffith 1928 trên <span class=\"cloze-blank\" data-idx=\"2\"></span> và Avery–MacLeod–McCarty 1944). Biến nạp tự nhiên đòi hỏi có DNA tự do và TB nhận ở <strong>trạng thái khả biến</strong>.",
+      "answers": ["DNA tự do", "protein RecA", "Streptococcus pneumoniae"]
+    },
+    {
+      "id": "ch15-cloze-073",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Biến nạp nhân tạo",
+      "priority": 1,
+      "promptHtml": "<strong>Biến nạp nhân tạo:</strong> Con người chủ động làm VK khả biến trong phòng thí nghiệm bằng <span class=\"cloze-blank\" data-idx=\"0\"></span> (ion Ca²⁺ trung hòa điện tích âm DNA/màng) hoặc <span class=\"cloze-blank\" data-idx=\"1\"></span> tạo lỗ màng tạm thời để đưa plasmid tái tổ hợp vào TB (VD: <span class=\"cloze-blank\" data-idx=\"2\"></span> mang gen insulin).",
+      "answers": [
+        "CaCl₂ + sốc nhiệt 42°C (30–90 giây)",
+        "xung điện (electroporation)",
+        "E. coli"
+      ]
+    },
+    {
+      "id": "ch15-cloze-074",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Tải nạp — Khái niệm & Tải nạp chung",
+      "priority": 1,
+      "promptHtml": "<strong>Tải nạp — Khái niệm &amp; Tải nạp chung:</strong> Quá trình chuyển DNA từ VK cho sang VK nhận qua trung gian <span class=\"cloze-blank\" data-idx=\"0\"></span> (không cần tiếp xúc trực tiếp giữa 2 VK; phát hiện bởi Zinder &amp; Lederberg 1952 với phage P22). <strong>Tải nạp chung</strong> xảy ra ở <strong>chu trình tan</strong>: đóng gói nhầm ngẫu nhiên bất kỳ mảnh DNA VK nào vào đầu phage (VD: phage P1 ở <span class=\"cloze-blank\" data-idx=\"1\"></span>, P22 ở <span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["thực khuẩn thể (phage)", "E. coli", "Salmonella"]
+    },
+    {
+      "id": "ch15-cloze-075",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Tải nạp đặc hiệu",
+      "priority": 1,
+      "promptHtml": "<strong>Tải nạp đặc hiệu:</strong> Xảy ra ở <span class=\"cloze-blank\" data-idx=\"0\"></span> của <span class=\"cloze-blank\" data-idx=\"1\"></span> (VD: <strong>phage λ</strong> ở <span class=\"cloze-blank\" data-idx=\"2\"></span>): DNA phage tích hợp vào NST tạo prophage; khi tách ra bị cắt không chính xác nên chỉ mang theo các gen nằm sát vị trí tích hợp (như gen <strong><code>gal</code></strong> hoặc <strong><code>bio</code></strong>) truyền sang TB nhận với hiệu quả cao.",
+      "answers": ["chu trình tiềm tan", "phage ôn hòa", "E. coli"]
+    },
+    {
+      "id": "ch15-cloze-076",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Tiếp hợp — Khái niệm & Thành phần tham gia",
+      "priority": 1,
+      "promptHtml": "<strong>Tiếp hợp — Khái niệm &amp; Thành phần tham gia:</strong> Cơ chế <strong>duy nhất đòi hỏi tiếp xúc trực tiếp tế bào – tế bào</strong> nhờ <span class=\"cloze-blank\" data-idx=\"0\"></span> (chứng minh qua thí nghiệm Lederberg–Tatum 1946 và ống chữ U màng lọc 0,22 µm của Davis 1950). Gồm 4 thành phần: <span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <strong>plasmid F</strong> (mang gen <code>tra</code>, điểm khởi đầu <code>oriT</code>) và <strong>pili giới tính</strong> tạo cầu tiếp hợp.",
+      "answers": ["pili giới tính", "TB cho ( F⁺ )", "TB nhận ( F⁻ )"]
+    },
+    {
+      "id": "ch15-cloze-077",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "3 kiểu tiếp hợp kinh điển",
+      "priority": 1,
+      "promptHtml": "<strong>3 kiểu tiếp hợp kinh điển:</strong> (a) <span class=\"cloze-blank\" data-idx=\"0\"></span> (sao chép vòng lăn, chỉ truyền plasmid F, tái tổ hợp NST thấp); (b) <span class=\"cloze-blank\" data-idx=\"1\"></span> (yếu tố F tích hợp trong NST, truyền nhiều gen NST nên tần suất tái tổ hợp rất cao nhưng ít khi truyền hết F); (c) <span class=\"cloze-blank\" data-idx=\"2\"></span> (F tách sai mang theo gen NST, tạo trạng thái **lưỡng bội một phần – *merozygote***).",
+      "answers": ["F⁺ × F⁻ → F⁺ + F⁺", "Hfr × F⁻ → F⁻", "F' × F⁻ → F'"]
+    },
+    {
+      "id": "ch15-cloze-078",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Bảng/Ý đối chiếu cốt lõi giữa 3 cơ chế",
+      "priority": 1,
+      "promptHtml": "<strong>Bảng/Ý đối chiếu cốt lõi giữa 3 cơ chế:</strong> Phân biệt rõ theo 3 trục: <span class=\"cloze-blank\" data-idx=\"0\"></span> (Biến nạp: DNA tự do; Tải nạp: DNA trong hạt phage; Tiếp hợp: từ TB cho), <span class=\"cloze-blank\" data-idx=\"1\"></span> (Không / Phage / Pili giới tính) và <span class=\"cloze-blank\" data-idx=\"2\"></span> (Không / Không / Bắt buộc có).",
+      "answers": ["Nguồn DNA", "Trung gian", "Tiếp xúc 2 TB"]
+    },
+    {
+      "id": "ch15-cloze-079",
+      "topic": "Câu 11: : So sánh 3 cơ chế truyền vật liệu di truyền ngang ở vi khuẩn & Ý",
+      "lead": "Ý nghĩa sinh học & Y học",
+      "priority": 1,
+      "promptHtml": "<strong>Ý nghĩa sinh học &amp; Y học:</strong> Tăng đa dạng di truyền, thích nghi và tiến hóa VK. Trong y học: <strong>biến nạp</strong> là nền tảng công nghệ DNA tái tổ hợp sản xuất thuốc; <strong>tải nạp</strong> lan truyền <strong>gen độc lực trên prophage</strong> (độc tố bạch hầu ở <span class=\"cloze-blank\" data-idx=\"0\"></span>, tả CTX ở <span class=\"cloze-blank\" data-idx=\"1\"></span>, Shiga Stx ở <span class=\"cloze-blank\" data-idx=\"2\"></span> O157:H7); <strong>tiếp hợp</strong> là con đường chính lan truyền <strong>plasmid R đa kháng kháng sinh</strong> giữa VK cùng và khác loài.",
+      "answers": ["C. diphtheriae", "V. cholerae", "E. coli"]
+    },
+    {
+      "id": "ch15-cloze-080",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Khái niệm & Đặc điểm chung của đột biến",
+      "priority": 2,
+      "promptHtml": "<strong>Khái niệm &amp; Đặc điểm chung của đột biến:</strong> Đột biến là sự thay đổi đột ngột (ngẫu nhiên hoặc có chủ đích) trong cấu trúc DNA (trên gen, NST hoặc plasmid), có khả năng di truyền; tần số tự nhiên thấp (<span class=\"cloze-blank\" data-idx=\"0\"></span>/gen/lần phân bào), đa số có hại hoặc trung tính. Ở VK phổ biến nhất là <span class=\"cloze-blank\" data-idx=\"1\"></span> (thay thế nucleotide gây đồng nghĩa/sai nghĩa/vô nghĩa; mất hoặc thêm nucleotide gây <span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["10⁻⁶–10⁻⁹", "đột biến gen", "dịch khung đọc"]
+    },
+    {
+      "id": "ch15-cloze-081",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Đột biến tự nhiên & Các nguyên nhân nội tại",
+      "priority": 2,
+      "promptHtml": "<strong>Đột biến tự nhiên &amp; Các nguyên nhân nội tại:</strong> Xảy ra không chủ đích trong quá trình sống bình thường do 5 nguyên nhân nội tại: (1) sai sót của DNA polymerase khi nhân đôi DNA (phổ biến nhất); (2) biến đổi hóa học tự nhiên của base (khử amin, mất purin/AP site); (3) chuyển dạng hỗ biến (tautomer); (4) tổn thương do gốc oxy hóa tự do ROS (O₂⁻, H₂O₂, •OH tạo 8-oxoG); (5) hoạt động của gen nhảy (<span class=\"cloze-blank\" data-idx=\"0\"></span>).",
+      "answers": ["transposon"]
+    },
+    {
+      "id": "ch15-cloze-082",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Đột biến nhân tạo & Đặc điểm",
+      "priority": 2,
+      "promptHtml": "<strong>Đột biến nhân tạo &amp; Đặc điểm:</strong> Do con người chủ động tạo ra bằng tác nhân vật lý, hóa học, sinh học nhằm tăng năng suất và tạo chủng có đặc tính mong muốn; <span class=\"cloze-blank\" data-idx=\"0\"></span> đột biến tự nhiên nhưng phần lớn có hại nên <strong>bắt buộc phải nuôi hồi phục, sàng lọc chọn lọc và kiểm tra tính ổn định di truyền</strong>.",
+      "answers": ["tần số cao hơn nhiều"]
+    },
+    {
+      "id": "ch15-cloze-083",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Tác nhân vật lý & sinh học gây đột biến",
+      "priority": 2,
+      "promptHtml": "<strong>Tác nhân vật lý &amp; sinh học gây đột biến:</strong> <strong>Vật lý:</strong> tia <span class=\"cloze-blank\" data-idx=\"0\"></span> tạo <span class=\"cloze-blank\" data-idx=\"1\"></span> cản trở sao chép DNA; tia X, tia gamma, chùm electron gây đứt gãy DNA. <strong>Sinh học:</strong> virus, thực khuẩn thể, plasmid và <span class=\"cloze-blank\" data-idx=\"2\"></span> chèn vào gen làm bất hoạt hoặc đổi mức biểu hiện gen.",
+      "answers": ["UV", "dimer thymine (T=T)", "transposon (gen nhảy)"]
+    },
+    {
+      "id": "ch15-cloze-084",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Tác nhân hóa học gây đột biến",
+      "priority": 2,
+      "promptHtml": "<strong>Tác nhân hóa học gây đột biến:</strong> <strong>Chất alkyl hóa</strong> (<em>EMS</em>, <em>NTG</em>): EMS gắn nhóm ethyl vào G làm bắt cặp sai với T → đột biến <code>G:C → A:T</code>; <strong>Hydroxylamine</strong> biến đổi C; <strong>Chất chèn base</strong> (<span class=\"cloze-blank\" data-idx=\"0\"></span>, <em>Proflavin</em>) gây thêm/mất base dẫn đến <strong>dịch khung đọc</strong>; <strong>Base tương tự</strong> (<span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>) thay thế base tự nhiên rồi bắt cặp sai gây <code>T:A → C:G</code>.",
+      "answers": ["Acridine orange", "5-Bromouracil", "2-Aminopurine"]
+    },
+    {
+      "id": "ch15-cloze-085",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Ứng dụng 1 — Sản xuất kháng sinh",
+      "priority": 2,
+      "promptHtml": "<strong>Ứng dụng 1 — Sản xuất kháng sinh:</strong> Dùng đột biến tự nhiên/nhân tạo kết hợp tái tổ hợp di truyền → sàng lọc chủng tạo nhiều KS, sinh trưởng ổn định, chịu nồng độ sản phẩm cao → lên men công nghiệp (<span class=\"cloze-blank\" data-idx=\"0\"></span> → streptomycin; <span class=\"cloze-blank\" data-idx=\"1\"></span> spp. → tetracyclin, erythromycin; <span class=\"cloze-blank\" data-idx=\"2\"></span> spp. → peptide kháng khuẩn).",
+      "answers": ["Streptomyces griseus", "Streptomyces", "Bacillus"]
+    },
+    {
+      "id": "ch15-cloze-086",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Ứng dụng 2 — Sản xuất protein, dược phẩm & vaccine tái tổ hợp",
+      "priority": 2,
+      "promptHtml": "<strong>Ứng dụng 2 — Sản xuất protein, dược phẩm &amp; vaccine tái tổ hợp:</strong> Đưa gen mục tiêu vào plasmid → biến nạp nhân tạo vào VK/nấm men → chọn lọc, biểu hiện và tinh sạch: sản xuất <span class=\"cloze-blank\" data-idx=\"0\"></span> (đái tháo đường), <strong>hGH</strong> (thiếu hormone tăng trưởng), <strong>interferon</strong> (viêm gan virus, ung thư) trên <span class=\"cloze-blank\" data-idx=\"1\"></span>; sản xuất <strong>kháng nguyên vaccine tái tổ hợp</strong> (VD: nấm men mang gen <span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["insulin người", "E. coli", "HBsAg"]
+    },
+    {
+      "id": "ch15-cloze-087",
+      "topic": "Câu 12: : Đột biến ở vi sinh vật & Ứng dụng di truyền VSV trong Dược học",
+      "lead": "Ứng dụng 3 — Enzym y học & Công nghệ điều trị hiện đại",
+      "priority": 2,
+      "promptHtml": "<strong>Ứng dụng 3 — Enzym y học &amp; Công nghệ điều trị hiện đại:</strong> Sản xuất enzym y dược (<strong>streptokinase</strong> tan huyết khối, <strong>L-asparaginase</strong> trị bạch cầu lympho cấp, <strong>DNase</strong> trị xơ nang, <strong>hyaluronidase</strong> tăng khuếch tán thuốc); giám sát gen kháng thuốc (<code>bla</code>, <code>mecA</code>, <code>vanA</code>, <code>mcr-1</code>); **liệu pháp thực khuẩn thể (<span class=\"cloze-blank\" data-idx=\"0\"></span>)** trị VK đa kháng (<span class=\"cloze-blank\" data-idx=\"1\"></span>, <span class=\"cloze-blank\" data-idx=\"2\"></span>, <em>A. baumannii</em>); <strong>chỉnh sửa gen (CRISPR-Cas)</strong> và <strong>liệu pháp gen</strong>.",
+      "answers": ["Phage therapy", "P. aeruginosa", "K. pneumoniae"]
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "title": "1.1. Đại cương VSV, phân loại & 3 dạng hình thái chính — ƯU TIÊN 3 (ĐỌC LƯỚT)",
+      "headers": [
+        "Dạng hình thái",
+        "Đặc điểm hình dạng &amp; kích thước",
+        "Kiểu sắp xếp / Phân nhóm",
+        "Ví dụ chuẩn slide 2026"
+      ],
+      "rows": [
+        [
+          "<strong>1. Cầu khuẩn</strong> (<em>Coccus / Cocci</em>)",
+          "Hình cầu, bầu dục hoặc lõm một cạnh (hạt cà phê). Đường kính <strong>0,2–2 µm</strong>.",
+          "Đơn (<em>Micrococcus</em>); Song cầu (<em>Diplococcus</em>); Liên cầu (<em>Streptococcus</em>); Tứ cầu (<em>Tetracocci</em>); Bát cầu (<em>Sarcina</em>); Tụ cầu (<em>Staphylococcus</em>).",
+          "<em>Staphylococcus aureus</em> (tụ cầu vàng, Gram +), <em>Streptococcus pneumoniae</em> (phế cầu), <em>Streptococcus faecalis</em>, <em>Neisseria meningitidis</em>, <em>Neisseria gonorrhoeae</em> (song cầu hạt cà phê, Gram −)."
+        ],
+        [
+          "<strong>2. Trực khuẩn</strong> (<em>Bacillus / Rod</em>)",
+          "Hình que, thẳng hoặc hơi cong. Kích thước <strong>2–10 µm</strong> (que nhỏ 2–4 µm; que dài 5–10 µm).",
+          "Que đơn, chuỗi (<em>Streptobacillus</em>). Phân theo sinh nha bào &amp; oxy:<br>• Gram (−) không nha bào<br>• Hiếu khí sinh nha bào<br>• Kỵ khí sinh nha bào<br>• Kỵ khí tùy tiện<br>• Kỵ khí không nha bào",
+          "• <em>Escherichia coli</em>, <em>Salmonella typhi</em>, <em>Shigella flexneri</em><br>• <em>Bacillus subtilis</em>, <em>Bacillus anthracis</em><br>• <em>Clostridium tetani</em>, <em>Clostridium botulinum</em><br>• <em>Klebsiella pneumoniae</em><br>• <em>Lactobacillus acidophilus</em>, <em>Propionibacterium shermanii</em> <em>(slide ghi shermani)</em>"
+        ],
+        [
+          "<strong>3. Xoắn khuẩn</strong>",
+          "Cong dấu phẩy hoặc nhiều vòng xoắn lò xo. Kích thước Spirochaetes khoảng <strong>0,2–15 µm</strong>.",
+          "3 nhóm chính:<br>• <strong>Vibrio (phẩy khuẩn):</strong> hình dấu phẩy.<br>• <strong>Spirilla (xoắn thưa):</strong> nếp xoắn thưa.<br>• <strong>Spirochaetes (xoắn khít):</strong> xoắn lò xo mảnh.",
+          "• <em>Vibrio cholerae</em> (tả).<br>• <em>Spirillum rubrum</em>, <em>Spirillum serpens</em>, <em>Spirillum minus</em> (sốt chuột cắn sodoku), <em>Helicobacter pylori</em>.<br>• <em>Treponema pallidum</em> (6–14 nút xoắn, 10–18 µm, giang mai); <em>Leptospira interrogans</em> (12–18 vòng sơ cấp, xoắn thứ cấp hình C/S); <em>Borrelia recurrentis</em>, <em>B. persica</em> (3–10 vòng lớn)."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-2",
+      "title": "D. Bảng so sánh thành tế bào vi khuẩn Gram (+) và Gram (−)",
+      "headers": ["Tiêu chí so sánh", "Vi khuẩn Gram (+)", "Vi khuẩn Gram (−)"],
+      "rows": [
+        [
+          "<strong>Số lớp cấu trúc</strong>",
+          "<strong>1 lớp</strong> (dày, đồng nhất)",
+          "<strong>2 lớp</strong> (lớp PG mỏng + màng ngoài)"
+        ],
+        [
+          "<strong>Lớp Peptidoglycan</strong>",
+          "<strong>Dày ~25 nm</strong>, chiếm <strong>30–90%</strong>",
+          "<strong>Rất mỏng</strong>, chiếm <strong>5–20%</strong>"
+        ],
+        [
+          "<strong>Acid teichoic / lipoteichoic</strong>",
+          "<strong>Cao</strong> (đặc trưng)",
+          "<strong>Không có (0)</strong>"
+        ],
+        [
+          "<strong>Lipoid (Lipid)</strong>",
+          "<strong>Không có</strong>",
+          "<strong>Có nhiều (~20%)</strong>"
+        ],
+        [
+          "<strong>Protein (porin, protein gắn)</strong>",
+          "<strong>Không hoặc rất ít</strong>",
+          "<strong>Cao</strong>"
+        ],
+        [
+          "<strong>Lipopolysaccharid (LPS)</strong>",
+          "<strong>Không có (0)</strong>",
+          "<strong>Cao</strong> (chứa nội độc tố Lipid A, lõi, KN O)"
+        ],
+        [
+          "<strong>Khoang chu chất (Periplasma)</strong>",
+          "Hẹp/không điển hình",
+          "<strong>Rõ rệt</strong>, chứa độc tố &amp; enzyme hủy kháng sinh"
+        ],
+        [
+          "<strong>Màu nhuộm Gram</strong>",
+          "<strong>Tím đậm</strong>",
+          "<strong>Đỏ / hồng</strong>"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-3",
+      "title": "D. Các bộ phận phụ của vi khuẩn",
+      "headers": [
+        "Bộ phận phụ",
+        "Cấu tạo &amp; Đặc điểm",
+        "Chức năng / Vai trò Y–Dược",
+        "Ví dụ chuẩn slide"
+      ],
+      "rows": [
+        [
+          "<strong>Vỏ (Capsule) &amp; Glycocalyx</strong>",
+          "Bản chất <strong>polysaccharid, polypeptid hoặc protein</strong> bao ngoài thành TB. Glycocalyx có cấu trúc tương tự vỏ (tạo lớp nhớt).",
+          "• Bảo vệ chống mất nước, mất chất dinh dưỡng.<br>• <strong>Chống lại sự thực bào</strong> → VK có vỏ thường là <strong>VK độc</strong>.<br>• Kho dự trữ ngoại bào; <strong>tăng bám dính</strong> (Glycocalyx gắn VK vào bề mặt TB chủ).",
+          "Vỏ: <em>Streptococcus pneumoniae</em>.<br>Glycocalyx: <em>Streptococcus mutans</em>."
+        ],
+        [
+          "<strong>Tiên mao (Roi – Flagella)</strong>",
+          "Sợi protein dài uốn cong/xoắn từ acid amin dạng D (đường kính <strong>13,5–17 nm</strong>, dài <strong>10–20 µm</strong>). Gồm 3 phần: <strong>Sợi</strong> (ống rỗng), <strong>Móc</strong>, <strong>Gốc</strong> (gắn vào vách &amp; màng TBC).<br>4 vị trí: đơn, chùm, lưỡng cực, chu mao.",
+          "• Giúp <strong>chuyển động (di động)</strong>.<br>• Có tính kháng nguyên (<strong>Kháng nguyên H</strong>).<br>• Hỗ trợ phân loại (thường gặp ở trực khuẩn, xoắn khuẩn; ít gặp ở cầu khuẩn).",
+          "Đơn: <em>Vibrio cholerae</em>.<br>Chùm: <em>Bacillus brevis</em>.<br>Chu mao: <em>Bacillus cereus</em>; gặp ở <em>Spirillum</em>, <em>E. coli</em>, <em>Salmonella</em>."
+        ],
+        [
+          "<strong>Khuẩn mao (Lông / Pili / Fimbria)</strong>",
+          "Sợi bản chất <strong>protein, rỗng</strong>, rất nhỏ và ngắn, đơn giản hơn tiên mao; <strong>không</strong> dùng để di động.",
+          "Gồm 2 loại:<br>• <strong>Khuẩn mao chung (thường):</strong> chứa <em>lectin</em> giúp <strong>bám dính chuyên biệt</strong> vào màng nhầy đường hô hấp, tiêu hóa, tiết niệu.<br>• <strong>Khuẩn mao giới tính (Pili phái):</strong> cầu nối tiếp hợp truyền thông tin di truyền (plasmid F) giữa 2 TB VK.",
+          "Thường gặp ở VK Gram (−) gây bệnh đường tiết niệu, tiêu hóa, hô hấp (và VK có yếu tố phái F⁺)."
+        ],
+        [
+          "<strong>Nội bào tử (Nha bào – Endospore)</strong>",
+          "Dạng <strong>tiềm sinh</strong> (duy trì loài) khi gặp điều kiện bất lợi hoặc tích lũy chất TĐC độc hại. Chỉ có ở một số VK Gram (+).<br>Vị trí: giữa, đầu cuối, cận đầu, bào tử nang phồng.<br>Cấu tạo nhiều lớp vỏ: áo bào tử, vỏ bào tử (chứa cystein), màng trong → lõi (thành, màng, bào tử chất, vùng nhân).<br>Thành phần đặc biệt: <strong>&gt;15% KL khô là phức hợp acid dipicolinic – Ca²⁺ (DPA–Ca)</strong>; không có acid teichoic; nước dạng liên kết; nhiều Ca, Mg, ít K, P; RNA gấp 2–7 lần DNA; enzyme bất hoạt.",
+          "• Kháng cực mạnh với <strong>nhiệt độ cao, khô hạn, hóa chất, bức xạ, áp suất thẩm thấu</strong>.<br>• <strong>Diệt nha bào</strong> cần tiệt trùng nghiêm ngặt: <strong>nhiệt ẩm 120 °C / 20 phút</strong> hoặc <strong>nhiệt khô 165 °C / 2 giờ</strong>.",
+          "4 chi điển hình: <em>Bacillus</em> (<em>B. anthracis</em>, <em>B. megaterium</em>), <em>Clostridium</em> (<em>C. tetani</em>, <em>C. botulinum</em>), <em>Sporosarcina</em>, <em>Desulfotomaculum</em>."
+        ]
+      ]
+    },
+    {
+      "id": "tbl-4",
+      "title": "Bảng tổng hợp các nhóm kháng sinh điển hình từ xạ khuẩn (Slide 105–106)",
+      "headers": [
+        "Nhóm kháng sinh",
+        "Kháng sinh",
+        "Loài xạ khuẩn sản xuất",
+        "Phổ tác dụng / Ứng dụng chính"
+      ],
+      "rows": [
+        [
+          "<strong>Aminoglycosides</strong>",
+          "Streptomycin",
+          "<em>Streptomyces griseus</em>",
+          "Hầu hết các chủng Gram (−)"
+        ],
+        [
+          "",
+          "Spectinomycin",
+          "<em>Streptomyces</em> spp.",
+          "<em>Mycobacterium tuberculosis</em>, <em>Neisseria gonorrhoeae</em>"
+        ],
+        [
+          "",
+          "Neomycin",
+          "<em>Streptomyces fradiae</em>",
+          "Phổ rộng; thường dùng tại chỗ do độc tính"
+        ],
+        [
+          "<strong>Tetracyclines</strong>",
+          "Tetracycline",
+          "<em>Streptomyces aureofaciens</em>",
+          "Phổ rộng: Gram (+), Gram (−), <em>Rickettsia</em>, <em>Chlamydia</em>, <em>Mycoplasma</em>"
+        ],
+        [
+          "",
+          "Chlortetracycline",
+          "<em>Streptomyces aureofaciens</em>",
+          "Kìm khuẩn phổ rộng (ức chế tổng hợp protein VK)"
+        ],
+        [
+          "<strong>Macrolides</strong>",
+          "Erythromycin",
+          "<em>Saccharopolyspora erythraea</em>",
+          "Hầu hết Gram (+) (thay thế penicillin), <em>Legionella</em> spp."
+        ],
+        [
+          "",
+          "Clindamycin*",
+          "<em>Streptomyces lincolnensis</em>",
+          "VK kỵ khí bắt buộc, đặc biệt <em>Bacteroides fragilis</em> (nhiễm khuẩn phúc mạc kỵ khí)"
+        ],
+        [
+          "<strong>Polyenes</strong>",
+          "Nystatin",
+          "<em>Streptomyces noursei</em>",
+          "Kháng nấm, đặc biệt nấm <em>Candida</em>"
+        ],
+        ["", "Amphotericin B", "<em>Streptomyces nodosus</em>", "Kháng nấm"],
+        [
+          "<strong>Phenicol</strong>",
+          "Chloramphenicol",
+          "<em>Streptomyces venezuelae</em>",
+          "Phổ rộng; lựa chọn hàng đầu điều trị sốt thương hàn"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-5",
+      "title": "(1) Nguồn Carbon (C)",
+      "headers": [
+        "Kiểu dinh dưỡng",
+        "Nguồn năng lượng",
+        "Nguồn Carbon",
+        "Phân nhóm / Ví dụ chuẩn slide"
+      ],
+      "rows": [
+        [
+          "<strong>Quang tự dưỡng</strong>",
+          "Ánh sáng",
+          "CO₂ (vô cơ)",
+          "Vi khuẩn lam, tảo"
+        ],
+        [
+          "<strong>Hóa tự dưỡng</strong>",
+          "Phản ứng hóa học (chất vô cơ)",
+          "CO₂ (vô cơ)",
+          "<em>Nitrosomonas</em>, <em>Nitrobacter</em>"
+        ],
+        [
+          "<strong>Quang dị dưỡng</strong>",
+          "Ánh sáng",
+          "Hợp chất hữu cơ",
+          "Vi khuẩn màu tím không lưu huỳnh"
+        ],
+        [
+          "<strong>Hóa dị dưỡng</strong>",
+          "Hợp chất hữu cơ",
+          "Hợp chất hữu cơ",
+          "<em>E. coli</em>, <em>Salmonella</em>... (gồm VSV <strong>hoại sinh</strong> sử dụng chất hữu cơ chết và VSV <strong>ký sinh</strong> sống nhờ vật chủ)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-6",
+      "title": "A. 3 cơ chế vận chuyển chất dinh dưỡng qua màng tế bào VSV",
+      "headers": [
+        "Cơ chế",
+        "Đặc điểm chính",
+        "Cần protein mang?",
+        "Tiêu tốn NL?",
+        "Chiều gradient",
+        "Ví dụ chất vận chuyển"
+      ],
+      "rows": [
+        [
+          "<strong>1a. Khuếch tán đơn giản</strong> <em>(thụ động)</em>",
+          "Đi trực tiếp qua lớp phospholipid kép; nhanh, không chọn lọc; cho chất nhỏ, không phân cực/tan trong lipid.",
+          "Không",
+          "Không",
+          "Cao → thấp",
+          "O₂, CO₂, NH₃, ethanol, một số acid béo"
+        ],
+        [
+          "<strong>1b. Khuếch tán có hỗ trợ</strong> <em>(thụ động)</em>",
+          "Nhờ protein kênh (<em>channel</em>) hoặc protein mang (<em>carrier</em>); cho chất phân cực, tan trong nước hoặc ion.",
+          "Có",
+          "Không",
+          "Cao → thấp",
+          "Glycerol, ion Na⁺, K⁺ qua kênh ion, một số đường"
+        ],
+        [
+          "<strong>2. Vận chuyển chủ động</strong> <em>(Active transport)</em>",
+          "Bơm chất ngược chiều nồng độ (VD: hệ thống <em>ABC transporter</em>).",
+          "Có",
+          "<strong>Có</strong> (ATP hoặc động lực proton <strong>PMF</strong>)",
+          "<strong>Thấp → cao</strong> (ngược)",
+          "Acid amin, phosphate, Fe³⁺, đường"
+        ],
+        [
+          "<strong>3. Chuyển vị nhóm</strong> <em>(Group Translocation — Hệ <strong>PTS</strong>)</em>",
+          "<strong>Đặc trưng ở VK (nhất là Gram −):</strong> vừa vận chuyển vừa biến đổi hóa học (phosphoryl hóa) cơ chất bằng năng lượng cao năng từ <strong>PEP</strong> qua chuỗi <strong>EI → HPr → EIIA → EIIB</strong> → biến glucose thành <strong>glucose-6-phosphate</strong> ngay khi vào TB. <em>Ý nghĩa: tiết kiệm ATP, giữ glucose trong TB, tăng hiệu quả hấp thu.</em>",
+          "Có (hệ enzyme PTS)",
+          "<strong>Có</strong> (từ PEP)",
+          "Tích lũy dạng biến đổi",
+          "Glucose, Mannitol"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-7",
+      "title": "B. Trao đổi chất (Dị hóa – Đồng hóa), ATP & Các cơ chế tạo ATP",
+      "headers": [
+        "Phương thức tạo ATP",
+        "Bản chất &amp; Phản ứng điển hình",
+        "Nơi xảy ra (VK)",
+        "Cần màng / ETC?",
+        "Cần O₂?",
+        "Năng suất ATP"
+      ],
+      "rows": [
+        [
+          "<strong>1. Phosphoryl hóa mức cơ chất</strong>",
+          "Chuyển trực tiếp nhóm phosphat từ chất trung gian giàu NL sang ADP (không dùng ATP synthase).<br>• Đường phân: <code>1,3-BPG + ADP → 3-PGA + ATP</code>; <code>PEP + ADP → Pyruvate + ATP</code><br>• Chu trình Krebs: <code>Succinyl-CoA + GDP → Succinate + GTP (→ ATP)</code>",
+          "<strong>Bào tương</strong> (tế bào chất)",
+          "Không",
+          "Không",
+          "<strong>Thấp</strong>"
+        ],
+        [
+          "<strong>2. Phosphoryl hóa oxy hóa</strong>",
+          "NADH/H⁺, FADH₂ truyền e⁻ qua chuỗi truyền electron (ETC) → bơm H⁺ tạo động lực proton (PMF) → <strong>ATP synthase (F₀F₁)</strong> tổng hợp ATP (thuyết hóa thẩm Peter Mitchell). Xảy ra ở hô hấp hiếu khí &amp; hô hấp kỵ khí.",
+          "<strong>Màng sinh chất</strong>",
+          "<strong>Có</strong>",
+          "Có (hiếu khí) / Không (kỵ khí)",
+          "<strong>Cao</strong>"
+        ],
+        [
+          "<strong>3. Quang phosphoryl hóa</strong>",
+          "<code><span class=\"tag-supplement\">[BỔ SUNG: Bài 2 Slide 36 chỉ liệt kê 2 cơ chế trên; quang phosphoryl hóa được nhắc tại Bài 1 Slide 70 tại màng TBC VSV quang dưỡng — dùng năng lượng ánh sáng tạo gradient H⁺ tổng hợp ATP.]</span></code>",
+          "Màng sinh chất / màng quang hợp",
+          "Có",
+          "Không bắt buộc",
+          "Trung bình–Cao"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-8",
+      "title": "A. 3 con đường phân giải Glucose ở VSV dị dưỡng (đều xảy ra tại tế bào chất)",
+      "headers": [
+        "Tiêu chí",
+        "Con đường EMP",
+        "Con đường PPP (HMP)",
+        "Con đường ED (KDPG)"
+      ],
+      "rows": [
+        [
+          "<strong>ATP thu được / 1 Glucose</strong>",
+          "<strong>2 ATP</strong>",
+          "<strong>0 ATP</strong>",
+          "<strong>1 ATP</strong>"
+        ],
+        [
+          "<strong>Sản phẩm khử</strong>",
+          "<strong>2 NADH/H⁺</strong>",
+          "<strong>2 NADPH/H⁺</strong>",
+          "<strong>1 NADH/H⁺ + 1 NADPH/H⁺</strong>"
+        ],
+        [
+          "<strong>Sản phẩm khác</strong>",
+          "2 Pyruvate",
+          "Ribose-5-P, CO₂ (và G3P, F6P)",
+          "2 Pyruvate"
+        ],
+        [
+          "<strong>Mục tiêu chính</strong>",
+          "<strong>Năng lượng</strong>",
+          "<strong>Tổng hợp sinh học</strong>",
+          "<strong>Năng lượng (+ NADPH)</strong>"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-9",
+      "title": "C. Hô hấp kỵ khí (Anaerobic Respiration)",
+      "headers": [
+        "Chất nhận e⁻ cuối cùng",
+        "Sản phẩm khử",
+        "Vi sinh vật điển hình",
+        "Vai trò sinh thái / Ứng dụng"
+      ],
+      "rows": [
+        [
+          "<strong>NO₃⁻ (nitrate)</strong>",
+          "NO₂⁻, N₂, NH₃",
+          "<em>Pseudomonas</em>, <em>Paracoccus</em>",
+          "Chu trình nitơ (khử nitrat), xử lý nước thải"
+        ],
+        [
+          "<strong>SO₄²⁻ (sulfate)</strong>",
+          "H₂S",
+          "<em>Desulfovibrio</em>",
+          "Chu trình lưu huỳnh"
+        ],
+        [
+          "<strong>CO₂</strong>",
+          "CH₄ (metan)",
+          "<em>Methanobacterium</em>",
+          "Sinh khí metan (ruột ĐV, ao hồ yếm khí, năng lượng sinh học biogas)"
+        ],
+        [
+          "<strong>Fumarate</strong>",
+          "Succinate",
+          "<em>Escherichia coli</em>",
+          "Thích nghi môi trường thiếu oxy (đường ruột)"
+        ],
+        [
+          "<strong>Fe³⁺</strong>",
+          "Fe²⁺",
+          "<em>Geobacter</em>, <em>Shewanella</em>",
+          "Chu trình sắt trong bùn, đất ngập nước"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-10",
+      "title": "E. Bảng so sánh 3 quá trình: Hô hấp hiếu khí – Hô hấp kỵ khí – Lên men kỵ khí",
+      "headers": [
+        "Tiêu chí so sánh",
+        "Hô hấp hiếu khí",
+        "Hô hấp kỵ khí",
+        "Lên men kỵ khí"
+      ],
+      "rows": [
+        [
+          "<strong>Điều kiện oxy</strong>",
+          "Cần O₂",
+          "Không có O₂",
+          "Không có O₂"
+        ],
+        [
+          "<strong>Chuỗi truyền e⁻ (ETC)</strong>",
+          "<strong>Có</strong> (tại màng TBC)",
+          "<strong>Có</strong> (tại màng TBC)",
+          "<strong>Không có</strong>"
+        ],
+        [
+          "<strong>Chất nhận e⁻ cuối</strong>",
+          "<strong>O₂</strong> (vô cơ)",
+          "<strong>Chất vô cơ khác</strong> (NO₃⁻, SO₄²⁻, CO₂, Fe³⁺) hoặc fumarate",
+          "<strong>Chất hữu cơ nội bào</strong> (pyruvate hoặc dẫn xuất)"
+        ],
+        [
+          "<strong>Cơ chế tạo ATP chính</strong>",
+          "Phosphoryl hóa oxy hóa (+ mức cơ chất)",
+          "Phosphoryl hóa oxy hóa (+ mức cơ chất)",
+          "<strong>Chỉ phosphoryl hóa mức cơ chất</strong>"
+        ],
+        [
+          "<strong>Hiệu suất ATP / 1 Glucose</strong>",
+          "<strong>Cao nhất (~32 ATP)</strong>",
+          "<strong>Trung bình–Cao (10–28 ATP)</strong>",
+          "<strong>Rất thấp (2 ATP)</strong>"
+        ],
+        [
+          "<strong>Sản phẩm cuối</strong>",
+          "CO₂, H₂O (oxy hóa hoàn toàn)",
+          "CO₂, NO₂⁻/N₂/NH₃, H₂S, CH₄, succinate...",
+          "Ethanol, acid lactic, acid hữu cơ, H₂, CO₂... (giàu năng lượng)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-11",
+      "title": "Bảng 5.1. 4 pha sinh trưởng của vi khuẩn (môi trường lỏng, bình kín) & Ứng dụng lên men",
+      "headers": [
+        "Pha phát triển",
+        "Tốc độ tăng trưởng &amp; Số TB",
+        "Đặc điểm sinh lý nổi bật",
+        "Ứng dụng công nghệ lên men"
+      ],
+      "rows": [
+        [
+          "<strong>1. Pha Lag</strong> (thích ứng / tiềm phát)",
+          "Số TB <strong>không tăng</strong>",
+          "Thành phần nội bào thay đổi mạnh (tổng hợp enzym thích nghi); độ dài phụ thuộc trạng thái sinh lý giống",
+          "Dùng giống khỏe (thể sinh dưỡng đang hoạt động) để rút ngắn pha lag"
+        ],
+        [
+          "<strong>2. Pha Log</strong> (lũy thừa)",
+          "Tăng cấp số nhân (<code>N = N₀ · 2ⁿ</code>), tốc độ cực đại",
+          "Đường biểu diễn logarit là đường thẳng; gặp <strong>sinh trưởng kép</strong> khi có 2 nguồn carbon (glucose + chất khác)",
+          "<strong>Kết thúc cuối pha Log / đầu pha dừng</strong> nếu mục tiêu <strong>thu sinh khối TB</strong>"
+        ],
+        [
+          "<strong>3. Pha dừng</strong> (ổn định)",
+          "<strong>Số TB sinh ra = số TB chết đi</strong>",
+          "Tổng TB sống đạt cực đại; dinh dưỡng giảm; <strong>tổng hợp mạnh sản phẩm trao đổi chất thứ cấp</strong> (KS, vitamin...)",
+          "<strong>Kết thúc cuối pha dừng</strong> nếu mục tiêu <strong>thu kháng sinh, vitamin</strong> (sản phẩm thứ cấp)"
+        ],
+        [
+          "<strong>4. Pha suy vong</strong> (suy tàn)",
+          "<strong>Số TB chết đi &gt; số TB sinh mới</strong>",
+          "Dinh dưỡng cạn kiệt, năng lượng tối thiểu, tích lũy chất độc, TB tự phân theo quy luật lũy thừa ngược",
+          "Tránh để lên men kéo sâu vào pha này (hao hụt sản phẩm, khó tinh sạch)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-12",
+      "title": "Bảng 5.2. Phân loại VSV theo nhu cầu Oxy & Enzym bảo vệ (SOD / Catalase / Peroxidase)",
+      "headers": [
+        "Nhóm VSV",
+        "Quan hệ với O₂",
+        "Hệ enzym phân hủy O₂ độc (O₂⁻, H₂O₂, •OH)",
+        "Ví dụ điển hình"
+      ],
+      "rows": [
+        [
+          "<strong>Hiếu khí bắt buộc</strong>",
+          "Bắt buộc cần O₂ để sinh trưởng",
+          "Có <strong>SOD</strong>, <strong>catalase / peroxidase</strong>",
+          "VK hiếu khí điển hình"
+        ],
+        [
+          "<strong>Hiếu khí không bắt buộc</strong>",
+          "Sống được cả khi có và không có O₂",
+          "Có <strong>SOD</strong> và <strong>peroxidase</strong>",
+          "<em>Saccharomyces cerevisiae</em>, <em>Escherichia coli</em>"
+        ],
+        [
+          "<strong>Vi hiếu khí</strong>",
+          "Cần nồng độ O₂ thấp (chuỗi hô hấp O₂ tiếp nhận H)",
+          "Lượng enzym bảo vệ hạn chế",
+          "<em>Vibrio cholerae</em>, <em>Bacteroides</em> spp."
+        ],
+        [
+          "<strong>Kỵ khí chịu dưỡng</strong>",
+          "Không cần O₂, vẫn mọc khi có hoặc không có O₂",
+          "Chịu được O₂ (không phụ thuộc hô hấp O₂)",
+          "<em>Streptococcus lactis</em>, <em>Lactobacillus lactis</em>"
+        ],
+        [
+          "<strong>Kỵ khí bắt buộc</strong>",
+          "O₂ gây hại hoặc làm chết TB",
+          "<strong>Thiếu</strong> enzym phân hủy oxy độc",
+          "<em>Clostridium</em>, <em>Fusobacterium</em>, <em>Butyrivibrio</em>"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-13",
+      "title": "Bảng 5.3. 5 cơ chế tác dụng kháng sinh vs Cơ chế kháng thuốc (Di truyền & Hóa sinh)",
+      "headers": [
+        "Nhóm cơ chế tác dụng KS (pha tác dụng)",
+        "Thuốc đại diện (Slide chính + <code><span class=\"tag-ref\">[THAM KHẢO]</span></code>)",
+        "Cơ chế hóa sinh VK chống lại tương ứng",
+        "Cơ chế di truyền chi phối"
+      ],
+      "rows": [
+        [
+          "<strong>1. Thành tế bào</strong> (pha lũy thừa)",
+          "β-lactam (penicillin, cephalosporin → gắn PBP), Vancomycin",
+          "Tiết <strong>β-lactamase</strong> cắt vòng; đổi đích <strong>PBP2a</strong> (MRSA); giảm tính thấm (<strong>mất kênh OprD</strong> ở <em>P. aeruginosa</em> kháng imipenem)",
+          "<strong>Plasmid R (~90%):</strong> đa kháng, kháng chéo, truyền ngang (tiếp hợp, tải nạp, biến nạp) + transposon"
+        ],
+        [
+          "<strong>2. Màng tế bào chất</strong> (tất cả các pha)",
+          "Amphotericin, Valinomycin; <code>[TK]</code> Polymyxin/Colistin, Daptomycin",
+          "Biến đổi cấu trúc màng / giảm gắn thuốc (gen <code>mcr-1</code> kháng colistin)",
+          "<strong>Đột biến NST (~10%):</strong> ngẫu nhiên dưới áp lực KS, ít ổn định, di truyền dọc (kiểu streptomycin 1 bước / kiểu penicillin nhiều bước)"
+        ],
+        [
+          "<strong>3. Tổng hợp protein</strong> (trừ pha tiềm ẩn)",
+          "Ribosome 70S: Aminoglycosid (30S), Tetracyclin (30S), Macrolid &amp; Chloramphenicol (50S)",
+          "Enzym bất hoạt (<strong>acetyltransferase</strong> phá chloramphenicol; <strong>adenylase/phosphorylase/acetyltransferase</strong> phá aminosid); đổi protein ribosome/methyl hóa rARN; <strong>bơm tống thuốc</strong> (tetracyclin)",
+          "Phối hợp cả đột biến NST (VD: đổi đích streptomycin) và plasmid R (VD: acetyltransferase phá chloramphenicol)"
+        ],
+        [
+          "<strong>4. Acid nucleic</strong> (pha lũy thừa)",
+          "Actinomycin, Antracyclin; <code>[TK]</code> Quinolon (ADN gyrase/topo IV), Rifampicin (ARN pol)",
+          "Đổi đích ADN gyrase / topoisomerase IV; <code>[TK]</code> <strong>bơm tống thuốc</strong> (fluoroquinolon)",
+          "Chủ yếu đột biến NST kết hợp plasmid"
+        ],
+        [
+          "<strong>5. Chuyển hóa</strong> (pha lũy thừa)",
+          "Folat: <strong>Sulfamid</strong>, <code>[TK]</code> Trimethoprim; Hô hấp: Antimycin, Oligomycin",
+          "<strong>Hoạt hóa con đường chuyển hóa thay thế</strong> (<code>[TK]</code> hấp thu trực tiếp acid folic từ môi trường ngoài)",
+          "Đột biến NST hoặc plasmid R"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-14",
+      "title": "Bảng 5.4. So sánh 3 hình thức truyền vật liệu di truyền ngang ở vi khuẩn",
+      "headers": [
+        "Tiêu chí",
+        "Biến nạp (Transformation)",
+        "Tải nạp (Transduction)",
+        "Tiếp hợp (Conjugation)"
+      ],
+      "rows": [
+        [
+          "<strong>Nguồn DNA</strong>",
+          "<strong>DNA tự do</strong> ngoài môi trường (hoặc do người đưa vào)",
+          "DNA VK cho <strong>đóng gói trong hạt phage</strong>",
+          "DNA trực tiếp từ <strong>TB cho (<code>F⁺</code>, <code>Hfr</code>, <code>F'</code>)</strong>"
+        ],
+        [
+          "<strong>Trung gian / Virus</strong>",
+          "Không cần trung gian, không cần virus",
+          "<strong>Thực khuẩn thể (bacteriophage)</strong> (cần virus)",
+          "<strong>Pili giới tính (sex pilus)</strong>, không cần virus"
+        ],
+        [
+          "<strong>Tiếp xúc 2 TB</strong>",
+          "Không",
+          "Không",
+          "<strong>Có (bắt buộc tiếp xúc trực tiếp)</strong>"
+        ],
+        [
+          "<strong>DNA được chuyển</strong>",
+          "Đoạn DNA tự do hoặc plasmid tái tổ hợp",
+          "Đoạn DNA VK (chung: bất kỳ gen nào; đặc hiệu: gen cạnh prophage)",
+          "Chủ yếu <strong>plasmid (<code>F</code>, <code>R</code>, <code>F'</code>)</strong>, hoặc 1 phần NST (<code>Hfr</code>)"
+        ],
+        [
+          "<strong>Kiểu / Điều kiện chính</strong>",
+          "Tự nhiên (cần trạng thái khả biến, RecA) &amp; Nhân tạo (CaCl₂–sốc nhiệt, xung điện)",
+          "Tải nạp chung (chu trình tan: P1, P22) &amp; Tải nạp đặc hiệu (tiềm tan: phage λ – gen <code>gal</code>/<code>bio</code>)",
+          "<code>F⁺×F⁻ → F⁺+F⁺</code>; <code>Hfr×F⁻ → F⁻</code> (tái tổ hợp rất cao); <code>F'×F⁻ → F'</code> (lưỡng bội 1 phần)"
+        ],
+        [
+          "<strong>Vai trò Y – Dược</strong>",
+          "Công nghệ DNA tái tổ hợp (tạo <em>E. coli</em> sản xuất insulin, vaccine)",
+          "Lan truyền <strong>gen độc lực trên prophage</strong> (bạch hầu, tả CTX, Shiga Stx)",
+          "<strong>Con đường chính lan truyền plasmid R đa kháng thuốc</strong> cùng/khác loài"
+        ]
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ch15-mcq-01",
+      "topic": "Hình thái & Phân loại vi khuẩn",
+      "priority": 2,
+      "question": "Nhận định nào ĐÚNG về hình thái và tính chất bắt màu Gram của Neisseria gonorrhoeae theo slide 2026?",
+      "options": [
+        "Song cầu khuẩn Gram (+) hình ngọn nến, kích thước 2–10 µm",
+        "Song cầu khuẩn Gram (−) hình hạt cà phê, bắt màu đỏ/hồng",
+        "Liên cầu khuẩn Gram (+) xếp chuỗi dài, đường kính 0,2–2 µm",
+        "Tụ cầu khuẩn Gram (−) xếp chùm nho, bắt màu tím đậm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy rất hay nhầm trong phòng thi: Neisseria gonorrhoeae và N. meningitidis là song cầu Gram (−) hình hạt cà phê (bắt màu đỏ/hồng), không phải cầu khuẩn Gram (+) như Staphylococcus hay Streptococcus."
+    },
+    {
+      "id": "ch15-mcq-02",
+      "topic": "Xoắn khuẩn & Nhóm vi khuẩn đặc biệt",
+      "priority": 2,
+      "question": "Cặp vi khuẩn đặc biệt – phân nhóm hoặc phương pháp nhuộm chuẩn nào sau đây ĐÚNG theo slide 2026?",
+      "options": [
+        "Treponema pallidum thuộc nhóm Spirilla, nhuộm Ziehl–Neelsen màu hồng đỏ",
+        "Helicobacter pylori thuộc nhóm Spirochaetes, có 6–14 nút xoắn khít lò xo",
+        "Mycobacterium tuberculosis nhuộm Ziehl–Neelsen hồng đỏ; xoắn khuẩn nhuộm Fontana–Tribondeau",
+        "Mycoplasma spp. thuộc nhóm Vibrio, có thành peptidoglycan dày ~25 nm nên bắt màu tím"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo slide 2026: xoắn khuẩn (Vibrio, Spirilla như H. pylori, Spirochaetes như T. pallidum 6–14 nút xoắn) rất mảnh nên nhuộm thấm bạc Fontana–Tribondeau (nâu đen trên nền nâu vàng); M. tuberculosis thành nhiều sáp nhuộm Ziehl–Neelsen hồng đỏ; Mycoplasma thiếu vách tế bào."
+    },
+    {
+      "id": "ch15-mcq-03",
+      "topic": "Cơ chế nhuộm Gram",
+      "priority": 2,
+      "question": "Trong quy trình nhuộm Gram, bước nào quyết định tách biệt Gram (+) với Gram (−) và dựa trên cơ chế gì?",
+      "options": [
+        "Tẩy cồn/aceton: làm co khít PG dày ở Gram (+) giữ phức tím–iod và hòa tan lipid màng ngoài ở Gram (−)",
+        "Nhỏ dung dịch Lugol (iod): chỉ tạo phức hợp tím kết tinh–iod với màng ngoài LPS của Gram (−)",
+        "Nhuộm tím kết tinh bước đầu: chỉ thấm qua lớp acid teichoic của Gram (+) mà không thấm vào Gram (−)",
+        "Nhuộm bổ sung safranin/fuchsin: rửa trôi phức tím–iod ở cả hai nhóm nhưng chỉ bám chặt vào Gram (−)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Đối chiếu barème K79 và slide 2026: nguyên tắc phân loại Gram dựa vào cấu tạo thành TB (tế bào nhân sơ); bước tẩy cồn/aceton là bước quyết định nhờ độ dày peptidoglycan ở Gram (+) và lớp lipid màng ngoài hòa tan trong cồn ở Gram (−)."
+    },
+    {
+      "id": "ch15-mcq-04",
+      "topic": "Thành tế bào Gram (+) vs Gram (−)",
+      "priority": 1,
+      "question": "Thông số định lượng chuẩn slide 2026 về thành tế bào vi khuẩn Gram (+) và Gram (−) nào sau đây ĐÚNG?",
+      "options": [
+        "Gram (+) gồm 2 lớp có PG chiếm 5–20% và khoang chu chất; Gram (−) gồm 1 lớp PG dày ~25 nm",
+        "Gram (+) có PG 30–90% kèm ~20% lipoid và LPS; Gram (−) có PG 5–20% và giàu acid teichoic",
+        "Cả Gram (+) và Gram (−) đều có PG dày ~25 nm cấu tạo từ NAG–NAM, chỉ khác tỷ lệ porin",
+        "Gram (+) gồm 1 lớp dày ~25 nm (PG 30–90%, có acid teichoic); Gram (−) gồm 2 lớp (PG 5–20%, lipoid ~20%)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thành Gram (+) gồm 1 lớp dày ~25 nm (PG 30–90%, đặc trưng bởi acid teichoic/lipoteichoic, không có LPS/lipoid); thành Gram (−) gồm 2 lớp (PG mỏng 5–20%, khoang chu chất chứa độc tố & enzyme hủy KS, màng ngoài giàu lipoid ~20%, LPS và porin)."
+    },
+    {
+      "id": "ch15-mcq-05",
+      "topic": "Cấu tạo LPS màng ngoài Gram (−)",
+      "priority": 1,
+      "question": "Trong cấu tạo phân tử Lipopolysaccharid (LPS) ở màng ngoài vi khuẩn Gram (−), phát biểu nào CHÍNH XÁC?",
+      "options": [
+        "Lipid A là thụ thể của bacteriophage; lõi trong gồm 3 NAG + 2 NAM; Kháng nguyên O là nội độc tố",
+        "Lipid A là nội độc tố gây sốt/sốc; lõi trong gồm 3 KDO + 2 Hep; Kháng nguyên O là KN thân và thụ thể phage",
+        "Acid teichoic là nội độc tố gây tan máu; lõi trong gồm các hexose; Kháng nguyên H là thụ thể của phage",
+        "Lipid A gồm chuỗi tetrapeptid nối chéo; lõi ngoài chứa ~20% porin; Kháng nguyên K quyết định nội độc tố"
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo slide 2026, LPS gồm 3 phần: (1) Lipid A (6 chuỗi acid béo dài + 2 NAG) là nội độc tố; (2) Polysaccharid lõi (lõi trong 3 KDO + 2 Hep; lõi ngoài các hexose); (3) Kháng nguyên O vươn ra ngoài quyết định KN thân và là thụ thể của phage."
+    },
+    {
+      "id": "ch15-mcq-06",
+      "topic": "Tác nhân phá hủy thành TB & Ý nghĩa Y–Dược",
+      "priority": 1,
+      "question": "Khi xử lý vi khuẩn trong dung dịch đẳng trương bằng lysozyme (hoặc EDTA + lysozyme), kết quả nào ĐÚNG?",
+      "options": [
+        "Gram (+) tạo spheroplast, Gram (−) tạo protoplast; khi tăng trưởng thành dạng L rất nhạy penicillin",
+        "Cả Gram (+) và Gram (−) đều vỡ ngay lập tức do phân giải thẩm thấu dù ở dung dịch đẳng trương",
+        "Gram (+) tạo protoplast, Gram (−) tạo spheroplast; dạng L tăng trưởng không nhạy KS tác động thành TB",
+        "Gram (+) co nguyên sinh còn nguyên thành TB, Gram (−) chỉ mất acid teichoic nên vẫn nhạy β-lactam"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trong dung dịch đẳng trương, lysozyme biến Gram (+) thành protoplast, còn EDTA + lysozyme biến Gram (−) thành spheroplast; các thể này khi tăng trưởng gọi là VK dạng L, gây nhiễm trùng mạn tính và không nhạy kháng sinh tác động lên thành TB."
+    },
+    {
+      "id": "ch15-mcq-07",
+      "topic": "Bộ phận phụ: Vỏ, Tiên mao & Khuẩn mao",
+      "priority": 2,
+      "question": "Phát biểu nào phân biệt ĐÚNG giữa Tiên mao (Flagella) và Khuẩn mao (Pili/Fimbria) của vi khuẩn?",
+      "options": [
+        "Tiên mao (sợi–móc–gốc) giúp di động và mang KN H; khuẩn mao không di động, dùng bám dính hoặc tiếp hợp",
+        "Tiên mao chứa lectin giúp bám dính chuyên biệt màng nhầy; khuẩn mao (sợi–móc–gốc) giúp di động và mang KN H",
+        "Cả tiên mao và khuẩn mao đều có bản chất polysaccharid, cùng tham gia di động và chống thực bào giống lớp vỏ",
+        "Tiên mao chỉ gặp ở cầu khuẩn Gram (+); khuẩn mao giới tính chỉ có chức năng dự trữ dinh dưỡng như glycocalyx"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bẫy hay nhầm: tiên mao (protein acid amin dạng D; đường kính 13,5–17 nm, dài 10–20 µm; 3 phần sợi–móc–gốc) giúp di động và mang kháng nguyên H; khuẩn mao (protein, rỗng, ngắn) không di động, gồm khuẩn mao thường (lectin bám dính) và pili giới tính (tiếp hợp)."
+    },
+    {
+      "id": "ch15-mcq-08",
+      "topic": "Nội bào tử (Nha bào) & Plasmid",
+      "priority": 2,
+      "question": "Theo bảng chuẩn slide 2026, đặc điểm nào ĐÚNG về nội bào tử (nha bào) vi khuẩn và điều kiện tiêu diệt nó?",
+      "options": [
+        "Gặp ở cả Gram (+) và Gram (−), chứa nhiều acid teichoic và bị diệt hoàn toàn ở 100°C trong 10 phút",
+        "Gặp ở E. coli và Salmonella, chứa >15% khối lượng khô là Lipid A, diệt bằng nhiệt ẩm 100°C trong 20 phút",
+        "Là dạng sinh sản hữu tính bắt buộc của mọi trực khuẩn, chứa nhiều K và P, diệt bằng nhiệt khô 120°C/30 phút",
+        "Chỉ gặp ở một số Gram (+), chứa >15% KL khô là phức DPA–Ca²⁺, diệt bằng nhiệt ẩm 120°C/20 phút hoặc nhiệt khô 165°C/2 giờ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nha bào chỉ có ở một số Gram (+) (Bacillus, Clostridium, Sporosarcina, Desulfotomaculum), giàu phức hợp acid dipicolinic–Ca²⁺ (>15% KL khô), không có acid teichoic; cần tiệt trùng nghiêm ngặt nhiệt ẩm 120°C/20 phút hoặc nhiệt khô 165°C/2 giờ."
+    },
+    {
+      "id": "ch15-mcq-09",
+      "topic": "Đặc điểm sinh học của Xạ khuẩn",
+      "priority": 2,
+      "question": "Đặc điểm sinh học nào khẳng định Xạ khuẩn (Actinomycetes) là vi khuẩn chứ KHÔNG phải vi nấm theo slide 2026?",
+      "options": [
+        "Tế bào nhân thật có tỷ lệ G+C < 45%, kỵ khí bắt buộc và sinh sản bằng nội bào tử chịu nhiệt",
+        "Vi khuẩn Gram (+) nhân sơ có tỷ lệ G+C > 55%, hiếu khí hoại sinh, hệ sợi phân nhánh tạo bào tử trần",
+        "Vi khuẩn Gram (−) có màng ngoài giàu LPS, thành tế bào chỉ có 1 kiểu hóa học duy nhất cho mọi chi",
+        "Vi nấm sợi bậc thấp có khuẩn lạc ướt bóng trong suốt, định danh duy nhất bằng nhuộm thấm bạc"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xạ khuẩn là vi khuẩn Gram (+) nhân sơ có tỷ lệ G+C > 55%, hiếu khí hoại sinh, khuẩn lạc khô dạng phấn tỏa nếp phóng xạ, hệ sợi gồm khuẩn ty cơ chất & khí sinh tạo chuỗi bào tử trần, chia 4 nhóm thành TB (CW I–IV) và định danh bằng khóa ISP / 16S rRNA."
+    },
+    {
+      "id": "ch15-mcq-10",
+      "topic": "Vai trò Xạ khuẩn trong Y–Dược",
+      "priority": 2,
+      "question": "Khoảng 60% trong >15.000 kháng sinh có nguồn gốc từ xạ khuẩn. Bộ ghép kháng sinh – loài sản xuất nào ĐÚNG?",
+      "options": [
+        "Erythromycin – Streptomyces griseus; Streptomycin – Streptomyces venezuelae; Nystatin – S. aureofaciens",
+        "Chloramphenicol – Streptomyces noursei; Tetracycline – S. lincolnensis; Clindamycin – S. nodosus",
+        "Streptomycin – Streptomyces griseus; Erythromycin – Saccharopolyspora erythraea; Chloramphenicol – S. venezuelae",
+        "Amphotericin B – Streptomyces fradiae; Neomycin – S. noursei; Chlortetracycline – Saccharopolyspora erythraea"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chuẩn bảng slide 2026: S. griseus → Streptomycin; S. aureofaciens → Tetracycline/Chlortetracycline; Saccharopolyspora erythraea → Erythromycin; S. lincolnensis → Clindamycin; S. noursei → Nystatin; S. nodosus → Amphotericin B; S. venezuelae → Chloramphenicol; S. fradiae → Neomycin."
+    },
+    {
+      "id": "ch15-mcq-11",
+      "topic": "4 nguồn dinh dưỡng: Carbon & Nitơ",
+      "priority": 1,
+      "question": "Về nguồn Carbon và nguồn Nitơ trong dinh dưỡng vi sinh vật theo slide 2026, phát biểu nào sau đây ĐÚNG?",
+      "options": [
+        "Carbon chiếm ~50% và Nitơ chiếm 12–15% khối lượng khô; VSV ưu tiên hấp thu trực tiếp NH₄⁺",
+        "Carbon chiếm 12–15% và Nitơ chiếm ~50% khối lượng khô; VSV ưu tiên hấp thu trực tiếp khí N₂",
+        "Nitrosomonas và Nitrobacter thuộc nhóm quang tự dưỡng dùng ánh sáng và CO₂ để tạo chất hữu cơ",
+        "VSV hóa dị dưỡng chỉ bao gồm các loài hoại sinh dùng chất hữu cơ chết, không gồm loài ký sinh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Theo slide 2026: C chiếm ~50% KL khô, N chiếm 12–15% KL khô; VSV ưu tiên hấp thu NH₄⁺, NO₃⁻/NO₂⁻ cần khử về NH₄⁺, protein lớn cần protease ngoại bào thủy phân. Nitrosomonas/Nitrobacter là hóa tự dưỡng; hóa dị dưỡng gồm cả hoại sinh và ký sinh."
+    },
+    {
+      "id": "ch15-mcq-12",
+      "topic": "4 nguồn dinh dưỡng: Khoáng & Chất sinh trưởng",
+      "priority": 1,
+      "question": "Phát biểu nào ĐÚNG về nguồn khoáng và hai ví dụ kinh điển của chất sinh trưởng trên slide 2026?",
+      "options": [
+        "Fe²⁺, Zn²⁺, Mn²⁺, Cu²⁺ là khoáng đa lượng dùng tổng hợp acid nucleic, ATP và phospholipid màng tế bào",
+        "Chất sinh trưởng là hợp chất vô cơ VSV tự tổng hợp với lượng lớn, không có tính đặc hiệu theo loài/chủng",
+        "P và S là các nguyên tố khoáng vi lượng chỉ có vai trò làm đồng yếu tố enzyme trong cố định nitơ",
+        "Khoáng đa lượng gồm P, S, K, Mg, Ca, Na, Cl; Mucor rouxii kỵ khí cần biotin + thiamin và C. diphtheriae cần β-alanin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Khoáng đa lượng gồm P, S, K, Mg, Ca, Na, Cl; vi lượng (Fe²⁺, Zn²⁺, Mn²⁺, Co²⁺, Cu²⁺, Mo⁶⁺, Ni²⁺, Se) làm cofactor. Chất sinh trưởng là chất hữu cơ VSV không tự tổng hợp được: Mucor rouxii cần biotin + thiamin khi kỵ khí; Corynebacterium diphtheriae cần acid pantothenic (bổ sung β-alanin)."
+    },
+    {
+      "id": "ch15-mcq-13",
+      "topic": "Vận chuyển chất dinh dưỡng qua màng",
+      "priority": 1,
+      "question": "Cơ chế vận chuyển chất dinh dưỡng nào đặc trưng ở vi khuẩn (nhất là Gram −), dùng năng lượng PEP phosphoryl hóa glucose ngay khi vào tế bào?",
+      "options": [
+        "Khuếch tán có hỗ trợ nhờ protein kênh, không tiêu tốn năng lượng và đi xuôi chiều gradient nồng độ",
+        "Chuyển vị nhóm (Group Translocation — hệ PTS) biến glucose thành glucose-6-phosphate ngay khi qua màng",
+        "Vận chuyển chủ động qua hệ ABC transporter tiêu tốn ATP nhưng giữ nguyên hoàn toàn cấu trúc hóa học cơ chất",
+        "Khuếch tán đơn giản trực tiếp qua lớp phospholipid kép dành cho O₂, CO₂, NH₃, ethanol và một số acid béo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hệ chuyển vị nhóm (Group Translocation — PTS) dùng năng lượng cao năng từ PEP qua chuỗi EI → HPr → EIIA → EIIB biến glucose thành glucose-6-phosphate ngay khi vào TB, giúp tiết kiệm ATP và giữ chặt glucose trong tế bào."
+    },
+    {
+      "id": "ch15-mcq-14",
+      "topic": "3 con đường phân giải Glucose",
+      "priority": 1,
+      "question": "Đối chiếu 3 con đường phân giải 1 Glucose tại tế bào chất (EMP, PPP/HMP, ED), bộ năng suất ATP và sản phẩm khử nào ĐÚNG?",
+      "options": [
+        "EMP: 1 ATP + 2 NADPH/H⁺; PPP (HMP): 2 ATP + 2 NADH/H⁺; ED: 0 ATP + 2 NADPH/H⁺",
+        "EMP: 2 ATP + 2 NADPH/H⁺; PPP (HMP): 1 ATP + 1 NADH/H⁺; ED: 2 ATP + 2 NADH/H⁺",
+        "EMP: 2 ATP + 2 NADH/H⁺; PPP (HMP): 0 ATP + 2 NADPH/H⁺; ED: 1 ATP + 1 NADH/H⁺ + 1 NADPH/H⁺",
+        "EMP: 2 ATP + 2 NADH/H⁺; PPP (HMP): 2 ATP + 2 NADPH/H⁺; ED: 2 ATP + 1 NADH/H⁺"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theo bảng chuẩn slide 2026 (đều ở tế bào chất): EMP tạo 2 ATP + 2 NADH/H⁺ + 2 Pyruvate (mục tiêu năng lượng); PPP (HMP) tạo 0 ATP + 2 NADPH/H⁺ + Ribose-5-P + CO₂ (tổng hợp sinh học); ED (KDPG) tạo 1 ATP + 1 NADH/H⁺ + 1 NADPH/H⁺ + 2 Pyruvate."
+    },
+    {
+      "id": "ch15-mcq-15",
+      "topic": "Hô hấp hiếu khí & Số liệu ATP 2026",
+      "priority": 1,
+      "question": "Theo chuẩn slide 2026 (hệ số 2,5 ATP/NADH và 1,5 ATP/FADH₂), tổng năng suất ATP của hô hấp hiếu khí từ 1 Glucose ở vi khuẩn là bao nhiêu?",
+      "options": [
+        "Khoảng ~32 ATP/glucose, chủ yếu tạo qua phosphoryl hóa oxy hóa tại màng sinh chất với O₂ nhận e⁻ cuối",
+        "Đúng 38 ATP/glucose, toàn bộ được tổng hợp trực tiếp qua phosphoryl hóa mức cơ chất tại tế bào chất",
+        "Từ 10–28 ATP/glucose, với chất nhận e⁻ cuối cùng là NO₃⁻ hoặc SO₄²⁻ trên chuỗi truyền electron màng",
+        "Chỉ đúng 2 ATP/glucose vì tế bào nhân sơ không có ty thể nên hoàn toàn không có chuỗi truyền electron"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bẫy số liệu slide 2026: khác với mốc 38 ATP ở tài liệu cũ, slide 2026 dùng hệ số 2,5 ATP/NADH và 1,5 ATP/FADH₂ nên tổng hiệu suất hô hấp hiếu khí là ~32 ATP/glucose, diễn ra qua chuỗi ETC và ATP synthase ngay trên màng sinh chất VK."
+    },
+    {
+      "id": "ch15-mcq-16",
+      "topic": "Hô hấp kỵ khí vs Lên men kỵ khí",
+      "priority": 1,
+      "question": "Điểm khác biệt BẢN CHẤT giúp phân biệt Hô hấp kỵ khí với Lên men kỵ khí theo slide 2026 là gì?",
+      "options": [
+        "Hô hấp kỵ khí cần O₂ tự do còn lên men không cần O₂, nhưng cả hai đều chỉ tạo ra 2 ATP/glucose",
+        "Hô hấp kỵ khí không có chuỗi truyền electron (ETC) nên hiệu suất thấp hơn lên men kỵ khí có ETC",
+        "Cả hô hấp kỵ khí và lên men đều dùng pyruvate nhận e⁻ cuối cùng và chỉ phosphoryl hóa mức cơ chất",
+        "Hô hấp kỵ khí CÓ chuỗi ETC và phosphoryl hóa oxy hóa (10–28 ATP); lên men KHÔNG có ETC, chỉ tạo 2 ATP"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bẫy nhầm lẫn chết người: hô hấp kỵ khí vẫn có chuỗi truyền electron (ETC) và phosphoryl hóa oxy hóa (chất nhận e⁻ cuối vô cơ như NO₃⁻, SO₄²⁻, CO₂, Fe³⁺ hoặc fumarate, 10–28 ATP); còn lên men hoàn toàn không có ETC, chất nhận e⁻ hữu cơ nội bào (pyruvate/dẫn xuất), chỉ phosphoryl hóa mức cơ chất (2 ATP)."
+    },
+    {
+      "id": "ch15-mcq-17",
+      "topic": "Các kiểu hô hấp kỵ khí & Lên men kỵ khí",
+      "priority": 1,
+      "question": "Cặp vi sinh vật – sản phẩm đặc trưng nào sau đây ĐÚNG trong hô hấp kỵ khí hoặc lên men kỵ khí?",
+      "options": [
+        "Desulfovibrio khử CO₂ tạo khí CH₄; Methanobacterium khử SO₄²⁻ tạo khí H₂S",
+        "Desulfovibrio khử SO₄²⁻ → H₂S; Leuconostoc lên men lactic dị hình tạo acid lactic + ethanol + CO₂",
+        "Lactobacillus lên men lactic dị hình tạo acid butyric; Saccharomyces cerevisiae lên men tạo acid lactic",
+        "Pseudomonas khử Fe³⁺ thành succinat; Propionibacterium lên men tạo butanol và khí metan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Theo slide 2026: hô hấp kỵ khí có Pseudomonas/Paracoccus (NO₃⁻), Desulfovibrio (SO₄²⁻ → H₂S), Methanobacterium (CO₂ → CH₄), E. coli (fumarate → succinate), Geobacter/Shewanella (Fe³⁺); lên men có Lactobacillus/Streptococcus (lactic đồng hình), Leuconostoc (dị hình), Propionibacterium (propionic, B12), Clostridium (butyric/aceton–butanol)."
+    },
+    {
+      "id": "ch15-mcq-18",
+      "topic": "5 điều kiện ngoại cảnh: Độ ẩm, Thẩm thấu, Nhiệt độ",
+      "priority": 1,
+      "question": "Nhận định nào ĐÚNG về 5 điều kiện ngoại cảnh sinh trưởng (độ ẩm, áp suất thẩm thấu, nhiệt độ, khí quyển, pH)?",
+      "options": [
+        "Đa số VK gây bệnh thuộc nhóm ưa nóng (tối thích 45–60°C); muối 2% đã làm co nguyên sinh mọi VK",
+        "5 điều kiện gồm Carbon, Nitơ, Khoáng, Chất sinh trưởng và Nhiệt độ; mọi VK đều chết khi thiếu nước",
+        "M. tuberculosis chịu khô tốt; muối 10–15% hoặc đường 50–80% gây co sinh chất; nhóm ưa ấm tối thích 20–40°C",
+        "Nhóm ưa lạnh (psychrophilic) tối thích ở 20–40°C; nhóm ưa muối tối đa chỉ chịu được nồng độ muối 5%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Không nhầm 5 điều kiện ngoại cảnh (Bài 3) với 4 nguồn dinh dưỡng (Bài 2). Slide 2026 nêu: M. tuberculosis chịu khô tốt; đa số VSV thích hợp muối < 2%, muối 10–15% hoặc đường 50–80% gây co sinh chất (ưa muối chịu tới 30%); ưa lạnh tối thích 5–15°C, ưa ấm 20–40°C (đa số VK gây bệnh), ưa nóng 45–60°C."
+    },
+    {
+      "id": "ch15-mcq-19",
+      "topic": "Nhu cầu Oxy, Enzym bảo vệ & pH môi trường",
+      "priority": 1,
+      "question": "Vì sao vi khuẩn kỵ khí bắt buộc (Clostridium) bị O₂ gây hại hoặc chết, và khoảng pH tối thích của nấm men/nấm sợi là bao nhiêu?",
+      "options": [
+        "Do thiếu hệ enzym SOD, catalase, peroxidase phân hủy gốc oxy độc (O₂⁻, H₂O₂, •OH); nấm tối thích pH 5–6",
+        "Do quá dư thừa catalase và peroxidase gây oxy hóa màng tế bào; nấm men/nấm sợi tối thích pH kiềm 9–11",
+        "Do không thể thực hiện đường phân EMP khi có khí O₂; nấm men/nấm sợi có khoảng pH hẹp tối thích 7–8",
+        "Do thiếu sắc tố quang hợp trung hòa CO₂; cả vi khuẩn lactic và nấm sợi đều tối thích pH kiềm 8,5–9"
+      ],
+      "correctIndex": 0,
+      "explanation": "VSV hiếu khí tồn tại nhờ bộ 3 enzym SOD, catalase và peroxidase phân hủy gốc oxy độc (O₂⁻, H₂O₂, •OH); kỵ khí bắt buộc thiếu hệ enzym này nên bị O₂ gây độc. Nấm men/nấm sợi có khoảng pH rộng hơn VK, tối thích pH 5–6 (trong khi đa số VK pH 6–8, V. cholerae ưa kiềm 8,5–9)."
+    },
+    {
+      "id": "ch15-mcq-20",
+      "topic": "4 pha phát triển & Công thức thời gian thế hệ",
+      "priority": 1,
+      "question": "Trong đường cong sinh trưởng 4 pha (môi trường lỏng, bình kín), nhận định nào ĐÚNG về pha Lag, pha Log và công thức thế hệ?",
+      "options": [
+        "Ở pha Lag, số TB đã tăng theo công thức N = N₀ · 2ⁿ và độ dài pha Lag không phụ thuộc giống cấy",
+        "Thời gian thế hệ tính bằng G = n / t với số thế hệ n = log(N / N₀) · log2 trong pha dừng",
+        "Hiện tượng sinh trưởng kép xảy ra ở pha suy vong khi tế bào tự phân giải phóng hai nguồn nitơ",
+        "Pha Log có N = N₀ · 2ⁿ, n = 3,3 · log(N / N₀), G = t / n; 2 nguồn carbon (có glucose) gây sinh trưởng kép"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slide 2026: pha Lag số TB chưa tăng nhưng thành phần hóa học nội bào đổi mạnh, độ dài phụ thuộc trạng thái sinh lý giống (thể sinh dưỡng ngắn, bào tử dài); pha Log có N = N₀ · 2ⁿ, n = 3,3 · log(N / N₀), G = t / n và gặp sinh trưởng kép (2 pha log cách bởi 1 pha lag thứ 2) khi có 2 nguồn carbon (dùng hết glucose trước)."
+    },
+    {
+      "id": "ch15-mcq-21",
+      "topic": "Ứng dụng chọn pha kết thúc lên men",
+      "priority": 1,
+      "question": "Trong công nghệ lên men Dược học, cần chọn pha kết thúc như thế nào cho từng mục tiêu sản xuất?",
+      "options": [
+        "Luôn kết thúc ở giữa pha Lag cho cả thu sinh khối và thu kháng sinh để tránh cạn kiệt cơ chất",
+        "Thu sinh khối TB kết thúc cuối pha Log (đầu pha dừng); thu sản phẩm thứ cấp (kháng sinh) kết thúc cuối pha dừng",
+        "Thu sinh khối TB kết thúc cuối pha suy vong; thu kháng sinh kết thúc ngay đầu pha lũy thừa",
+        "Cả thu sinh khối lẫn thu kháng sinh đều phải kéo sâu vào pha suy vong để tế bào tự phân tối đa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy rất hay mất điểm khi trả lời 1 đáp án cứng: thu sinh khối kết thúc cuối pha Log (đầu pha dừng) khi mật độ TB cao và khỏe nhất; thu sản phẩm thứ cấp (kháng sinh, vitamin) duy trì đến cuối pha dừng (pha ổn định), tránh kéo sâu vào pha suy vong gây tự phân."
+    },
+    {
+      "id": "ch15-mcq-22",
+      "topic": "Sản phẩm trao đổi chất: Độc tố & Pyrogen",
+      "priority": 1,
+      "question": "Bộ số liệu và đặc điểm chuẩn slide 2026 về ngoại độc tố, nội độc tố và chất gây sốt (pyrogen) nào sau đây ĐÚNG?",
+      "options": [
+        "Ngoại độc tố cần 400 mg gây chết người; nội độc tố bạch hầu cần 0,02 mg; pyrogen bị phá hủy ở 100°C",
+        "Nội độc tố bản chất protein từ cầu khuẩn Gram (+); pyrogen loại bỏ dễ dàng bằng hấp tiệt trùng nhiệt ẩm",
+        "Ngoại độc tố chết người 0,02 mg (bạch hầu) / 0,0006 mg (uốn ván); nội độc tố ~400 mg; pyrogen lọc qua G5/amiăng",
+        "Pyrogen chỉ cần kiểm soát trong thuốc uống thông thường, không ảnh hưởng tới nước pha thuốc tiêm đã hấp nhiệt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 2026 (Bài 3): ngoại độc tố bạch hầu 0,02 mg và uốn ván 0,0006 mg đủ gây chết người; nội độc tố trực khuẩn Gram (−) bản chất glucid–lipid–protein cần ~400 mg; pyrogen không bị nhiệt phá hủy, nước pha thuốc tiêm tuyệt đối không được chứa pyrogen và phải loại bằng phễu lọc thủy tinh G5 hoặc màng lọc amiăng."
+    },
+    {
+      "id": "ch15-mcq-23",
+      "topic": "Sản phẩm trao đổi chất: Vitamin & Enzym Y–Dược",
+      "priority": 1,
+      "question": "Nhóm cặp Vi sinh vật – Vitamin sản xuất công nghiệp nào sau đây ĐÚNG hoàn toàn theo slide 2026?",
+      "options": [
+        "Vitamin D – S. cerevisiae; B₁ – P. fluorescens; B₂ – Ashbya gossypii; B₆ – Aerobacter aerogenes; B₁₂ – P. denitrificans",
+        "Vitamin D – Ashbya gossypii; B₁ – S. cerevisiae; B₂ – P. denitrificans; B₆ – E. coli; B₁₂ – P. fluorescens",
+        "Vitamin D – P. fluorescens; B₁ – Aerobacter aerogenes; B₂ – S. cerevisiae; B₆ – Ashbya gossypii; B₁₂ – Bacillus",
+        "Vitamin D – Streptomyces griseus; B₁ – P. denitrificans; B₂ – Aerobacter aerogenes; B₆ – S. cerevisiae; B₁₂ – Ashbya gossypii"
+      ],
+      "correctIndex": 0,
+      "explanation": "5 cặp Vitamin – VSV kinh điển trên slide 2026: Ergocalciferol (Vitamin D) từ nấm men Saccharomyces cerevisiae; Thiamin (B₁) từ Pseudomonas fluorescens; Riboflavin (B₂) từ nấm sợi Ashbya gossypii; Pyridoxin (B₆) từ Aerobacter/Klebsiella aerogenes; Vitamin B₁₂ từ Pseudomonas denitrificans."
+    },
+    {
+      "id": "ch15-mcq-24",
+      "topic": "Phân loại tính kháng kháng sinh & Đề kháng giả",
+      "priority": 1,
+      "question": "Trường hợp nào sau đây thể hiện ĐÚNG sự phân biệt giữa kháng tự nhiên và đề kháng giả (không do di truyền)?",
+      "options": [
+        "Kháng tự nhiên là tụ cầu nhận plasmid tiết β-lactamase; đề kháng giả là trực khuẩn Gram (−) kháng penicillin G",
+        "Đề kháng giả là đột biến điểm trên nhiễm sắc thể làm biến đổi protein ribosome 30S gắn streptomycin",
+        "Kháng tự nhiên hình thành sau dùng kháng sinh liều thấp kéo dài; đề kháng giả luôn truyền ngang qua tiếp hợp",
+        "Kháng tự nhiên là đặc tính vốn có (Mycoplasma kháng β-lactam); đề kháng giả do ổ áp xe, VK nghỉ hoặc suy giảm MD"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kháng tự nhiên là đặc tính vốn có của loài từ trước khi dùng KS (Proteus kháng tetracyclin, trực khuẩn Gram − kháng penicillin G, Mycoplasma kháng β-lactam); đề kháng giả không do di truyền (VK nằm trong ổ áp xe/hoại tử KS không thấm tới, VK ở trạng thái nghỉ, hoặc miễn dịch/đại thực bào người bệnh suy giảm)."
+    },
+    {
+      "id": "ch15-mcq-25",
+      "topic": "Cơ chế di truyền kháng kháng sinh",
+      "priority": 1,
+      "question": "Theo slide 2026, tỷ lệ đóng góp của hai cơ chế di truyền kháng kháng sinh ở vi khuẩn và đặc điểm của chúng là gì?",
+      "options": [
+        "Đột biến NST chiếm ~90% gây đa kháng và lan truyền ngang nhanh; Plasmid R chiếm ~10% chỉ truyền dọc",
+        "Đột biến NST chiếm ~10% (kiểu streptomycin đột ngột / kiểu penicillin từ từ); Plasmid R chiếm ~90% (đa kháng, kháng chéo)",
+        "Đột biến NST và Plasmid R chia đều 50%–50%, nhưng chỉ đột biến NST mới gây kháng chéo giữa các KS cùng nhóm",
+        "Plasmid R chỉ di truyền dọc trong cùng một loài qua phân đôi, hoàn toàn không truyền ngang sang loài khác"
+      ],
+      "correctIndex": 1,
+      "explanation": "Số liệu trọng tâm slide 2026: đột biến NST chỉ chiếm ~10% (ít ổn định, ít truyền ngang, kiểu streptomycin đột ngột vs kiểu penicillin nhiều bước), còn plasmid mang nhân tố R chiếm ~90%, quy định đa kháng và kháng chéo (VD: Staphylococcus kháng penicillin G kháng luôn ampicillin, cephalosporin) và truyền ngang nhanh cùng/khác loài."
+    },
+    {
+      "id": "ch15-mcq-26",
+      "topic": "Cơ chế hóa sinh kháng kháng sinh",
+      "priority": 1,
+      "question": "Cặp enzym/cơ chế hóa sinh kháng thuốc – kháng sinh bị vô hiệu hóa nào sau đây ĐÚNG theo slide 2026?",
+      "options": [
+        "Tiết β-lactamase bất hoạt chloramphenicol; tiết acetyltransferase cắt vòng β-lactam của penicillin",
+        "Gắn PBP ức chế tổng hợp thành tế bào là cơ chế kháng thuốc hóa sinh chính của trực khuẩn mủ xanh",
+        "Tiết β-lactamase (β-lactam); adenylase/phosphorylase/acetyltransferase (aminosid); acetyltransferase (chloramphenicol)",
+        "Hoạt hóa con đường chuyển hóa thay thế (hấp thu acid folic ngoại bào) là cơ chế chính kháng aminosid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Không nhầm cơ chế tác dụng KS với cơ chế hóa sinh kháng thuốc của VK: enzym bất hoạt gồm β-lactamase (β-lactam), adenylase/phosphorylase/acetyltransferase (aminosid), acetyltransferase (chloramphenicol); ngoài ra có giảm tính thấm (mất porin OprD kháng imipenem), bơm tống thuốc, đổi đích (PBP2a ở MRSA, đổi ribosome) và chuyển hóa thay thế (sulfonamid)."
+    },
+    {
+      "id": "ch15-mcq-27",
+      "topic": "Truyền VLDT ngang: Biến nạp",
+      "priority": 1,
+      "question": "Phát biểu nào ĐÚNG về hiện tượng Biến nạp (Transformation) tự nhiên và biến nạp nhân tạo ở vi khuẩn?",
+      "options": [
+        "VK nhận DNA tự do không cần tiếp xúc TB hay phage (tự nhiên cần khả biến, RecA); nhân tạo dùng CaCl₂ + sốc nhiệt 42°C hoặc xung điện",
+        "Biến nạp bắt buộc phải có pili giới tính tiếp xúc trực tiếp hai tế bào và có trung gian là thực khuẩn thể P22",
+        "Trong biến nạp nhân tạo, dung dịch CaCl₂ và sốc nhiệt 80°C trong 15 phút dùng để phá hủy hoàn toàn vách tế bào",
+        "Biến nạp được phát hiện lần đầu bởi Zinder và Lederberg năm 1952 khi nghiên cứu thực khuẩn thể trên Salmonella"
+      ],
+      "correctIndex": 0,
+      "explanation": "Biến nạp (Griffith 1928; Avery–MacLeod–McCarty 1944) tiếp nhận DNA tự do không cần tiếp xúc TB hay virus, tái tổ hợp nhờ RecA; biến nạp nhân tạo tạo khả biến bằng CaCl₂ + sốc nhiệt 42°C (30–90 giây) hoặc electroporation để đưa plasmid tái tổ hợp (VD: gen insulin) vào E. coli."
+    },
+    {
+      "id": "ch15-mcq-28",
+      "topic": "Truyền VLDT ngang: Tải nạp chung vs đặc hiệu",
+      "priority": 1,
+      "question": "Phân biệt Tải nạp chung và Tải nạp đặc hiệu qua trung gian thực khuẩn thể (phage), nhận định nào ĐÚNG?",
+      "options": [
+        "Tải nạp chung xảy ra ở chu trình tiềm tan của phage λ và chỉ chuyển được các gen kế cận như gal hoặc bio",
+        "Tải nạp đặc hiệu xảy ra ở chu trình tan của phage P1/P22 và đóng gói ngẫu nhiên bất kỳ đoạn DNA VK nào",
+        "Cả hai dạng tải nạp đều đòi hỏi sự tiếp xúc trực tiếp giữa vi khuẩn cho và vi khuẩn nhận qua pili giới tính",
+        "Tải nạp chung xảy ra ở chu trình tan (bất kỳ gen nào: P1, P22); tải nạp đặc hiệu ở chu trình tiềm tan (phage λ mang gen gal/bio)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tải nạp (Zinder & Lederberg 1952) truyền DNA qua phage, không cần tiếp xúc 2 TB: tải nạp chung (chu trình tan, bất kỳ gen nào: P1/P22) vs tải nạp đặc hiệu (chu trình tiềm tan, phage ôn hòa λ ở E. coli cắt sai prophage chỉ mang gen kế cận gal/bio); trong y học lan truyền gen độc lực trên prophage (bạch hầu, tả CTX, Shiga Stx)."
+    },
+    {
+      "id": "ch15-mcq-29",
+      "topic": "Truyền VLDT ngang: Tiếp hợp & 3 kiểu lai",
+      "priority": 1,
+      "question": "Trong 3 kiểu tiếp hợp kinh điển (cơ chế duy nhất cần tiếp xúc trực tiếp TB–TB qua pili giới tính), kết quả của phép lai Hfr × F⁻ là gì?",
+      "options": [
+        "Tế bào nhận luôn chuyển thành Hfr với tỷ lệ gần 100% và hầu như không có tái tổ hợp gen NST",
+        "Tần suất tái tổ hợp gen NST rất cao nhưng tế bào nhận hầu hết vẫn là F⁻ do ít khi chuyển hết yếu tố F",
+        "Chỉ truyền plasmid F độc lập kiểu vòng lăn nên tế bào nhận thành F⁺ nhưng không nhận được gen NST nào",
+        "Luôn tạo ra trạng thái lưỡng bội một phần (merozygote) và chuyển tế bào nhận thành F' ngay lập tức"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy kinh điển của 3 kiểu tiếp hợp: F⁺ × F⁻ → F⁺ + F⁺ (tái tổ hợp NST thấp); Hfr × F⁻ → F⁻ (yếu tố F tích hợp trong NST nên tần suất tái tổ hợp NST rất cao nhưng ít khi chuyển hết F); F' × F⁻ → F' (tạo trạng thái lưỡng bội một phần – merozygote)."
+    },
+    {
+      "id": "ch15-mcq-30",
+      "topic": "Đột biến VSV & Ứng dụng Dược học",
+      "priority": 2,
+      "question": "Về cơ chế các tác nhân gây đột biến nhân tạo ở vi sinh vật theo slide 2026, phát biểu nào sau đây ĐÚNG?",
+      "options": [
+        "Tia UV gây chèn base tạo dịch khung đọc; Acridine orange tạo dimer thymine (T=T) cản trở sao chép DNA",
+        "EMS (chất alkyl hóa) gây thay thế T:A → C:G; 5-Bromouracil (base tương tự) gây dịch khung đọc",
+        "Tia UV tạo dimer thymine (T=T); EMS gây G:C → A:T; 5-BU gây T:A → C:G; Acridine orange/Proflavin gây dịch khung đọc",
+        "Đột biến nhân tạo luôn có lợi và ổn định ngay nên không cần nuôi hồi phục, sàng lọc hay kiểm tra ổn định di truyền"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cần nhớ chính xác từng nhóm tác nhân: UV → dimer thymine (T=T); EMS (alkyl hóa) → G:C → A:T; 5-BU/2-AP (base tương tự) → T:A → C:G; Acridine orange/Proflavin (chèn base) → dịch khung đọc. Vì đa số đột biến nhân tạo có hại nên bắt buộc phải nuôi hồi phục, sàng lọc và kiểm tra ổn định di truyền."
+    }
+  ]
+}

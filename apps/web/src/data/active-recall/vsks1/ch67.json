@@ -1,0 +1,1737 @@
+{
+  "slug": "chuong-6-7",
+  "code": "ch67",
+  "title": "Chương 6–7: Nhiễm trùng & Miễn dịch vi sinh",
+  "subtitle": "Nhiễm trùng, Độc lực, NTBV, 5 hàng rào MDTN, Vaccine, Huyết thanh & Kháng nguyên VK — Trọng số 2,0 đ (8 ý × 0,25 đ)",
+  "sourceFile": ".local/ch67-2026/ch67_master.md",
+  "sourceSha256": "10a2ecacbbfdfbe31151630d435c87ae691b18a7fccf25398e7ccf2af042ffb8",
+  "examPoints": 2.0,
+  "targetMinutes": 11,
+  "essayCount": 10,
+  "totalRubricBadges": 80,
+  "essays": [
+    {
+      "id": "ch67-q01",
+      "number": 1,
+      "title": "CÂU 1( ƯU TIÊN 1 ): Khái niệm và 4 hình thái nhiễm trùng kèm ví dụ minh họa",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày khái niệm nhiễm trùng và đặc điểm của 4 hình thái nhiễm trùng, cho ví dụ minh họa từng hình thái. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm nhiễm trùng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm nhiễm trùng:</strong> Là hiện tượng xâm nhập, phát triển và nhân lên của VSV gây bệnh trong các mô cơ thể, dẫn tới xuất hiện hoặc không xuất hiện triệu chứng bệnh. Mức độ nhiễm trùng phụ thuộc sự tương quan giữa khả năng gây bệnh, số lượng, đường vào của VSV và khả năng đề kháng của cơ thể người."
+        },
+        {
+          "index": 2,
+          "lead": "Bệnh nhiễm trùng (khái niệm chung)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Bệnh nhiễm trùng (khái niệm chung):</strong> VSV xâm nhập gây rối loạn cơ chế điều hòa của cơ thể, dẫn đến xuất hiện các dấu hiệu nhiễm trùng và tìm thấy VSV gây bệnh trong bệnh phẩm; chia thành 2 thể là cấp tính và mạn tính."
+        },
+        {
+          "index": 3,
+          "lead": "Bệnh nhiễm trùng cấp tính",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Bệnh nhiễm trùng cấp tính:</strong> Triệu chứng rõ rệt, rầm rộ (sưng, nóng, đỏ, đau, ho, sốt, đau họng...), diễn ra trong thời gian ngắn rồi khỏi hẳn hoặc chuyển thành mạn tính. <em>Ví dụ:</em> Viêm đường hô hấp cấp do virus cúm A; viêm gan B cấp (5–10% chuyển thành viêm gan B mạn tính)."
+        },
+        {
+          "index": 4,
+          "lead": "Bệnh nhiễm trùng mạn tính",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Bệnh nhiễm trùng mạn tính:</strong> Bệnh kéo dài, triệu chứng không rõ rệt; thường do các VSV nội tế bào (<em>ví dụ:</em> bệnh lao, phong, giang mai...) hoặc do một số nhiễm trùng cấp chuyển thể (<em>ví dụ:</em> virus viêm gan B)."
+        },
+        {
+          "index": 5,
+          "lead": "Nhiễm trùng thể ẩn (đặc điểm)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhiễm trùng thể ẩn (đặc điểm):</strong> VSV có xâm nhập vào mô nhưng không có dấu hiệu lâm sàng; xét nghiệm có thể thấy hoặc không thấy VSV trong bệnh phẩm nhưng có thay đổi về máu, miễn dịch... Không nguy hiểm cho bệnh nhân (tự khỏi) nhưng là nguồn lây bệnh."
+        },
+        {
+          "index": 6,
+          "lead": "Ví dụ nhiễm trùng thể ẩn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ví dụ nhiễm trùng thể ẩn:</strong> Nhiễm virus viêm gan A thể ẩn; nhiễm các vi khuẩn đường ruột như thương hàn, lỵ thể ẩn."
+        },
+        {
+          "index": 7,
+          "lead": "Nhiễm trùng tiềm tàng & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhiễm trùng tiềm tàng &amp; ví dụ:</strong> VSV tồn tại ở một số cơ quan nhưng không gây bệnh, sẽ tái hoạt gây bệnh khi cơ thể giảm sức đề kháng, suy dinh dưỡng. <em>Ví dụ:</em> Virus <em>Varicella–Zoster</em> (VZV, họ <em>Herpesviridae</em>) gây thủy đậu ở trẻ em → ADN virus cư trú ở hạch thần kinh giao cảm dạng không hoạt động → khi suy giảm MD tái hoạt gây bệnh Zona (<em>Herpes Zoster</em>) ở người lớn (hoặc <em>Herpes simplex</em> môi miệng tái phát)."
+        },
+        {
+          "index": 8,
+          "lead": "Nhiễm trùng chậm & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nhiễm trùng chậm &amp; ví dụ:</strong> Do một số virus gây ra, có thời gian ủ bệnh kéo dài từ 7–10 năm. <em>Ví dụ điển hình:</em> Nhiễm HIV."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên chia nhỏ <strong>Bệnh nhiễm trùng</strong> thành <strong>cấp tính</strong> và <strong>mạn tính</strong> (mất ngay nửa điểm phần này)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn giữa <strong>thể ẩn</strong> (nhiễm xong tự khỏi, không có triệu chứng, là nguồn lây) với <strong>tiềm tàng</strong> (VSV nằm yên trong tổ chức rồi tái hoạt khi suy giảm miễn dịch)."
+        },
+        {
+          "kind": "trap",
+          "html": "Thiếu con số đặc trưng: <strong>5–10%</strong> viêm gan B cấp chuyển mạn; <strong>7–10 năm</strong> ủ bệnh ở nhiễm trùng chậm."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q02",
+      "number": 2,
+      "title": "CÂU 2( ƯU TIÊN 1 ): Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố – ngoại độc tố",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày khái niệm độc lực, các yếu tố độc lực của vi khuẩn gây bệnh và phân biệt nội độc tố với ngoại độc tố. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm độc lực & đơn vị đo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm độc lực &amp; đơn vị đo:</strong> Độc lực là mức độ của khả năng gây bệnh của VSV, luôn gắn với đối tượng cụ thể (đa số gây bệnh 1 loài; một số gây bệnh cả người và động vật với mức độ khác nhau như dịch hạch, than). Đơn vị đo: <strong>MLD</strong> (liều chết tối thiểu gây chết 1 lô động vật thí nghiệm) và <strong>LD50</strong> (liều độc tố gây chết 50% động vật thí nghiệm)."
+        },
+        {
+          "index": 2,
+          "lead": "Khả năng bám vào tế bào chủ & khả năng xâm nhập",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khả năng bám vào tế bào chủ &amp; khả năng xâm nhập:</strong> VK bám dính lên bề mặt TB chủ (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> nhờ pili/fimbriae, adhesin gắn thụ thể biểu mô để tránh bị rửa trôi) và xâm nhập vượt qua hàng rào biểu mô vào mô sâu hoặc vào sống trong tế bào."
+        },
+        {
+          "index": 3,
+          "lead": "Độc tố — Phân biệt nguồn gốc & bản chất hóa học ( [BỔ SUNG — NGOÀI SLIDE 2026] )",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Độc tố — Phân biệt nguồn gốc &amp; bản chất hóa học (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code>):</strong> Ngoại độc tố có bản chất protein do VK sống Gram (+) và một số Gram (−) chủ động tiết ra; Nội độc tố có bản chất lipopolysaccharid (LPS) nằm ở vách VK Gram (−), chỉ giải phóng khi VK chết và ly giải."
+        },
+        {
+          "index": 4,
+          "lead": "Độc tố — Phân biệt độc tính, độ bền nhiệt & khả năng tạo giải độc tố ( [BỔ SUNG — NGOÀI SLIDE 2026] )",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Độc tố — Phân biệt độc tính, độ bền nhiệt &amp; khả năng tạo giải độc tố (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code>):</strong> Ngoại độc tố độc lực rất mạnh, tác động đặc hiệu cơ quan đích, kém bền nhiệt, tính KN mạnh và xử lý hóa chất/nhiệt tạo được giải độc tố (<em>anatoxin</em>); Nội độc tố độc yếu hơn (gây sốt, sốc nội độc tố), bền nhiệt, tính KN yếu và không tạo được giải độc tố."
+        },
+        {
+          "index": 5,
+          "lead": "Enzym ngoại bào có độc lực — nhóm xâm nhập & lan tràn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Enzym ngoại bào có độc lực — nhóm xâm nhập &amp; lan tràn:</strong> Do VK sống tiết ra ngoài môi trường: <strong>Hyaluronidase</strong> (phân hủy acid hyaluronic của mô liên kết giúp VK xâm nhập sâu); <strong>Fibrinolysin</strong> (biến đổi plasminogen thành plasmin làm tan sợi huyết giúp VK lan tràn); <strong>Hemolysin</strong> (làm tan hồng cầu)."
+        },
+        {
+          "index": 6,
+          "lead": "Enzym ngoại bào có độc lực — nhóm bảo vệ & kháng thuốc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Enzym ngoại bào có độc lực — nhóm bảo vệ &amp; kháng thuốc:</strong> <strong>Coagulase</strong> (biến đổi fibrinogen thành fibrin làm đông huyết tương, lắng đọng fibrin quanh VK ngăn cản thực bào và tác dụng của kháng sinh); <strong>Beta-lactamase</strong> (phá hủy kháng sinh gây kháng kháng sinh)."
+        },
+        {
+          "index": 7,
+          "lead": "Kháng nguyên vỏ & kháng nguyên bề mặt chống thực bào",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng nguyên vỏ &amp; kháng nguyên bề mặt chống thực bào:</strong> Lớp polysaccharid bao quanh VK thương hàn gọi là <strong>kháng nguyên bề mặt Vi</strong> (<em>virulence</em>) và <strong>vỏ polysaccharid</strong> của Phế cầu đều có tác dụng chống thực bào, giúp VK tồn tại gây bệnh."
+        },
+        {
+          "index": 8,
+          "lead": "Các biện pháp né tránh đáp ứng miễn dịch",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các biện pháp né tránh đáp ứng miễn dịch:</strong> Vi khuẩn sống nội bào tránh thực bào và kháng thể; tiết các chất phá hủy kháng thể (tụ cầu tiết <strong>protein A</strong>; phế cầu, não mô cầu tiết <strong>protease</strong>); thay đổi kháng nguyên bề mặt làm mất hiệu lực miễn dịch đã có."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Nhầm lẫn chức năng của <strong>Coagulase</strong> (tạo fibrin <em>bảo vệ</em> VK) và <strong>Fibrinolysin</strong> (làm tan fibrin giúp VK <em>lan tràn</em>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Kể thiếu một trong 5 enzym ngoại bào chuẩn slide (đặc biệt hay quên <em>Beta-lactamase</em> và <em>Hemolysin</em>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm tụ cầu tiết protease (sai — tụ cầu tiết <strong>protein A</strong>; còn phế cầu, não mô cầu mới tiết <strong>protease</strong>)."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q03",
+      "number": 3,
+      "title": "CÂU 3( ƯU TIÊN 1 ): Nhiễm trùng bệnh viện",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày khái niệm, nguồn truyền nhiễm, các đối tượng nguy cơ và nguyên tắc phòng ngừa nhiễm trùng bệnh viện. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm nhiễm trùng bệnh viện",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm nhiễm trùng bệnh viện:</strong> Là những căn bệnh bị lây nhiễm trong môi trường bệnh viện <strong>sau khi nhập viện 48 giờ</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Các thể NTBV hay gặp",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Các thể NTBV hay gặp:</strong> Nhiễm trùng ngoại khoa, nhiễm trùng vết bỏng và các bệnh truyền nhiễm (HBV, HIV...)."
+        },
+        {
+          "index": 3,
+          "lead": "Nguồn truyền nhiễm ngoại sinh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn truyền nhiễm ngoại sinh:</strong> Lây từ môi trường, dụng cụ, người xung quanh vào bệnh nhân; tác nhân gồm vi khuẩn (tụ cầu, trực khuẩn Gram âm <em>E. coli</em>, trực khuẩn mủ xanh <em>Pseudomonas aeruginosa</em>) và virus (HAV, HBV, HIV...)."
+        },
+        {
+          "index": 4,
+          "lead": "Nguồn truyền nhiễm nội sinh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguồn truyền nhiễm nội sinh:</strong> Do chính các vi khuẩn ký sinh sẵn trên cơ thể người bệnh chuyển thành gây bệnh cơ hội khi suy yếu, điển hình như <em>Klebsiella</em>, <em>Pseudomonas</em>..."
+        },
+        {
+          "index": 5,
+          "lead": "Đối tượng nguy cơ — Nhóm suy giảm hàng rào bảo vệ & miễn dịch",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đối tượng nguy cơ — Nhóm suy giảm hàng rào bảo vệ &amp; miễn dịch:</strong> Người bị suy giảm miễn dịch; bệnh nhân sau phẫu thuật; bệnh nhân có vết thương do bỏng."
+        },
+        {
+          "index": 6,
+          "lead": "Đối tượng nguy cơ — Nhóm đặc thù khác",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Đối tượng nguy cơ — Nhóm đặc thù khác:</strong> Bệnh nhân mắc bệnh mạn tính nằm điều trị lâu ngày; trẻ em suy dinh dưỡng, còi xương; nhân viên bệnh viện."
+        },
+        {
+          "index": 7,
+          "lead": "Nguyên tắc phòng ngừa về vô khuẩn & môi trường",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc phòng ngừa về vô khuẩn &amp; môi trường:</strong> Khử trùng tốt dụng cụ y tế; làm trong sạch môi trường bệnh viện."
+        },
+        {
+          "index": 8,
+          "lead": "Nguyên tắc phòng ngừa về người bệnh & điều trị",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc phòng ngừa về người bệnh &amp; điều trị:</strong> Tăng cường sức đề kháng của bệnh nhân; sử dụng kháng sinh hợp lý."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên mốc thời gian vàng <strong>sau khi nhập viện 48 giờ</strong> trong định nghĩa NTBV."
+        },
+        {
+          "kind": "trap",
+          "html": "Thiếu đối tượng <strong>nhân viên bệnh viện</strong> trong danh sách 6 nhóm nguy cơ."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết chung chung biện pháp phòng ngừa theo cảm tính mà bỏ sót đúng 4 nguyên tắc ngắn gọn của slide."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q04",
+      "number": 4,
+      "title": "CÂU 4( ƯU TIÊN 1 ): Đặc điểm của 5 hàng rào bảo vệ trong miễn dịch tự nhiên",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày khái niệm miễn dịch tự nhiên và đặc điểm của 5 hàng rào bảo vệ trong miễn dịch tự nhiên. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Khái niệm & đặc điểm miễn dịch tự nhiên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm &amp; đặc điểm miễn dịch tự nhiên:</strong> Là khả năng tự bảo vệ sẵn có mang tính chất di truyền trong các cá thể cùng 1 loài, có ngay từ lúc mới sinh; là tuyến phòng thủ đầu tiên ngăn chặn xâm nhập và tiêu diệt VSV trước khi chúng nhân lên; đáp ứng đối với mọi loại kháng nguyên là như nhau."
+        },
+        {
+          "index": 2,
+          "lead": "Hàng rào vật lý — Da",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào vật lý — Da:</strong> Ngăn cách nội môi với môi trường bên ngoài nhờ lớp biểu bì chứa các tế bào biểu mô ken chặt và lớp tế bào sừng hóa chứa keratin."
+        },
+        {
+          "index": 3,
+          "lead": "Hàng rào vật lý — Niêm mạc",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào vật lý — Niêm mạc:</strong> Phủ mặt trong cơ thể (đường tiêu hóa, hô hấp, tiết niệu, sinh dục...) tạo màng bảo vệ ngăn VSV lạ bám vào tế bào niêm mạc; bề mặt niêm mạc (mắt, miệng, tiết niệu...) luôn tiết dịch (nước mắt, nước bọt, nước tiểu...) tạo dòng dịch thể rửa trôi VSV."
+        },
+        {
+          "index": 4,
+          "lead": "Hàng rào hóa học",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào hóa học:</strong> Gồm độ acid trên mặt da; dịch vị dạ dày có pH 1–2; <strong>lysozym</strong> trong dịch tiết tuyến (nước mắt, nước bọt, nước mũi) có khả năng ức chế tổng hợp thành TB VK Gram (+); và các protein gắn sắt (<strong>lactoferrin, transferrin</strong>) làm giảm nồng độ sắt tự do trong máu xuống rất thấp so với nhu cầu của VSV."
+        },
+        {
+          "index": 5,
+          "lead": "Hàng rào thể dịch — Interferon (IFN)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào thể dịch — Interferon (IFN):</strong> Là nhóm glycoprotein cảm ứng do nhiều TB (bạch cầu, đại thực bào, TB biểu mô...) sản xuất khi cảm ứng bởi virus hoặc acid nucleic; có hoạt tính kháng virus không đặc hiệu (ngăn virus nhân lên, hoạt hóa TB diệt tự nhiên NK) và chống tế bào ung thư (ức chế TB trưởng thành, ức chế phân bào)."
+        },
+        {
+          "index": 6,
+          "lead": "Hàng rào thể dịch — Bổ thể",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào thể dịch — Bổ thể:</strong> Là hệ thống nhiều protein thành phần được hoạt hóa theo trình tự nhất định; hoạt động của bổ thể gây tổn thương thành tế bào → gây tan bào, gây viêm và tăng cường hiện tượng thực bào."
+        },
+        {
+          "index": 7,
+          "lead": "Hàng rào tế bào",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào tế bào:</strong> Gồm tiểu thực bào (bạch cầu đa nhân trung tính) và đại thực bào (bạch cầu mono), đều biệt hóa từ TB gốc tại tủy xương; tiêu diệt VSV thông qua quá trình thực bào gồm 3 giai đoạn: gắn, nuốt (tạo <em>phagosome</em>) và tiêu (tạo <em>phagolysosome</em>)."
+        },
+        {
+          "index": 8,
+          "lead": "Hàng rào vi sinh vật",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Hàng rào vi sinh vật:</strong> Vi khuẩn chí cư trú tự nhiên ở đường tiêu hóa, da, xoang miệng, hô hấp, sinh dục... giúp cạnh tranh vị trí bám, thức ăn, giảm nồng độ oxy và tiết chất gây bất lợi cho VSV xâm nhập; khi mất cân bằng vi khuẩn chí, VSV không gây bệnh sẽ trở thành VSV gây bệnh cơ hội."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Gộp nhầm <strong>Interferon</strong> hoặc <strong>Bổ thể</strong> sang hàng rào hóa học (chuẩn slide: <em>Hóa học</em> là pH da, dịch vị, lysozym, lactoferrin/transferrin; <em>Thể dịch</em> là Interferon và Bổ thể)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên vai trò <strong>chống tế bào ung thư</strong> của Interferon và quên định nghĩa <strong>VSV gây bệnh cơ hội</strong> ở hàng rào vi sinh vật."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q05",
+      "number": 5,
+      "title": "CÂU 5( ƯU TIÊN 1 ): Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặc hiệu",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày cơ chế của quá trình thực bào, vai trò bảo vệ của sốt và đặc điểm của phản ứng viêm cấp không đặc hiệu trong miễn dịch tự nhiên. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Tế bào thực bào tham gia",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tế bào thực bào tham gia:</strong> Gồm tiểu thực bào (<em>microphage</em> — bạch cầu đa nhân trung tính) và đại thực bào (<em>macrophage</em> — tế bào bạch cầu mono), đều là các tế bào được biệt hóa từ tế bào gốc tại tủy xương."
+        },
+        {
+          "index": 2,
+          "lead": "Giai đoạn 1 — Gắn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 1 — Gắn:</strong> Các yếu tố hóa ứng động (<em>chemotactic factors</em>) thu hút tế bào thực bào di chuyển tới ổ nhiễm khuẩn và gắn kết chặt với vi khuẩn trên bề mặt màng tế bào."
+        },
+        {
+          "index": 3,
+          "lead": "Giai đoạn 2 — Nuốt",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 2 — Nuốt:</strong> Màng tế bào thực bào lõm vào bao lấy vi khuẩn, tạo thành \"hốc thực bào\" (<em>phagosome</em>) nằm trong bào tương."
+        },
+        {
+          "index": 4,
+          "lead": "Giai đoạn 3 — Tiêu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Giai đoạn 3 — Tiêu:</strong> <em>Phagosome</em> hòa màng với <em>lysosome</em> (hạt sơ cấp, hạt thứ cấp) tạo thành <em>phagolysosome</em>; bên trong sinh các gốc oxy hóa (<code>O₂ → O₂⁻ → H₂O₂</code>) và tiêu hủy VSV bằng các chất kháng khuẩn (<code>HOCl</code>, gốc <code>OH</code>, <code>Fe²⁺</code>, <code>H₂O₂</code>), cuối cùng thải mảnh vụn (<em>debris</em>) ra ngoài tế bào."
+        },
+        {
+          "index": 5,
+          "lead": "Khái niệm sốt",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Khái niệm sốt:</strong> Thân nhiệt người ổn định ở mức 37°C; sốt là hiện tượng tăng thân nhiệt (&gt;37°C), là một cơ chế bảo vệ tự nhiên của cơ thể chống lại VSV xâm nhập."
+        },
+        {
+          "index": 6,
+          "lead": "3 cơ chế bảo vệ của sốt",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>3 cơ chế bảo vệ của sốt:</strong> Làm tăng tốc độ phản ứng enzym phân hủy VSV; làm tăng tốc độ hoạt động của interferon; làm giảm nồng độ sắt tự do trong máu (hạn chế sự phát triển của VSV)."
+        },
+        {
+          "index": 7,
+          "lead": "Mục đích của viêm cấp không đặc hiệu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Mục đích của viêm cấp không đặc hiệu:</strong> Phản ứng viêm được tạo thành nhằm khu trú các VSV mới xâm nhập vào một vị trí nhất định, không cho chúng lan rộng ra toàn cơ thể và tập trung lực lượng tiêu diệt chúng."
+        },
+        {
+          "index": 8,
+          "lead": "4 triệu chứng kinh điển của viêm cấp & giải thích ( [BỔ SUNG — NGOÀI SLIDE 2026] phần cơ chế)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>4 triệu chứng kinh điển của viêm cấp &amp; giải thích (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> phần cơ chế):</strong> Gồm <strong>sưng, nóng, đỏ, đau</strong> — giãn mạch tăng lưu lượng máu và tăng chuyển hóa gây đỏ và nóng; tăng tính thấm thành mạch làm thoát dịch và bạch cầu ra mô kẽ gây sưng (phù nề); dịch phù chèn ép và các chất trung gian hóa học kích thích đầu mút thần kinh cảm giác gây đau."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Chỉ viết tên 3 giai đoạn \"gắn – nuốt – tiêu\" mà không nêu từ khóa <strong><em>phagosome</em></strong>, <strong><em>phagolysosome</em></strong> và cơ chế gốc oxy hóa (<code>O₂⁻</code>, <code>H₂O₂</code>, <code>HOCl</code>) từ sơ đồ Trang 12."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm tiểu thực bào là bạch cầu mono (sai — tiểu thực bào là <strong>bạch cầu đa nhân trung tính</strong>, đại thực bào là <strong>bạch cầu mono</strong>)."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q06",
+      "number": 6,
+      "title": "CÂU 6( ƯU TIÊN 1 ): Nguyên lý chế tạo, 3 tiêu chuẩn và nguyên tắc sử dụng vaccine",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày nguyên lý chế tạo, 3 tiêu chuẩn bắt buộc, nguyên tắc sử dụng và các phản ứng phụ của vaccine. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguyên lý chế tạo vaccine",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên lý chế tạo vaccine:</strong> Đưa vào cơ thể KN có nguồn gốc từ VSV gây bệnh hoặc VSV có cấu trúc gần giống VSV gây bệnh, được bào chế đảm bảo độ an toàn, để cơ thể tạo ra tình trạng miễn dịch đặc hiệu chủ động chống lại tác nhân gây bệnh; vaccine đồng thời tạo miễn dịch cộng đồng."
+        },
+        {
+          "index": 2,
+          "lead": "Tiêu chuẩn 1 — An toàn",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tiêu chuẩn 1 — An toàn:</strong> Vaccine phải được kiểm định chặt chẽ 3 yêu cầu: <strong>vô khuẩn</strong> (không nhiễm VSV khác, nhất là VSV gây bệnh), <strong>thuần khiết</strong> (không lẫn thành phần KN khác gây phản ứng phụ bất lợi) và <strong>không độc</strong> (liều dùng thấp hơn rất nhiều so với liều gây độc)."
+        },
+        {
+          "index": 3,
+          "lead": "Tiêu chuẩn 2 — Có khả năng sinh miễn dịch",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Tiêu chuẩn 2 — Có khả năng sinh miễn dịch:</strong> Vaccine phải gây được đáp ứng miễn dịch ở mức độ cao và tồn tại trong một thời gian dài."
+        },
+        {
+          "index": 4,
+          "lead": "**Tiêu chuẩn 3 — Có hiệu quả bảo vệ ( Vaccine Efficacy — VE)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Tiêu chuẩn 3 — Có hiệu quả bảo vệ (<em>Vaccine Efficacy</em> — VE):** Được đánh giá ở thử nghiệm lâm sàng giai đoạn 3 (<em>VD:</em> vaccine COVID-19 Pfizer 95%, Moderna 94% trong giảm nguy cơ lây nhiễm virus); khi tiêm rộng rãi trong cộng đồng phải theo dõi thống kê mọi phản ứng phụ và đánh giá hiệu quả bảo vệ."
+        },
+        {
+          "index": 5,
+          "lead": "Nguyên tắc sử dụng — Phạm vi & tỷ lệ tiêm chủng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng — Phạm vi &amp; tỷ lệ tiêm chủng:</strong> Phạm vi tiêm chủng được quy định tùy theo tình hình dịch tễ của từng bệnh; tỷ lệ tiêm chủng trong cộng đồng phải đạt <strong>trên 80%</strong>."
+        },
+        {
+          "index": 6,
+          "lead": "Nguyên tắc sử dụng — Đối tượng & điều kiện sức khỏe",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng — Đối tượng &amp; điều kiện sức khỏe:</strong> Dùng cho trẻ em và người lớn có nguy cơ cao; <code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> đảm bảo điều kiện sức khỏe khi tiêm (khám sàng lọc loại trừ đang sốt/nhiễm trùng cấp, chống chỉ định dị ứng nặng)."
+        },
+        {
+          "index": 7,
+          "lead": "Nguyên tắc sử dụng — Liều lượng & đường dùng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng — Liều lượng &amp; đường dùng:</strong> <code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> Dùng đúng liều lượng, đủ số mũi cơ bản, đúng khoảng cách và tiêm nhắc lại; đưa vào đúng đường dùng quy định (uống như OPV/tả, tiêm trong da như BCG, tiêm bắp/dưới da tùy loại vaccine)."
+        },
+        {
+          "index": 8,
+          "lead": "Phản ứng phụ & ý nghĩa tiêm chủng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phản ứng phụ &amp; ý nghĩa tiêm chủng:</strong> Phản ứng tại chỗ (đau, sưng, nổi cục đỏ — tự hết sau vài ngày); toàn thân (mệt mỏi, đau cơ, ớn lạnh, nổi mẩn, thường sốt nhẹ, ít sốt cao; tỉ lệ rất thấp co giật, sốc phản vệ). Mức độ nguy hiểm của vaccine nhỏ hơn rất nhiều so với bệnh nhiễm trùng nên rất cần thiết tiêm vaccine phòng bệnh."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên phân tích 3 tiêu chí con của <strong>An toàn</strong> (<em>vô khuẩn, thuần khiết, không độc</em>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Quên con số tỷ lệ tiêm chủng bắt buộc <strong>trên 80%</strong> hoặc quên mốc đánh giá VE ở <strong>thử nghiệm lâm sàng giai đoạn 3</strong>."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q07",
+      "number": 7,
+      "title": "CÂU 7( ƯU TIÊN 1 ): Phân loại 4 nhóm vaccine chính, ưu/nhược điểm và ví dụ",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày đặc điểm, ưu điểm, nhược điểm và ví dụ minh họa của 4 loại vaccine chính hiện nay (bất hoạt nguyên tế bào, sống giảm độc, giải độc tố, protein kháng nguyên). <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Vaccine bất hoạt nguyên tế bào — Bản chất & mục đích",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine bất hoạt nguyên tế bào — Bản chất &amp; mục đích:</strong> Sản xuất bằng cách nuôi cấy VSV gây bệnh rồi giết chết bằng nhiệt hoặc hóa chất, lấy huyền dịch làm vaccine; nhằm kích thích hình thành kháng thể đối với nhiều loại KN của chủng VSV."
+        },
+        {
+          "index": 2,
+          "lead": "Vaccine bất hoạt nguyên tế bào — Ưu, nhược điểm & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine bất hoạt nguyên tế bào — Ưu, nhược điểm &amp; ví dụ:</strong> Ưu điểm: ổn định và an toàn. Nhược điểm: hiệu lực miễn dịch không cao, phải tiêm nhắc lại để duy trì miễn dịch. <em>Ví dụ:</em> Vaccine vi khuẩn tả uống do Việt Nam sản xuất."
+        },
+        {
+          "index": 3,
+          "lead": "Vaccine VSV sống giảm độc — Bản chất & cơ chế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine VSV sống giảm độc — Bản chất &amp; cơ chế:</strong> Sản xuất từ chủng VSV gây bệnh hoặc chủng giống VSV gây bệnh về cấu trúc KN, còn sống nhưng đã được làm giảm độc lực không còn khả năng gây bệnh; tạo ra quá trình nhiễm khuẩn tự nhiên trong cơ thể để kích thích đáp ứng miễn dịch bảo vệ."
+        },
+        {
+          "index": 4,
+          "lead": "Vaccine VSV sống giảm độc — Ưu, nhược điểm & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine VSV sống giảm độc — Ưu, nhược điểm &amp; ví dụ:</strong> Ưu điểm: gây miễn dịch mạnh và lâu bền. Nhược điểm: chủng VSV sống giảm độc có thể chuyển dạng trở lại có độc lực và gây bệnh. <em>Ví dụ:</em> Cổ điển từ VSV động vật (virus <em>Vaccinia</em> đậu bò phòng đậu mùa <em>Variola</em>, vaccine BCG từ VK lao bò); từ VSV gây bệnh (vaccine uống bại liệt OPV – Sabin; vaccine tiêm sởi, quai bị, thủy đậu, rubella)."
+        },
+        {
+          "index": 5,
+          "lead": "**Vaccine giải độc tố ( Anatoxin ) — Bản chất & cơ chế",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Vaccine giải độc tố (<em>Anatoxin</em>) — Bản chất &amp; cơ chế:** Sản xuất từ ngoại độc tố của vi khuẩn được làm mất tính độc nhưng vẫn giữ được tính kháng nguyên; kích thích cơ thể sản xuất kháng độc tố là kháng thể có khả năng trung hòa ngoại độc tố."
+        },
+        {
+          "index": 6,
+          "lead": "Vaccine giải độc tố — Phạm vi phòng bệnh & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine giải độc tố — Phạm vi phòng bệnh &amp; ví dụ:</strong> Dùng phòng chống các bệnh nhiễm trùng do vi khuẩn gây bệnh chủ yếu bằng ngoại độc tố. <em>Ví dụ chuẩn slide:</em> Vaccine bạch hầu, ho gà, uốn ván <em>(chú thích: bạch hầu, uốn ván là giải độc tố kinh điển)</em>."
+        },
+        {
+          "index": 7,
+          "lead": "**Vaccine protein kháng nguyên ( Protein subunit ) — Quy trình chế tạo",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "**Vaccine protein kháng nguyên (<em>Protein subunit</em>) — Quy trình chế tạo:** Sản xuất bằng kỹ thuật tái tổ hợp gen — biến nạp gen mã hóa protein KN quan trọng của VSV gây bệnh vào tế bào vi khuẩn hoặc nấm men lành tính → nuôi cho TB sinh sản nhanh tạo nhiều protein → tách chiết, tinh sạch làm vaccine."
+        },
+        {
+          "index": 8,
+          "lead": "Vaccine protein kháng nguyên — Ưu điểm & ví dụ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Vaccine protein kháng nguyên — Ưu điểm &amp; ví dụ:</strong> Ưu điểm: nâng cao độ an toàn vì vaccine tái tổ hợp chỉ được tạo ra từ một phần hệ gen của VSV gây bệnh. <em>Ví dụ:</em> Vaccine viêm gan B thế hệ 2 — <strong>Engerix B</strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Ghi nhầm <strong>BCG</strong> sang vaccine bất hoạt (BCG là <strong>vaccine sống giảm độc</strong> từ chủng VK lao bò)."
+        },
+        {
+          "kind": "trap",
+          "html": "Ghi nhầm vaccine viêm gan B <strong>Engerix B</strong> sang giải độc tố (Engerix B là <strong>vaccine protein tiểu phần tái tổ hợp</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết thiếu nhược điểm sống còn của vaccine sống giảm độc: <strong>có thể chuyển dạng trở lại có độc lực gây bệnh</strong>."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q08",
+      "number": 8,
+      "title": "CÂU 8( ƯU TIÊN 1 — TỦ RẤT CAO K80 ): Huyết thanh miễn dịch & phân biệt với vaccine",
+      "priority": 1,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày nguyên lý, phân loại, nguyên tắc sử dụng, các phản ứng phụ của huyết thanh miễn dịch và nêu điểm khác biệt cơ bản giữa huyết thanh miễn dịch với vaccine. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "Nguyên lý miễn dịch thụ động",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên lý miễn dịch thụ động:</strong> Đưa vào cơ thể kháng thể có nguồn gốc từ người hoặc động vật giúp cơ thể có ngay kháng thể đặc hiệu chống tác nhân gây bệnh; vì là miễn dịch thụ động nên KT chỉ tồn tại trong cơ thể một thời gian ngắn; có hiệu lực đối với các bệnh có cơ chế bảo vệ nhờ <strong>miễn dịch dịch thể</strong>."
+        },
+        {
+          "index": 2,
+          "lead": "Nguyên lý phối hợp sử dụng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên lý phối hợp sử dụng:</strong> Khi dùng huyết thanh miễn dịch cần phối hợp với <strong>kháng sinh diệt khuẩn</strong> và <strong>vaccine</strong> để tạo miễn dịch chủ động lâu dài cho cơ thể."
+        },
+        {
+          "index": 3,
+          "lead": "Phân loại — Huyết thanh khác loài cổ điển",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại — Huyết thanh khác loài cổ điển:</strong> Nguồn gốc từ động vật (ngựa — gây miễn dịch cho ngựa rồi lấy huyết thanh bào chế). Ưu: dễ sản xuất. Nhược: hiệu lực ngắn, dễ gây sốc phản vệ. <em>Ví dụ:</em> SAT (kháng uốn ván), SAR (kháng virus dại), huyết thanh kháng nọc rắn, SAD (kháng bạch hầu)."
+        },
+        {
+          "index": 4,
+          "lead": "Phân loại — Huyết thanh đồng loài",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân loại — Huyết thanh đồng loài:</strong> Globulin miễn dịch đặc hiệu chứa KT đặc hiệu của 1 bệnh nhiễm trùng, sản xuất từ máu người đã có miễn dịch (ưu: dung nạp tốt, hiệu lực bảo vệ lâu hơn, gây sốc phản vệ thấp; nhược: khó sản xuất, giá thành cao; <em>VD:</em> <strong>HBIG</strong> — <em>Hepatitis B Immune Globulin</em>). <code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> Ngoài ra có globulin miễn dịch thông thường chiết xuất từ huyết tương gộp nhiều người khỏe mạnh."
+        },
+        {
+          "index": 5,
+          "lead": "Nguyên tắc sử dụng — Đối tượng, liều lượng & đường dùng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng — Đối tượng, liều lượng &amp; đường dùng:</strong> Dùng điều trị và dự phòng cho BN bị nhiễm trùng cấp tính hoặc có nguy cơ cao nhiễm trùng cấp tính cần đưa ngay KT trung hòa tác nhân gây bệnh; liều lượng tùy theo cân nặng, lứa tuổi, mức độ bệnh; đường đưa vào cơ thể là <strong>tiêm bắp</strong>."
+        },
+        {
+          "index": 6,
+          "lead": "Nguyên tắc sử dụng — Đề phòng phản ứng",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Nguyên tắc sử dụng — Đề phòng phản ứng:</strong> Bắt buộc hỏi BN đã sử dụng huyết thanh lần nào chưa (đặc biệt chú ý <strong>lần thứ 2</strong>) và <strong>phải thử test da</strong> trước khi tiêm."
+        },
+        {
+          "index": 7,
+          "lead": "Phản ứng phụ của huyết thanh",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phản ứng phụ của huyết thanh:</strong> Tại chỗ (đau, mẩn đỏ — hết sau vài ngày, không nguy hiểm). Toàn thân — <strong>sốc huyết thanh</strong>: có thể xảy ra sau tiêm lần đầu <strong>10–14 ngày</strong>, ngay sau khi tiêm hoặc sau tiêm lần 2; triệu chứng gồm <strong>khó thở, ngứa và nổi mề đay toàn thân, đau bụng, bí đái</strong> → cần xử trí cấp cứu kịp thời."
+        },
+        {
+          "index": 8,
+          "lead": "Phân biệt cơ bản Huyết thanh vs Vaccine",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân biệt cơ bản Huyết thanh vs Vaccine:</strong> Huyết thanh đưa <strong>kháng thể</strong> tạo <strong>MD thụ động</strong>, có tác dụng ngay nhưng ngắn hạn, dùng điều trị/dự phòng cấp tính và nguy cơ sốc phản vệ cao hơn; Vaccine đưa <strong>kháng nguyên</strong> tạo <strong>MD chủ động</strong>, hình thành chậm hơn nhưng lâu bền, tạo MD cộng đồng và dùng dự phòng chủ yếu."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Quên nguyên lý quan trọng: huyết thanh chỉ hiệu lực với bệnh có cơ chế bảo vệ nhờ <strong>miễn dịch dịch thể</strong> và phải <strong>phối hợp kháng sinh diệt khuẩn + vaccine</strong>."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm đường dùng huyết thanh là tiêm tĩnh mạch (chuẩn slide: <strong>tiêm bắp</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Viết thiếu mốc <strong>10–14 ngày</strong> và 4 triệu chứng kinh điển (<strong>khó thở, ngứa/mề đay toàn thân, đau bụng, bí đái</strong>) ở mục phản ứng toàn thân."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q09",
+      "number": 9,
+      "title": "CÂU 9( ƯU TIÊN 2 — [BỔ SUNG — NGOÀI SLIDE 2026] ): Kháng nguyên vi khuẩn & 3 ứng dụng thực tế",
+      "priority": 2,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "Trình bày 2 tính chất cơ bản của kháng nguyên, đặc điểm 5 loại kháng nguyên vi khuẩn và nêu các ý nghĩa ứng dụng của kháng nguyên vi khuẩn trong thực tế. <em>(2,0 điểm — đối chiếu đề K76 &amp; K77)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "2 tính chất cơ bản của kháng nguyên",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>2 tính chất cơ bản của kháng nguyên:</strong> <strong>Tính sinh miễn dịch</strong> (khả năng kích thích cơ thể tạo đáp ứng MD sinh kháng thể hoặc lympho T đặc hiệu) và <strong>Tính đặc hiệu</strong> (chỉ phản ứng đặc hiệu với kháng thể hoặc thụ thể lympho tương ứng thông qua quyết định KN/epitop)."
+        },
+        {
+          "index": 2,
+          "lead": "Ngoại độc tố",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ngoại độc tố:</strong> Bản chất protein, tính sinh miễn dịch mạnh; xử lý formalin/nhiệt làm mất tính độc nhưng giữ nguyên tính KN tạo giải độc tố (<em>anatoxin</em>), kích thích tạo kháng độc tố trung hòa đặc hiệu."
+        },
+        {
+          "index": 3,
+          "lead": "Enzym ngoại bào có độc lực",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Enzym ngoại bào có độc lực:</strong> Bản chất protein do VK sống tiết ra, có tính KN tốt, kích thích tạo kháng thể kháng enzym tương ứng (ứng dụng chẩn đoán huyết thanh như định lượng ASLO kháng streptolysin O)."
+        },
+        {
+          "index": 4,
+          "lead": "Kháng nguyên vách — Kháng nguyên O",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng nguyên vách — Kháng nguyên O:</strong> Nằm ở vách tế bào VK Gram âm, bản chất lipopolysaccharid (LPS), bền với nhiệt và cồn, kích thích cơ thể tạo chủ yếu kháng thể IgM."
+        },
+        {
+          "index": 5,
+          "lead": "Kháng nguyên vỏ — Kháng nguyên K (hoặc Vi)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng nguyên vỏ — Kháng nguyên K (hoặc Vi):</strong> Bản chất thường là polysaccharid (một số ít là polypeptid), bao phủ bên ngoài vách tế bào, có tác dụng chống thực bào và che phủ KN O."
+        },
+        {
+          "index": 6,
+          "lead": "Kháng nguyên lông — Kháng nguyên H",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Kháng nguyên lông — Kháng nguyên H:</strong> Chỉ có ở VK có lông (di động), bản chất protein (flagellin), kém bền với nhiệt và cồn, kích thích tạo chủ yếu kháng thể IgG."
+        },
+        {
+          "index": 7,
+          "lead": "Ứng dụng thực tế 1 & 2 (khớp barème K76)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng thực tế 1 &amp; 2 (khớp barème K76):</strong> <strong>Phân loại VSV</strong> bằng cấu trúc kháng nguyên (định typ huyết thanh O, K, H) và <strong>chẩn đoán VSV</strong> bằng kỹ thuật phát hiện kháng nguyên trực tiếp trong bệnh phẩm."
+        },
+        {
+          "index": 8,
+          "lead": "Ứng dụng thực tế 3 (khớp barème K76)",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Ứng dụng thực tế 3 (khớp barème K76):</strong> <strong>Nghiên cứu, bào chế vaccine phòng bệnh</strong> nhờ tuyển chọn các kháng nguyên bảo vệ đặc hiệu, an toàn."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Đảo ngược độ bền nhiệt và lớp kháng thể của KN O vs KN H: nhớ mẹo <strong>O = ổn nhiệt (bền nhiệt) – IgM</strong>; <strong>H = hỏng khi đun (kém bền nhiệt) – IgG</strong>."
+        },
+        {
+          "kind": "note",
+          "html": "Kể thiếu một trong 3 ý nghĩa ứng dụng đúng barème K76 (<em>Phân loại VSV – Chẩn đoán phát hiện KN – Bào chế vaccine</em>)."
+        }
+      ]
+    },
+    {
+      "id": "ch67-q10",
+      "number": 10,
+      "title": "CÂU 10( ƯU TIÊN 3 — [BỔ SUNG — NGOÀI SLIDE 2026] ): So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "priority": 3,
+      "points": 2.0,
+      "badgeCount": 8,
+      "targetMinutes": 11,
+      "promptHtml": "So sánh miễn dịch tự nhiên với miễn dịch đặc hiệu; trình bày khung cơ chế miễn dịch dịch thể, miễn dịch tế bào (nguồn gốc và chức năng lympho T) và vai trò trình diện kháng nguyên của phân tử MHC lớp I và lớp II. <em>(2,0 điểm)</em>",
+      "rubricItems": [
+        {
+          "index": 1,
+          "lead": "So sánh bản chất MD tự nhiên vs MD đặc hiệu",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>So sánh bản chất MD tự nhiên vs MD đặc hiệu:</strong> MD tự nhiên sẵn có, mang tính di truyền, đáp ứng ngay, không đặc hiệu từng KN và không có trí nhớ miễn dịch; MD đặc hiệu là miễn dịch mắc phải sau tiếp xúc KN/vaccine, đặc hiệu cao với từng KN, khởi phát chậm hơn nhưng có <strong>trí nhớ miễn dịch</strong> giúp đáp ứng thứ phát rất mạnh."
+        },
+        {
+          "index": 2,
+          "lead": "So sánh thành phần thực hiện",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>So sánh thành phần thực hiện:</strong> MD tự nhiên thực hiện qua 5 hàng rào (vật lý, hóa học, thể dịch [IFN, bổ thể], tế bào [thực bào, NK], vi sinh vật), sốt và viêm cấp; MD đặc hiệu thực hiện bởi hai nhánh chuyên biệt là <strong>lympho B – kháng thể</strong> (MD dịch thể) và <strong>lympho T – cytokin</strong> (MD tế bào)."
+        },
+        {
+          "index": 3,
+          "lead": "Miễn dịch dịch thể — Cơ chế tạo kháng thể",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Miễn dịch dịch thể — Cơ chế tạo kháng thể:</strong> Tế bào lympho B nhận diện KN đặc hiệu → tăng sinh và biệt hóa thành <strong>tương bào</strong> tiết 5 lớp kháng thể (IgG, IgM, IgA, IgE, IgD) và tạo tế bào B nhớ."
+        },
+        {
+          "index": 4,
+          "lead": "Miễn dịch dịch thể — Vai trò bảo vệ",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Miễn dịch dịch thể — Vai trò bảo vệ:</strong> Chủ yếu chống vi khuẩn ngoại bào, độc tố và virus tự do thông qua các cơ chế: trung hòa độc tố/virus, opsonin hóa tăng cường thực bào và hoạt hóa bổ thể làm tan tế bào đích."
+        },
+        {
+          "index": 5,
+          "lead": "Miễn dịch tế bào — Nguồn gốc & phân nhóm lympho T",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Miễn dịch tế bào — Nguồn gốc &amp; phân nhóm lympho T:</strong> Sinh ra từ tế bào gốc tủy xương, di chuyển tới <strong>tuyến ức</strong> để biệt hóa trưởng thành; gồm 2 dưới nhóm chính là lympho T hỗ trợ (<strong>Th <code>CD4+</code></strong>) và lympho T độc tế bào (<strong>Tc <code>CD8+</code></strong>)."
+        },
+        {
+          "index": 6,
+          "lead": "Miễn dịch tế bào — Chức năng của lympho T",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Miễn dịch tế bào — Chức năng của lympho T:</strong> Th <code>CD4+</code> tiết các cytokin hoạt hóa đại thực bào, hỗ trợ lympho B sinh kháng thể và hỗ trợ Tc; Tc <code>CD8+</code> tiêu diệt trực tiếp các tế bào đích nhiễm virus, VSV nội bào hoặc tế bào ung thư."
+        },
+        {
+          "index": 7,
+          "lead": "Phân tử MHC lớp I & trình diện KN nội bào",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân tử MHC lớp I &amp; trình diện KN nội bào:</strong> Gồm chuỗi nặng α gắn với β2-microglobulin, hiện diện trên hầu hết tế bào có nhân; có chức năng trình diện peptid <strong>KN protein nội bào</strong> (virus, VK nội bào) cho <strong>lympho T <code>CD8+</code></strong>."
+        },
+        {
+          "index": 8,
+          "lead": "Phân tử MHC lớp II & trình diện KN ngoại bào",
+          "points": 0.25,
+          "badgeCount": 1,
+          "bodyHtml": "<strong>Phân tử MHC lớp II &amp; trình diện KN ngoại bào:</strong> Gồm 2 chuỗi xuyên màng α và β, chỉ hiện diện trên các tế bào trình diện KN chuyên nghiệp (APC: đại thực bào, tế bào tua, lympho B); có chức năng trình diện peptid <strong>KN ngoại bào</strong> cho <strong>lympho T <code>CD4+</code></strong>."
+        }
+      ],
+      "traps": [
+        {
+          "kind": "trap",
+          "html": "Nhầm cặp ghép MHC – Lympho T: luôn nhớ quy tắc tích bằng 8 (<strong>MHC I × <code>CD8+</code> = 8</strong>; <strong>MHC II × <code>CD4+</code> = 8</strong>)."
+        },
+        {
+          "kind": "trap",
+          "html": "Nhầm nguồn KN: <strong>MHC lớp I</strong> trình diện KN <strong>nội bào</strong>; <strong>MHC lớp II</strong> trình diện KN <strong>ngoại bào</strong>."
+        }
+      ]
+    }
+  ],
+  "clozeCards": [
+    {
+      "id": "ch67-cloze-001",
+      "topic": "Câu 1: : Khái niệm và 4 hình thái nhiễm trùng kèm ví dụ minh họa",
+      "lead": "Nhiễm trùng tiềm tàng & ví dụ",
+      "priority": 1,
+      "promptHtml": "<strong>Nhiễm trùng tiềm tàng &amp; ví dụ:</strong> VSV tồn tại ở một số cơ quan nhưng không gây bệnh, sẽ tái hoạt gây bệnh khi cơ thể giảm sức đề kháng, suy dinh dưỡng. <em>Ví dụ:</em> Virus <span class=\"cloze-blank\" data-idx=\"0\"></span> (VZV, họ <span class=\"cloze-blank\" data-idx=\"1\"></span>) gây thủy đậu ở trẻ em → ADN virus cư trú ở hạch thần kinh giao cảm dạng không hoạt động → khi suy giảm MD tái hoạt gây bệnh Zona (<span class=\"cloze-blank\" data-idx=\"2\"></span>) ở người lớn (hoặc <em>Herpes simplex</em> môi miệng tái phát).",
+      "answers": ["Varicella–Zoster", "Herpesviridae", "Herpes Zoster"]
+    },
+    {
+      "id": "ch67-cloze-002",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Khái niệm độc lực & đơn vị đo",
+      "priority": 1,
+      "promptHtml": "<strong>Khái niệm độc lực &amp; đơn vị đo:</strong> Độc lực là mức độ của khả năng gây bệnh của VSV, luôn gắn với đối tượng cụ thể (đa số gây bệnh 1 loài; một số gây bệnh cả người và động vật với mức độ khác nhau như dịch hạch, than). Đơn vị đo: <span class=\"cloze-blank\" data-idx=\"0\"></span> (liều chết tối thiểu gây chết 1 lô động vật thí nghiệm) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (liều độc tố gây chết 50% động vật thí nghiệm).",
+      "answers": ["MLD", "LD50"]
+    },
+    {
+      "id": "ch67-cloze-003",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Độc tố — Phân biệt độc tính, độ bền nhiệt & khả năng tạo giải độc tố ( [BỔ SUNG — NGOÀI SLIDE 2026] )",
+      "priority": 1,
+      "promptHtml": "<strong>Độc tố — Phân biệt độc tính, độ bền nhiệt &amp; khả năng tạo giải độc tố (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code>):</strong> Ngoại độc tố độc lực rất mạnh, tác động đặc hiệu cơ quan đích, kém bền nhiệt, tính KN mạnh và xử lý hóa chất/nhiệt tạo được giải độc tố (<span class=\"cloze-blank\" data-idx=\"0\"></span>); Nội độc tố độc yếu hơn (gây sốt, sốc nội độc tố), bền nhiệt, tính KN yếu và không tạo được giải độc tố.",
+      "answers": ["anatoxin"]
+    },
+    {
+      "id": "ch67-cloze-004",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Enzym ngoại bào có độc lực — nhóm xâm nhập & lan tràn",
+      "priority": 1,
+      "promptHtml": "<strong>Enzym ngoại bào có độc lực — nhóm xâm nhập &amp; lan tràn:</strong> Do VK sống tiết ra ngoài môi trường: <span class=\"cloze-blank\" data-idx=\"0\"></span> (phân hủy acid hyaluronic của mô liên kết giúp VK xâm nhập sâu); <span class=\"cloze-blank\" data-idx=\"1\"></span> (biến đổi plasminogen thành plasmin làm tan sợi huyết giúp VK lan tràn); <span class=\"cloze-blank\" data-idx=\"2\"></span> (làm tan hồng cầu).",
+      "answers": ["Hyaluronidase", "Fibrinolysin", "Hemolysin"]
+    },
+    {
+      "id": "ch67-cloze-005",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Enzym ngoại bào có độc lực — nhóm bảo vệ & kháng thuốc",
+      "priority": 1,
+      "promptHtml": "<strong>Enzym ngoại bào có độc lực — nhóm bảo vệ &amp; kháng thuốc:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> (biến đổi fibrinogen thành fibrin làm đông huyết tương, lắng đọng fibrin quanh VK ngăn cản thực bào và tác dụng của kháng sinh); <span class=\"cloze-blank\" data-idx=\"1\"></span> (phá hủy kháng sinh gây kháng kháng sinh).",
+      "answers": ["Coagulase", "Beta-lactamase"]
+    },
+    {
+      "id": "ch67-cloze-006",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Kháng nguyên vỏ & kháng nguyên bề mặt chống thực bào",
+      "priority": 1,
+      "promptHtml": "<strong>Kháng nguyên vỏ &amp; kháng nguyên bề mặt chống thực bào:</strong> Lớp polysaccharid bao quanh VK thương hàn gọi là <span class=\"cloze-blank\" data-idx=\"0\"></span> (<span class=\"cloze-blank\" data-idx=\"1\"></span>) và <span class=\"cloze-blank\" data-idx=\"2\"></span> của Phế cầu đều có tác dụng chống thực bào, giúp VK tồn tại gây bệnh.",
+      "answers": ["kháng nguyên bề mặt Vi", "virulence", "vỏ polysaccharid"]
+    },
+    {
+      "id": "ch67-cloze-007",
+      "topic": "Câu 2: : Các yếu tố độc lực của vi khuẩn gây bệnh & phân biệt nội độc tố",
+      "lead": "Các biện pháp né tránh đáp ứng miễn dịch",
+      "priority": 1,
+      "promptHtml": "<strong>Các biện pháp né tránh đáp ứng miễn dịch:</strong> Vi khuẩn sống nội bào tránh thực bào và kháng thể; tiết các chất phá hủy kháng thể (tụ cầu tiết <span class=\"cloze-blank\" data-idx=\"0\"></span>; phế cầu, não mô cầu tiết <span class=\"cloze-blank\" data-idx=\"1\"></span>); thay đổi kháng nguyên bề mặt làm mất hiệu lực miễn dịch đã có.",
+      "answers": ["protein A", "protease"]
+    },
+    {
+      "id": "ch67-cloze-008",
+      "topic": "Câu 3: : Nhiễm trùng bệnh viện",
+      "lead": "Khái niệm nhiễm trùng bệnh viện",
+      "priority": 1,
+      "promptHtml": "<strong>Khái niệm nhiễm trùng bệnh viện:</strong> Là những căn bệnh bị lây nhiễm trong môi trường bệnh viện <span class=\"cloze-blank\" data-idx=\"0\"></span>.",
+      "answers": ["sau khi nhập viện 48 giờ"]
+    },
+    {
+      "id": "ch67-cloze-009",
+      "topic": "Câu 3: : Nhiễm trùng bệnh viện",
+      "lead": "Nguồn truyền nhiễm ngoại sinh",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn truyền nhiễm ngoại sinh:</strong> Lây từ môi trường, dụng cụ, người xung quanh vào bệnh nhân; tác nhân gồm vi khuẩn (tụ cầu, trực khuẩn Gram âm <span class=\"cloze-blank\" data-idx=\"0\"></span>, trực khuẩn mủ xanh <span class=\"cloze-blank\" data-idx=\"1\"></span>) và virus (HAV, HBV, HIV...).",
+      "answers": ["E. coli", "Pseudomonas aeruginosa"]
+    },
+    {
+      "id": "ch67-cloze-010",
+      "topic": "Câu 3: : Nhiễm trùng bệnh viện",
+      "lead": "Nguồn truyền nhiễm nội sinh",
+      "priority": 1,
+      "promptHtml": "<strong>Nguồn truyền nhiễm nội sinh:</strong> Do chính các vi khuẩn ký sinh sẵn trên cơ thể người bệnh chuyển thành gây bệnh cơ hội khi suy yếu, điển hình như <span class=\"cloze-blank\" data-idx=\"0\"></span>, <span class=\"cloze-blank\" data-idx=\"1\"></span>...",
+      "answers": ["Klebsiella", "Pseudomonas"]
+    },
+    {
+      "id": "ch67-cloze-011",
+      "topic": "Câu 4: : Đặc điểm của 5 hàng rào bảo vệ trong miễn dịch tự nhiên",
+      "lead": "Hàng rào hóa học",
+      "priority": 1,
+      "promptHtml": "<strong>Hàng rào hóa học:</strong> Gồm độ acid trên mặt da; dịch vị dạ dày có pH 1–2; <span class=\"cloze-blank\" data-idx=\"0\"></span> trong dịch tiết tuyến (nước mắt, nước bọt, nước mũi) có khả năng ức chế tổng hợp thành TB VK Gram (+); và các protein gắn sắt (<span class=\"cloze-blank\" data-idx=\"1\"></span>) làm giảm nồng độ sắt tự do trong máu xuống rất thấp so với nhu cầu của VSV.",
+      "answers": ["lysozym", "lactoferrin, transferrin"]
+    },
+    {
+      "id": "ch67-cloze-012",
+      "topic": "Câu 4: : Đặc điểm của 5 hàng rào bảo vệ trong miễn dịch tự nhiên",
+      "lead": "Hàng rào tế bào",
+      "priority": 1,
+      "promptHtml": "<strong>Hàng rào tế bào:</strong> Gồm tiểu thực bào (bạch cầu đa nhân trung tính) và đại thực bào (bạch cầu mono), đều biệt hóa từ TB gốc tại tủy xương; tiêu diệt VSV thông qua quá trình thực bào gồm 3 giai đoạn: gắn, nuốt (tạo <span class=\"cloze-blank\" data-idx=\"0\"></span>) và tiêu (tạo <span class=\"cloze-blank\" data-idx=\"1\"></span>).",
+      "answers": ["phagosome", "phagolysosome"]
+    },
+    {
+      "id": "ch67-cloze-013",
+      "topic": "Câu 5: : Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặ",
+      "lead": "Tế bào thực bào tham gia",
+      "priority": 1,
+      "promptHtml": "<strong>Tế bào thực bào tham gia:</strong> Gồm tiểu thực bào (<span class=\"cloze-blank\" data-idx=\"0\"></span> — bạch cầu đa nhân trung tính) và đại thực bào (<span class=\"cloze-blank\" data-idx=\"1\"></span> — tế bào bạch cầu mono), đều là các tế bào được biệt hóa từ tế bào gốc tại tủy xương.",
+      "answers": ["microphage", "macrophage"]
+    },
+    {
+      "id": "ch67-cloze-014",
+      "topic": "Câu 5: : Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặ",
+      "lead": "Giai đoạn 1 — Gắn",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 1 — Gắn:</strong> Các yếu tố hóa ứng động (<span class=\"cloze-blank\" data-idx=\"0\"></span>) thu hút tế bào thực bào di chuyển tới ổ nhiễm khuẩn và gắn kết chặt với vi khuẩn trên bề mặt màng tế bào.",
+      "answers": ["chemotactic factors"]
+    },
+    {
+      "id": "ch67-cloze-015",
+      "topic": "Câu 5: : Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặ",
+      "lead": "Giai đoạn 2 — Nuốt",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 2 — Nuốt:</strong> Màng tế bào thực bào lõm vào bao lấy vi khuẩn, tạo thành \"hốc thực bào\" (<span class=\"cloze-blank\" data-idx=\"0\"></span>) nằm trong bào tương.",
+      "answers": ["phagosome"]
+    },
+    {
+      "id": "ch67-cloze-016",
+      "topic": "Câu 5: : Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặ",
+      "lead": "Giai đoạn 3 — Tiêu",
+      "priority": 1,
+      "promptHtml": "<strong>Giai đoạn 3 — Tiêu:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> hòa màng với <span class=\"cloze-blank\" data-idx=\"1\"></span> (hạt sơ cấp, hạt thứ cấp) tạo thành <span class=\"cloze-blank\" data-idx=\"2\"></span>; bên trong sinh các gốc oxy hóa (<code>O₂ → O₂⁻ → H₂O₂</code>) và tiêu hủy VSV bằng các chất kháng khuẩn (<code>HOCl</code>, gốc <code>OH</code>, <code>Fe²⁺</code>, <code>H₂O₂</code>), cuối cùng thải mảnh vụn (<em>debris</em>) ra ngoài tế bào.",
+      "answers": ["Phagosome", "lysosome", "phagolysosome"]
+    },
+    {
+      "id": "ch67-cloze-017",
+      "topic": "Câu 5: : Cơ chế quá trình thực bào, vai trò của Sốt và Viêm cấp không đặ",
+      "lead": "4 triệu chứng kinh điển của viêm cấp & giải thích ( [BỔ SUNG — NGOÀI SLIDE 2026] phần cơ chế)",
+      "priority": 1,
+      "promptHtml": "<strong>4 triệu chứng kinh điển của viêm cấp &amp; giải thích (<code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> phần cơ chế):</strong> Gồm <span class=\"cloze-blank\" data-idx=\"0\"></span> — giãn mạch tăng lưu lượng máu và tăng chuyển hóa gây đỏ và nóng; tăng tính thấm thành mạch làm thoát dịch và bạch cầu ra mô kẽ gây sưng (phù nề); dịch phù chèn ép và các chất trung gian hóa học kích thích đầu mút thần kinh cảm giác gây đau.",
+      "answers": ["sưng, nóng, đỏ, đau"]
+    },
+    {
+      "id": "ch67-cloze-018",
+      "topic": "Câu 6: : Nguyên lý chế tạo, 3 tiêu chuẩn và nguyên tắc sử dụng vaccine",
+      "lead": "Tiêu chuẩn 1 — An toàn",
+      "priority": 1,
+      "promptHtml": "<strong>Tiêu chuẩn 1 — An toàn:</strong> Vaccine phải được kiểm định chặt chẽ 3 yêu cầu: <span class=\"cloze-blank\" data-idx=\"0\"></span> (không nhiễm VSV khác, nhất là VSV gây bệnh), <span class=\"cloze-blank\" data-idx=\"1\"></span> (không lẫn thành phần KN khác gây phản ứng phụ bất lợi) và <span class=\"cloze-blank\" data-idx=\"2\"></span> (liều dùng thấp hơn rất nhiều so với liều gây độc).",
+      "answers": ["vô khuẩn", "thuần khiết", "không độc"]
+    },
+    {
+      "id": "ch67-cloze-019",
+      "topic": "Câu 6: : Nguyên lý chế tạo, 3 tiêu chuẩn và nguyên tắc sử dụng vaccine",
+      "lead": "**Tiêu chuẩn 3 — Có hiệu quả bảo vệ ( Vaccine Efficacy — VE)",
+      "priority": 1,
+      "promptHtml": "**Tiêu chuẩn 3 — Có hiệu quả bảo vệ (<span class=\"cloze-blank\" data-idx=\"0\"></span> — VE):** Được đánh giá ở thử nghiệm lâm sàng giai đoạn 3 (<em>VD:</em> vaccine COVID-19 Pfizer 95%, Moderna 94% trong giảm nguy cơ lây nhiễm virus); khi tiêm rộng rãi trong cộng đồng phải theo dõi thống kê mọi phản ứng phụ và đánh giá hiệu quả bảo vệ.",
+      "answers": ["Vaccine Efficacy"]
+    },
+    {
+      "id": "ch67-cloze-020",
+      "topic": "Câu 6: : Nguyên lý chế tạo, 3 tiêu chuẩn và nguyên tắc sử dụng vaccine",
+      "lead": "Nguyên tắc sử dụng — Phạm vi & tỷ lệ tiêm chủng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên tắc sử dụng — Phạm vi &amp; tỷ lệ tiêm chủng:</strong> Phạm vi tiêm chủng được quy định tùy theo tình hình dịch tễ của từng bệnh; tỷ lệ tiêm chủng trong cộng đồng phải đạt <span class=\"cloze-blank\" data-idx=\"0\"></span>.",
+      "answers": ["trên 80%"]
+    },
+    {
+      "id": "ch67-cloze-021",
+      "topic": "Câu 7: : Phân loại 4 nhóm vaccine chính, ưu/nhược điểm và ví dụ",
+      "lead": "Vaccine VSV sống giảm độc — Ưu, nhược điểm & ví dụ",
+      "priority": 1,
+      "promptHtml": "<strong>Vaccine VSV sống giảm độc — Ưu, nhược điểm &amp; ví dụ:</strong> Ưu điểm: gây miễn dịch mạnh và lâu bền. Nhược điểm: chủng VSV sống giảm độc có thể chuyển dạng trở lại có độc lực và gây bệnh. <em>Ví dụ:</em> Cổ điển từ VSV động vật (virus <span class=\"cloze-blank\" data-idx=\"0\"></span> đậu bò phòng đậu mùa <span class=\"cloze-blank\" data-idx=\"1\"></span>, vaccine BCG từ VK lao bò); từ VSV gây bệnh (vaccine uống bại liệt OPV – Sabin; vaccine tiêm sởi, quai bị, thủy đậu, rubella).",
+      "answers": ["Vaccinia", "Variola"]
+    },
+    {
+      "id": "ch67-cloze-022",
+      "topic": "Câu 7: : Phân loại 4 nhóm vaccine chính, ưu/nhược điểm và ví dụ",
+      "lead": "**Vaccine giải độc tố ( Anatoxin ) — Bản chất & cơ chế",
+      "priority": 1,
+      "promptHtml": "**Vaccine giải độc tố (<span class=\"cloze-blank\" data-idx=\"0\"></span>) — Bản chất &amp; cơ chế:** Sản xuất từ ngoại độc tố của vi khuẩn được làm mất tính độc nhưng vẫn giữ được tính kháng nguyên; kích thích cơ thể sản xuất kháng độc tố là kháng thể có khả năng trung hòa ngoại độc tố.",
+      "answers": ["Anatoxin"]
+    },
+    {
+      "id": "ch67-cloze-023",
+      "topic": "Câu 7: : Phân loại 4 nhóm vaccine chính, ưu/nhược điểm và ví dụ",
+      "lead": "**Vaccine protein kháng nguyên ( Protein subunit ) — Quy trình chế tạo",
+      "priority": 1,
+      "promptHtml": "**Vaccine protein kháng nguyên (<span class=\"cloze-blank\" data-idx=\"0\"></span>) — Quy trình chế tạo:** Sản xuất bằng kỹ thuật tái tổ hợp gen — biến nạp gen mã hóa protein KN quan trọng của VSV gây bệnh vào tế bào vi khuẩn hoặc nấm men lành tính → nuôi cho TB sinh sản nhanh tạo nhiều protein → tách chiết, tinh sạch làm vaccine.",
+      "answers": ["Protein subunit"]
+    },
+    {
+      "id": "ch67-cloze-024",
+      "topic": "Câu 7: : Phân loại 4 nhóm vaccine chính, ưu/nhược điểm và ví dụ",
+      "lead": "Vaccine protein kháng nguyên — Ưu điểm & ví dụ",
+      "priority": 1,
+      "promptHtml": "<strong>Vaccine protein kháng nguyên — Ưu điểm &amp; ví dụ:</strong> Ưu điểm: nâng cao độ an toàn vì vaccine tái tổ hợp chỉ được tạo ra từ một phần hệ gen của VSV gây bệnh. <em>Ví dụ:</em> Vaccine viêm gan B thế hệ 2 — <span class=\"cloze-blank\" data-idx=\"0\"></span>.",
+      "answers": ["Engerix B"]
+    },
+    {
+      "id": "ch67-cloze-025",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Nguyên lý miễn dịch thụ động",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên lý miễn dịch thụ động:</strong> Đưa vào cơ thể kháng thể có nguồn gốc từ người hoặc động vật giúp cơ thể có ngay kháng thể đặc hiệu chống tác nhân gây bệnh; vì là miễn dịch thụ động nên KT chỉ tồn tại trong cơ thể một thời gian ngắn; có hiệu lực đối với các bệnh có cơ chế bảo vệ nhờ <span class=\"cloze-blank\" data-idx=\"0\"></span>.",
+      "answers": ["miễn dịch dịch thể"]
+    },
+    {
+      "id": "ch67-cloze-026",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Nguyên lý phối hợp sử dụng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên lý phối hợp sử dụng:</strong> Khi dùng huyết thanh miễn dịch cần phối hợp với <span class=\"cloze-blank\" data-idx=\"0\"></span> và <span class=\"cloze-blank\" data-idx=\"1\"></span> để tạo miễn dịch chủ động lâu dài cho cơ thể.",
+      "answers": ["kháng sinh diệt khuẩn", "vaccine"]
+    },
+    {
+      "id": "ch67-cloze-027",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Phân loại — Huyết thanh đồng loài",
+      "priority": 1,
+      "promptHtml": "<strong>Phân loại — Huyết thanh đồng loài:</strong> Globulin miễn dịch đặc hiệu chứa KT đặc hiệu của 1 bệnh nhiễm trùng, sản xuất từ máu người đã có miễn dịch (ưu: dung nạp tốt, hiệu lực bảo vệ lâu hơn, gây sốc phản vệ thấp; nhược: khó sản xuất, giá thành cao; <em>VD:</em> <span class=\"cloze-blank\" data-idx=\"0\"></span> — <span class=\"cloze-blank\" data-idx=\"1\"></span>). <code><span class=\"tag-supplement\">[BỔ SUNG — NGOÀI SLIDE 2026]</span></code> Ngoài ra có globulin miễn dịch thông thường chiết xuất từ huyết tương gộp nhiều người khỏe mạnh.",
+      "answers": ["HBIG", "Hepatitis B Immune Globulin"]
+    },
+    {
+      "id": "ch67-cloze-028",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Nguyên tắc sử dụng — Đối tượng, liều lượng & đường dùng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên tắc sử dụng — Đối tượng, liều lượng &amp; đường dùng:</strong> Dùng điều trị và dự phòng cho BN bị nhiễm trùng cấp tính hoặc có nguy cơ cao nhiễm trùng cấp tính cần đưa ngay KT trung hòa tác nhân gây bệnh; liều lượng tùy theo cân nặng, lứa tuổi, mức độ bệnh; đường đưa vào cơ thể là <span class=\"cloze-blank\" data-idx=\"0\"></span>.",
+      "answers": ["tiêm bắp"]
+    },
+    {
+      "id": "ch67-cloze-029",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Nguyên tắc sử dụng — Đề phòng phản ứng",
+      "priority": 1,
+      "promptHtml": "<strong>Nguyên tắc sử dụng — Đề phòng phản ứng:</strong> Bắt buộc hỏi BN đã sử dụng huyết thanh lần nào chưa (đặc biệt chú ý <span class=\"cloze-blank\" data-idx=\"0\"></span>) và <span class=\"cloze-blank\" data-idx=\"1\"></span> trước khi tiêm.",
+      "answers": ["lần thứ 2", "phải thử test da"]
+    },
+    {
+      "id": "ch67-cloze-030",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Phản ứng phụ của huyết thanh",
+      "priority": 1,
+      "promptHtml": "<strong>Phản ứng phụ của huyết thanh:</strong> Tại chỗ (đau, mẩn đỏ — hết sau vài ngày, không nguy hiểm). Toàn thân — <span class=\"cloze-blank\" data-idx=\"0\"></span>: có thể xảy ra sau tiêm lần đầu <span class=\"cloze-blank\" data-idx=\"1\"></span>, ngay sau khi tiêm hoặc sau tiêm lần 2; triệu chứng gồm <strong>khó thở, ngứa và nổi mề đay toàn thân, đau bụng, bí đái</strong> → cần xử trí cấp cứu kịp thời.",
+      "answers": ["sốc huyết thanh", "10–14 ngày"]
+    },
+    {
+      "id": "ch67-cloze-031",
+      "topic": "Câu 8: : Huyết thanh miễn dịch & phân biệt với vaccine",
+      "lead": "Phân biệt cơ bản Huyết thanh vs Vaccine",
+      "priority": 1,
+      "promptHtml": "<strong>Phân biệt cơ bản Huyết thanh vs Vaccine:</strong> Huyết thanh đưa <span class=\"cloze-blank\" data-idx=\"0\"></span> tạo <span class=\"cloze-blank\" data-idx=\"1\"></span>, có tác dụng ngay nhưng ngắn hạn, dùng điều trị/dự phòng cấp tính và nguy cơ sốc phản vệ cao hơn; Vaccine đưa <span class=\"cloze-blank\" data-idx=\"2\"></span> tạo <strong>MD chủ động</strong>, hình thành chậm hơn nhưng lâu bền, tạo MD cộng đồng và dùng dự phòng chủ yếu.",
+      "answers": ["kháng thể", "MD thụ động", "kháng nguyên"]
+    },
+    {
+      "id": "ch67-cloze-032",
+      "topic": "Câu 9: : Kháng nguyên vi khuẩn & 3 ứng dụng thực tế",
+      "lead": "2 tính chất cơ bản của kháng nguyên",
+      "priority": 2,
+      "promptHtml": "<strong>2 tính chất cơ bản của kháng nguyên:</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> (khả năng kích thích cơ thể tạo đáp ứng MD sinh kháng thể hoặc lympho T đặc hiệu) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (chỉ phản ứng đặc hiệu với kháng thể hoặc thụ thể lympho tương ứng thông qua quyết định KN/epitop).",
+      "answers": ["Tính sinh miễn dịch", "Tính đặc hiệu"]
+    },
+    {
+      "id": "ch67-cloze-033",
+      "topic": "Câu 9: : Kháng nguyên vi khuẩn & 3 ứng dụng thực tế",
+      "lead": "Ngoại độc tố",
+      "priority": 2,
+      "promptHtml": "<strong>Ngoại độc tố:</strong> Bản chất protein, tính sinh miễn dịch mạnh; xử lý formalin/nhiệt làm mất tính độc nhưng giữ nguyên tính KN tạo giải độc tố (<span class=\"cloze-blank\" data-idx=\"0\"></span>), kích thích tạo kháng độc tố trung hòa đặc hiệu.",
+      "answers": ["anatoxin"]
+    },
+    {
+      "id": "ch67-cloze-034",
+      "topic": "Câu 9: : Kháng nguyên vi khuẩn & 3 ứng dụng thực tế",
+      "lead": "Ứng dụng thực tế 1 & 2 (khớp barème K76)",
+      "priority": 2,
+      "promptHtml": "<strong>Ứng dụng thực tế 1 &amp; 2 (khớp barème K76):</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> bằng cấu trúc kháng nguyên (định typ huyết thanh O, K, H) và <span class=\"cloze-blank\" data-idx=\"1\"></span> bằng kỹ thuật phát hiện kháng nguyên trực tiếp trong bệnh phẩm.",
+      "answers": ["Phân loại VSV", "chẩn đoán VSV"]
+    },
+    {
+      "id": "ch67-cloze-035",
+      "topic": "Câu 9: : Kháng nguyên vi khuẩn & 3 ứng dụng thực tế",
+      "lead": "Ứng dụng thực tế 3 (khớp barème K76)",
+      "priority": 2,
+      "promptHtml": "<strong>Ứng dụng thực tế 3 (khớp barème K76):</strong> <span class=\"cloze-blank\" data-idx=\"0\"></span> nhờ tuyển chọn các kháng nguyên bảo vệ đặc hiệu, an toàn.",
+      "answers": ["Nghiên cứu, bào chế vaccine phòng bệnh"]
+    },
+    {
+      "id": "ch67-cloze-036",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "So sánh bản chất MD tự nhiên vs MD đặc hiệu",
+      "priority": 3,
+      "promptHtml": "<strong>So sánh bản chất MD tự nhiên vs MD đặc hiệu:</strong> MD tự nhiên sẵn có, mang tính di truyền, đáp ứng ngay, không đặc hiệu từng KN và không có trí nhớ miễn dịch; MD đặc hiệu là miễn dịch mắc phải sau tiếp xúc KN/vaccine, đặc hiệu cao với từng KN, khởi phát chậm hơn nhưng có <span class=\"cloze-blank\" data-idx=\"0\"></span> giúp đáp ứng thứ phát rất mạnh.",
+      "answers": ["trí nhớ miễn dịch"]
+    },
+    {
+      "id": "ch67-cloze-037",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "So sánh thành phần thực hiện",
+      "priority": 3,
+      "promptHtml": "<strong>So sánh thành phần thực hiện:</strong> MD tự nhiên thực hiện qua 5 hàng rào (vật lý, hóa học, thể dịch [IFN, bổ thể], tế bào [thực bào, NK], vi sinh vật), sốt và viêm cấp; MD đặc hiệu thực hiện bởi hai nhánh chuyên biệt là <span class=\"cloze-blank\" data-idx=\"0\"></span> (MD dịch thể) và <span class=\"cloze-blank\" data-idx=\"1\"></span> (MD tế bào).",
+      "answers": ["lympho B – kháng thể", "lympho T – cytokin"]
+    },
+    {
+      "id": "ch67-cloze-038",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "Miễn dịch dịch thể — Cơ chế tạo kháng thể",
+      "priority": 3,
+      "promptHtml": "<strong>Miễn dịch dịch thể — Cơ chế tạo kháng thể:</strong> Tế bào lympho B nhận diện KN đặc hiệu → tăng sinh và biệt hóa thành <span class=\"cloze-blank\" data-idx=\"0\"></span> tiết 5 lớp kháng thể (IgG, IgM, IgA, IgE, IgD) và tạo tế bào B nhớ.",
+      "answers": ["tương bào"]
+    },
+    {
+      "id": "ch67-cloze-039",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "Miễn dịch tế bào — Nguồn gốc & phân nhóm lympho T",
+      "priority": 3,
+      "promptHtml": "<strong>Miễn dịch tế bào — Nguồn gốc &amp; phân nhóm lympho T:</strong> Sinh ra từ tế bào gốc tủy xương, di chuyển tới <span class=\"cloze-blank\" data-idx=\"0\"></span> để biệt hóa trưởng thành; gồm 2 dưới nhóm chính là lympho T hỗ trợ (<span class=\"cloze-blank\" data-idx=\"1\"></span>) và lympho T độc tế bào (<span class=\"cloze-blank\" data-idx=\"2\"></span>).",
+      "answers": ["tuyến ức", "Th CD4+", "Tc CD8+"]
+    },
+    {
+      "id": "ch67-cloze-040",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "Phân tử MHC lớp I & trình diện KN nội bào",
+      "priority": 3,
+      "promptHtml": "<strong>Phân tử MHC lớp I &amp; trình diện KN nội bào:</strong> Gồm chuỗi nặng α gắn với β2-microglobulin, hiện diện trên hầu hết tế bào có nhân; có chức năng trình diện peptid <span class=\"cloze-blank\" data-idx=\"0\"></span> (virus, VK nội bào) cho <span class=\"cloze-blank\" data-idx=\"1\"></span>.",
+      "answers": ["KN protein nội bào", "lympho T CD8+"]
+    },
+    {
+      "id": "ch67-cloze-041",
+      "topic": "Câu 10: : So sánh MD tự nhiên vs MD đặc hiệu, vai trò Lympho T và MHC",
+      "lead": "Phân tử MHC lớp II & trình diện KN ngoại bào",
+      "priority": 3,
+      "promptHtml": "<strong>Phân tử MHC lớp II &amp; trình diện KN ngoại bào:</strong> Gồm 2 chuỗi xuyên màng α và β, chỉ hiện diện trên các tế bào trình diện KN chuyên nghiệp (APC: đại thực bào, tế bào tua, lympho B); có chức năng trình diện peptid <span class=\"cloze-blank\" data-idx=\"0\"></span> cho <span class=\"cloze-blank\" data-idx=\"1\"></span>.",
+      "answers": ["KN ngoại bào", "lympho T CD4+"]
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "title": "3.1. Vaccine (Trang 1–16)",
+      "headers": ["Tháng tuổi", "Vaccine cần tiêm", "Mũi tiêm cụ thể"],
+      "rows": [
+        [
+          "<strong>Sơ sinh (càng sớm càng tốt)</strong>",
+          "BCG (phòng lao); Viêm gan B",
+          "Lao: 1 mũi; Viêm gan B: mũi 1"
+        ],
+        [
+          "<strong>2 tháng</strong>",
+          "Bại liệt; Bạch hầu – ho gà – uốn ván; Viêm gan B",
+          "Bại liệt: lần 1; BH–HG–UV: mũi 1; Viêm gan B: mũi 2"
+        ],
+        [
+          "<strong>3 tháng</strong>",
+          "Bại liệt; Bạch hầu – ho gà – uốn ván",
+          "Bại liệt: lần 2; BH–HG–UV: mũi 2"
+        ],
+        [
+          "<strong>4 tháng</strong>",
+          "Bại liệt; Bạch hầu – ho gà – uốn ván; Viêm gan B",
+          "Bại liệt: lần 3; BH–HG–UV: mũi 3; Viêm gan B: mũi 3"
+        ],
+        [
+          "<strong>9 tháng</strong>",
+          "Sởi",
+          "Mũi 1: 9 tháng; Mũi 2: tiêm nhắc trong chiến dịch"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-2",
+      "title": "Bảng 5.1. So sánh 4 hình thái nhiễm trùng (chuẩn slide 2026)",
+      "headers": [
+        "Tiêu chí",
+        "Bệnh nhiễm trùng (Cấp / Mạn)",
+        "Nhiễm trùng thể ẩn",
+        "Nhiễm trùng tiềm tàng",
+        "Nhiễm trùng chậm"
+      ],
+      "rows": [
+        [
+          "<strong>Triệu chứng lâm sàng</strong>",
+          "Rõ rệt, rầm rộ (cấp) hoặc kéo dài không rõ rệt (mạn)",
+          "<strong>Không</strong> có dấu hiệu lâm sàng",
+          "Không có triệu chứng lúc cư trú; bùng phát khi <strong>giảm sức đề kháng</strong>",
+          "Ủ bệnh rất dài (<strong>7–10 năm</strong>), tiến triển chậm"
+        ],
+        [
+          "<strong>Tìm thấy VSV / XN</strong>",
+          "Tìm thấy VSV gây bệnh trong bệnh phẩm",
+          "Có hoặc không thấy VSV; có thay đổi máu, MD",
+          "Cư trú ở cơ quan (VD: hạch TK giao cảm) ở thể không hoạt động",
+          "Virus tồn tại kéo dài trong cơ thể"
+        ],
+        [
+          "<strong>Diễn biến / Dịch tễ</strong>",
+          "Cấp: khỏi hẳn hoặc chuyển mạn (VGB 5–10%)",
+          "Không nguy hiểm BN, tự khỏi nhưng <strong>là nguồn lây</strong>",
+          "Tái hoạt động gây nhiều đợt tái phát ở BN suy giảm MD",
+          "Gây tổn thương nặng dần, kéo dài"
+        ],
+        [
+          "<strong>Ví dụ chuẩn slide</strong>",
+          "Cấp: cúm A, VGB cấp; Mạn: lao, phong, giang mai, VGB mạn",
+          "Viêm gan A thể ẩn; thương hàn, lỵ thể ẩn",
+          "<em>Varicella–Zoster</em> (thủy đậu → Zona); <em>Herpes simplex</em> môi miệng",
+          "Điển hình: <strong>HIV</strong>"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-3",
+      "title": "Bảng 5.2. So sánh Nội độc tố vs Ngoại độc tố [BỔ SUNG — NGOÀI SLIDE 2026]",
+      "headers": [
+        "Đặc điểm so sánh",
+        "Ngoại độc tố (<em>Exotoxin</em>)",
+        "Nội độc tố (<em>Endotoxin</em>)"
+      ],
+      "rows": [
+        [
+          "<strong>Nguồn gốc VK</strong>",
+          "VK Gram (+) và một số VK Gram (−)",
+          "Chỉ ở vách <strong>VK Gram (−)</strong>"
+        ],
+        [
+          "<strong>Cách giải phóng</strong>",
+          "Do VK sống tiết chủ động ra môi trường",
+          "Giải phóng khi VK chết và <strong>ly giải vách TB</strong>"
+        ],
+        [
+          "<strong>Bản chất hóa học</strong>",
+          "<strong>Protein</strong> (polypeptid)",
+          "<strong>Lipopolysaccharid (LPS)</strong> — phần Lipid A gây độc"
+        ],
+        [
+          "<strong>Độ bền nhiệt</strong>",
+          "<strong>Kém bền nhiệt</strong> (thường bất hoạt ở 60–80°C)",
+          "<strong>Bền nhiệt</strong> (chịu được &gt;100°C)"
+        ],
+        [
+          "<strong>Độc lực &amp; tác động</strong>",
+          "<strong>Rất mạnh</strong>, đặc hiệu cơ quan đích (thần kinh, ruột...)",
+          "<strong>Yếu hơn</strong>, tác động chung (sốt, sốc nội độc tố, đông máu rải rác)"
+        ],
+        [
+          "<strong>Tính kháng nguyên</strong>",
+          "<strong>Rất mạnh</strong> → tạo kháng độc tố trung hòa hiệu quả",
+          "<strong>Yếu</strong> → kháng thể trung hòa kém"
+        ],
+        [
+          "<strong>Tạo giải độc tố (Anatoxin)</strong>",
+          "<strong>Có</strong> (xử lý formalin/nhiệt làm mất độc, giữ tính KN)",
+          "<strong>Không</strong> tạo được giải độc tố"
+        ],
+        [
+          "<strong>Ví dụ điển hình</strong>",
+          "Độc tố bạch hầu, uốn ván, tả, botulinum",
+          "LPS của <em>E. coli</em>, <em>Salmonella</em>, não mô cầu"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-4",
+      "title": "Bảng 5.3. Tóm tắt 5 hàng rào miễn dịch tự nhiên (chuẩn slide 2026)",
+      "headers": [
+        "STT",
+        "Hàng rào",
+        "Thành phần chính",
+        "Cơ chế bảo vệ cốt lõi"
+      ],
+      "rows": [
+        [
+          "<strong>1</strong>",
+          "<strong>Vật lý</strong>",
+          "Da (biểu mô ken chặt, sừng hóa chứa keratin); Niêm mạc (tiêu hóa, hô hấp, tiết niệu, sinh dục)",
+          "Ngăn cách nội môi; màng bảo vệ ngăn VSV bám; nước mắt, nước bọt, nước tiểu tạo dòng rửa trôi VSV"
+        ],
+        [
+          "<strong>2</strong>",
+          "<strong>Hóa học</strong>",
+          "Độ acid da; dịch vị pH 1–2; lysozym (nước mắt, nước bọt, nước mũi); lactoferrin, transferrin",
+          "Ức chế/tiêu diệt VSV bằng acid; lysozym ức chế tổng hợp thành TB VK Gram (+); gắn sắt làm giảm sắt tự do trong máu"
+        ],
+        [
+          "<strong>3</strong>",
+          "<strong>Thể dịch</strong>",
+          "Interferon (IFN); Hệ thống bổ thể",
+          "IFN kháng virus không đặc hiệu, hoạt hóa NK, chống TB ung thư; Bổ thể gây tổn thương thành TB → tan bào, gây viêm, tăng thực bào"
+        ],
+        [
+          "<strong>4</strong>",
+          "<strong>Tế bào</strong>",
+          "Tiểu thực bào (BC đa nhân trung tính); Đại thực bào (BC mono) từ TB gốc tủy xương",
+          "Quá trình thực bào 3 giai đoạn: <strong>Gắn</strong> (hóa ứng động) → <strong>Nuốt</strong> (<em>phagosome</em>) → <strong>Tiêu</strong> (<em>phagolysosome</em>, gốc oxy hóa <code>O₂⁻</code>, <code>H₂O₂</code>, <code>HOCl</code>, <code>OH</code>, <code>Fe²⁺</code>) → thải mảnh vụn"
+        ],
+        [
+          "<strong>5</strong>",
+          "<strong>Vi sinh vật</strong>",
+          "Vi khuẩn chí (đường tiêu hóa, da, miệng, hô hấp, sinh dục)",
+          "Cạnh tranh vị trí bám &amp; thức ăn, giảm nồng độ O₂, tiết chất bất lợi cho VSV lạ; mất cân bằng → VSV cơ hội"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-5",
+      "title": "Bảng 5.4. So sánh Vaccine vs Huyết thanh miễn dịch & Tóm tắt 4 nhóm Vaccine",
+      "headers": ["Tiêu chí", "Vaccine", "Huyết thanh miễn dịch"],
+      "rows": [
+        [
+          "<strong>Chất đưa vào cơ thể</strong>",
+          "<strong>Kháng nguyên</strong> (từ VSV gây bệnh hoặc gần giống)",
+          "<strong>Kháng thể</strong> (từ người hoặc động vật)"
+        ],
+        [
+          "<strong>Loại miễn dịch tạo ra</strong>",
+          "Miễn dịch đặc hiệu <strong>chủ động</strong> (+ MD cộng đồng)",
+          "Miễn dịch đặc hiệu <strong>thụ động</strong> (hiệu lực với bệnh nhờ MD dịch thể)"
+        ],
+        [
+          "<strong>Thời gian khởi phát &amp; duy trì</strong>",
+          "Hình thành chậm (cần thời gian đáp ứng) nhưng <strong>lâu bền</strong>",
+          "Có hiệu lực <strong>ngay lập tức</strong> nhưng tồn tại <strong>ngắn</strong>"
+        ],
+        [
+          "<strong>Mục đích sử dụng chính</strong>",
+          "<strong>Dự phòng</strong> chủ động cho cộng đồng (&gt;80% bao phủ)",
+          "<strong>Điều trị &amp; dự phòng khẩn cấp</strong> nhiễm trùng cấp tính (phối hợp KS + vaccine)"
+        ],
+        [
+          "<strong>Nguy cơ sốc phản vệ</strong>",
+          "Rất thấp",
+          "Cao hơn rõ rệt (nhất là huyết thanh khác loài từ ngựa, tiêm lần 2 → <strong>bắt buộc test da</strong>)"
+        ]
+      ]
+    },
+    {
+      "id": "tbl-6",
+      "title": "Bảng 5.4. So sánh Vaccine vs Huyết thanh miễn dịch & Tóm tắt 4 nhóm Vaccine",
+      "headers": [
+        "Phân nhóm",
+        "Bản chất chế tạo",
+        "Ưu điểm",
+        "Nhược điểm",
+        "Ví dụ chuẩn slide"
+      ],
+      "rows": [
+        [
+          "<strong>1. Bất hoạt nguyên TB</strong>",
+          "Nuôi cấy VSV → giết bằng nhiệt/hóa chất lấy huyền dịch",
+          "Ổn định, an toàn; tạo KT với nhiều KN",
+          "Hiệu lực MD không cao, phải tiêm nhắc lại",
+          "Vaccine VK tả uống (VN sản xuất)"
+        ],
+        [
+          "<strong>2. Sống giảm độc</strong>",
+          "Chủng VSV gây bệnh/giống KN còn sống nhưng giảm độc lực",
+          "Gây nhiễm khuẩn tự nhiên → MD <strong>mạnh và lâu bền</strong>",
+          "Có thể <strong>chuyển dạng trở lại có độc lực</strong> gây bệnh",
+          "<em>Vaccinia</em> (đậu bò), BCG (lao bò); OPV (Sabin), sởi, quai bị, thủy đậu, rubella"
+        ],
+        [
+          "**3. Giải độc tố (<em>Anatoxin</em>)**",
+          "Ngoại độc tố làm mất tính độc, giữ nguyên tính KN",
+          "Kích thích tạo kháng độc tố trung hòa ngoại độc tố tốt",
+          "Chỉ dùng cho bệnh gây bởi ngoại độc tố",
+          "Bạch hầu, ho gà, uốn ván <em>(xem lưu ý mục 3.1)</em>"
+        ],
+        [
+          "**4. Protein KN (<em>Subunit</em>)**",
+          "Tái tổ hợp gen mã hóa protein KN trong VK/nấm men → tinh sạch",
+          "<strong>Độ an toàn rất cao</strong> (chỉ dùng 1 phần hệ gen VSV)",
+          "Quy trình kỹ thuật cao <em>(cần tiêm đủ liều/tá chất)</em>",
+          "Vaccine viêm gan B thế hệ 2 — <strong>Engerix B</strong>"
+        ]
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ch67-mcq-01",
+      "topic": "4 hình thái nhiễm trùng: Cấp & Mạn tính",
+      "priority": 1,
+      "question": "Theo slide 2026, tỷ lệ viêm gan B cấp tính chuyển thành mạn tính và đặc điểm nhóm tác nhân gây nhiễm trùng mạn tính là gì?",
+      "options": [
+        "Khoảng 30–50% chuyển mạn tính; bệnh mạn tính chỉ do vi khuẩn ngoại bào sinh ngoại độc tố gây ra",
+        "Khoảng 5–10% chuyển mạn tính; bệnh mạn tính kéo dài, triệu chứng không rõ rệt, thường do VSV nội tế bào",
+        "Dưới 1% chuyển mạn tính; bệnh mạn tính luôn có triệu chứng rầm rộ sưng, nóng, đỏ, đau và tự khỏi nhanh",
+        "Khoảng 50–70% chuyển mạn tính; bệnh mạn tính không bao giờ tìm thấy VSV gây bệnh trong bệnh phẩm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Slide 2026 nhấn mạnh 2 thể của bệnh nhiễm trùng: cấp tính (rầm rộ, ngắn hạn; VD cúm A, viêm gan B cấp có 5–10% chuyển mạn tính) và mạn tính (kéo dài, triệu chứng không rõ rệt, thường do VSV nội tế bào như lao, phong, giang mai hoặc từ cấp chuyển thể như VGB)."
+    },
+    {
+      "id": "ch67-mcq-02",
+      "topic": "Phân biệt Thể ẩn, Tiềm tàng & Nhiễm trùng chậm",
+      "priority": 1,
+      "question": "Phát biểu nào phân biệt ĐÚNG giữa nhiễm trùng thể ẩn, tiềm tàng và nhiễm trùng chậm theo slide 2026?",
+      "options": [
+        "Thể ẩn do HIV gây ra với thời gian ủ bệnh 7–10 năm; tiềm tàng luôn tự khỏi và không bao giờ tái phát",
+        "Tiềm tàng không có dấu hiệu lâm sàng, tự khỏi hoàn toàn (viêm gan A, lỵ); thể ẩn tái hoạt khi suy giảm MD",
+        "Thể ẩn không triệu chứng, tự khỏi nhưng là nguồn lây (VGA, thương hàn, lỵ); tiềm tàng tái hoạt khi giảm sức đề kháng (VZV → Zona); chậm ủ bệnh 7–10 năm (HIV)",
+        "Nhiễm trùng chậm là dạng cấp tính tiến triển sau 48 giờ; thể ẩn là trạng thái virus thủy đậu ngủ yên ở hạch TK"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bẫy rất hay nhầm: thể ẩn tự khỏi nhưng là nguồn lây (VGA, thương hàn, lỵ thể ẩn); tiềm tàng nằm yên trong cơ quan rồi tái hoạt khi suy giảm MD (VZV gây thủy đậu → cư trú hạch TK giao cảm → Zona; HSV tái phát); nhiễm trùng chậm ủ bệnh 7–10 năm (HIV)."
+    },
+    {
+      "id": "ch67-mcq-03",
+      "topic": "Khái niệm độc lực & Đơn vị đo",
+      "priority": 1,
+      "question": "Phát biểu nào ĐÚNG về khái niệm độc lực và hai đơn vị đo độc lực MLD, LD50 theo slide 2026?",
+      "options": [
+        "Độc lực gắn với đối tượng cụ thể; MLD là liều chết tối thiểu gây chết 1 lô ĐVTN, LD50 gây chết 50% ĐVTN",
+        "Độc lực của một VSV là hằng số giống hệt nhau trên mọi loài; LD50 là liều gây chết 100% ĐVTN",
+        "MLD là liều gây bệnh tối thiểu không làm chết ĐVTN; LD50 là liều kháng sinh diệt 50% vi khuẩn",
+        "Mọi VSV gây bệnh chỉ gây bệnh trên duy nhất một loài, không có VSV nào gây bệnh cả người và động vật"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slide 2026: độc lực luôn gắn với đối tượng cụ thể (đa số gây bệnh 1 loài; một số gây bệnh cả người và động vật với mức độ khác nhau như dịch hạch, than). Đơn vị đo gồm MLD (liều chết tối thiểu gây chết 1 lô ĐVTN) và LD50 (liều độc tố gây chết 50% ĐVTN)."
+    },
+    {
+      "id": "ch67-mcq-04",
+      "topic": "Phân biệt Ngoại độc tố vs Nội độc tố",
+      "priority": 1,
+      "question": "So sánh Ngoại độc tố (Exotoxin) và Nội độc tố (Endotoxin), nhận định nào sau đây CHÍNH XÁC?",
+      "options": [
+        "Ngoại độc tố bền nhiệt (>100°C), bản chất LPS và chỉ giải phóng khi vi khuẩn Gram (−) chết ly giải",
+        "Nội độc tố bản chất protein, tính kháng nguyên rất mạnh và xử lý formalin tạo được giải độc tố (anatoxin)",
+        "Cả ngoại độc tố và nội độc tố đều do vi khuẩn sống chủ động tiết ra và đều chế tạo được vaccine anatoxin",
+        "Ngoại độc tố là protein, kém bền nhiệt, tạo được anatoxin; Nội độc tố là LPS ở vách Gram (−), bền nhiệt, không tạo anatoxin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Đối chiếu bảng so sánh chuẩn (bổ sung ngoài slide 2026): ngoại độc tố (protein, VK sống Gram+ và một số Gram− tiết, kém bền nhiệt 60–80°C, độc rất mạnh/đặc hiệu đích, tính KN mạnh, tạo anatoxin) khác hoàn toàn nội độc tố (LPS/Lipid A ở vách Gram− giải phóng khi vỡ TB, bền nhiệt >100°C, độc yếu hơn, tính KN yếu, không tạo anatoxin)."
+    },
+    {
+      "id": "ch67-mcq-05",
+      "topic": "Enzym ngoại bào có độc lực của vi khuẩn",
+      "priority": 1,
+      "question": "Nhận định nào phân biệt ĐÚNG vai trò của Coagulase và Fibrinolysin trong 5 enzym ngoại bào chuẩn slide 2026?",
+      "options": [
+        "Coagulase biến plasminogen thành plasmin làm tan cục máu đông giúp VK lan tràn; Fibrinolysin làm đông huyết tương",
+        "Coagulase làm đông huyết tương (tạo fibrin bảo vệ chống thực bào, KS); Fibrinolysin làm tan sợi huyết giúp VK lan tràn",
+        "Coagulase phân hủy acid hyaluronic mô liên kết giúp VK xâm nhập sâu; Fibrinolysin phá hủy vòng kháng sinh β-lactam",
+        "Cả Coagulase và Fibrinolysin đều có tác dụng duy nhất là làm tan hồng cầu tương tự như enzym Hemolysin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy rất dễ đảo ngược: Coagulase (biến fibrinogen → fibrin) tạo lớp bảo vệ chống thực bào và kháng sinh, còn Fibrinolysin (biến plasminogen → plasmin) làm tan sợi huyết giúp VK lan tràn; cùng Hyaluronidase (hủy acid hyaluronic), Hemolysin (tan hồng cầu) và Beta-lactamase (phá hủy KS)."
+    },
+    {
+      "id": "ch67-mcq-06",
+      "topic": "Kháng nguyên bề mặt & Né tránh miễn dịch",
+      "priority": 1,
+      "question": "Trong các yếu tố chống thực bào và né tránh miễn dịch của vi khuẩn theo slide 2026, cặp ghép nào ĐÚNG?",
+      "options": [
+        "Tụ cầu tiết protease phá hủy kháng thể; Phế cầu và Não mô cầu tiết protein A để chống thực bào",
+        "Vi khuẩn thương hàn có vỏ protein A chống thực bào; Phế cầu có kháng nguyên Vi bảo vệ khỏi kháng sinh",
+        "Thương hàn có KN Vi và Phế cầu có vỏ polysaccharid chống thực bào; Tụ cầu tiết protein A, Phế cầu/Não mô cầu tiết protease",
+        "Tất cả vi khuẩn né tránh miễn dịch bằng cách sống hoàn toàn ngoại bào và không bao giờ đổi kháng nguyên bề mặt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bẫy kinh điển trên slide 2026: tụ cầu tiết protein A (không phải protease!), còn phế cầu và não mô cầu mới tiết protease phá hủy kháng thể; VK thương hàn có KN bề mặt Vi (virulence) và phế cầu có vỏ polysaccharid chống thực bào."
+    },
+    {
+      "id": "ch67-mcq-07",
+      "topic": "Nhiễm trùng bệnh viện: Khái niệm & Nguồn lây",
+      "priority": 1,
+      "question": "Theo định nghĩa chuẩn slide 2026, nhiễm trùng bệnh viện (NTBV) xuất hiện sau mốc thời gian nào và nguồn nội sinh là gì?",
+      "options": [
+        "Sau nhập viện 48 giờ; nguồn nội sinh là VK ký sinh sẵn trên BN chuyển gây bệnh cơ hội (Klebsiella, Pseudomonas)",
+        "Sau nhập viện 12 giờ; nguồn nội sinh chủ yếu là virus HAV, HBV, HIV lây qua dụng cụ phẫu thuật chưa vô khuẩn",
+        "Sau nhập viện 7 ngày; nguồn ngoại sinh là các VK ký sinh sẵn trên da bệnh nhân tự xâm nhập vào đường máu",
+        "Trong vòng 6 giờ đầu nhập viện; NTBV chỉ gồm nhiễm trùng ngoại khoa, không bao gồm các bệnh truyền nhiễm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mốc vàng định nghĩa NTBV trên slide 2026 là sau khi nhập viện 48 giờ; nguồn ngoại sinh từ môi trường/dụng cụ/người xung quanh (tụ cầu, E. coli, P. aeruginosa, HAV, HBV, HIV), còn nguồn nội sinh là VK ký sinh sẵn trên BN chuyển thành cơ hội (Klebsiella, Pseudomonas...)."
+    },
+    {
+      "id": "ch67-mcq-08",
+      "topic": "Nhiễm trùng bệnh viện: Đối tượng nguy cơ & Phòng ngừa",
+      "priority": 1,
+      "question": "Về 6 đối tượng nguy cơ và 4 nguyên tắc phòng ngừa nhiễm trùng bệnh viện theo đúng slide 2026, phát biểu nào ĐÚNG?",
+      "options": [
+        "Chỉ có bệnh nhân phẫu thuật và bỏng là đối tượng nguy cơ; nhân viên bệnh viện không thuộc nhóm nguy cơ NTBV",
+        "Nguyên tắc phòng ngừa trọng tâm là dùng kháng sinh phổ rộng liều cao dự phòng đồng loạt cho mọi BN mới vào viện",
+        "Đối tượng nguy cơ chỉ gồm trẻ suy dinh dưỡng và người cao tuổi, không gồm BN mắc bệnh mạn tính nằm lâu ngày",
+        "Nhân viên bệnh viện thuộc 6 nhóm nguy cơ; 4 nguyên tắc là khử trùng dụng cụ, sạch môi trường, tăng đề kháng, dùng KS hợp lý"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bẫy hay thiếu trong bài thi: nhân viên bệnh viện là 1 trong 6 nhóm đối tượng nguy cơ NTBV (cùng người suy giảm MD, BN phẫu thuật, BN bỏng, BN mạn tính nằm lâu, trẻ suy dinh dưỡng/còi xương); 4 nguyên tắc phòng ngừa: khử trùng tốt dụng cụ y tế, làm trong sạch môi trường BV, tăng cường sức đề kháng BN và sử dụng KS hợp lý."
+    },
+    {
+      "id": "ch67-mcq-09",
+      "topic": "5 hàng rào MDTN: Hàng rào hóa học vs thể dịch",
+      "priority": 1,
+      "question": "Theo phân chia chuẩn của slide 2026 về 5 hàng rào miễn dịch tự nhiên, tập hợp nào thuộc HÀNG RÀO HÓA HỌC?",
+      "options": [
+        "Interferon (IFN) cảm ứng từ bạch cầu và hệ thống protein bổ thể hoạt hóa theo trình tự trong huyết thanh",
+        "Độ acid da, dịch vị pH 1–2, lysozym (ức chế tổng hợp thành VK Gram +) và lactoferrin, transferrin gắn sắt",
+        "Lớp biểu mô da ken chặt sừng hóa chứa keratin và dòng nước mắt, nước bọt, nước tiểu rửa trôi VSV",
+        "Tiểu thực bào (bạch cầu đa nhân trung tính), đại thực bào (bạch cầu mono) và vi khuẩn chí đường ruột"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy hay gộp nhầm: theo chuẩn slide 2026, Hàng rào hóa học gồm pH da, dịch vị pH 1–2, lysozym và lactoferrin/transferrin (giảm sắt tự do); còn Interferon và Bổ thể thuộc Hàng rào thể dịch."
+    },
+    {
+      "id": "ch67-mcq-10",
+      "topic": "5 hàng rào MDTN: Thể dịch & Vi sinh vật",
+      "priority": 1,
+      "question": "Phát biểu nào ĐÚNG về Hàng rào thể dịch (Interferon, Bổ thể) và Hàng rào vi sinh vật theo slide 2026?",
+      "options": [
+        "Interferon chỉ kháng đặc hiệu duy nhất một chủng virus và hoàn toàn không có tác dụng trên tế bào ung thư",
+        "Bổ thể là một loại đường đơn có chức năng duy nhất là làm giảm nồng độ sắt tự do trong máu để ức chế VSV",
+        "Interferon vừa kháng virus không đặc hiệu (hoạt hóa NK) vừa chống TB ung thư; mất cân bằng vi khuẩn chí gây VSV cơ hội",
+        "Vi khuẩn chí cư trú ở đường tiêu hóa làm tăng nồng độ oxy tại chỗ để giúp các vi sinh vật lạ bám dính dễ hơn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 2026: IFN là glycoprotein cảm ứng vừa kháng virus không đặc hiệu (ngăn virus nhân lên, hoạt hóa NK) vừa chống tế bào ung thư (ức chế phân bào/trưởng thành); Bổ thể gây tổn thương thành TB → tan bào, gây viêm, tăng thực bào; Hàng rào VSV cạnh tranh vị trí bám, thức ăn, giảm O₂, mất cân bằng sẽ sinh VSV gây bệnh cơ hội."
+    },
+    {
+      "id": "ch67-mcq-11",
+      "topic": "Quá trình thực bào: Tế bào & 3 giai đoạn",
+      "priority": 1,
+      "question": "Phân biệt hai loại tế bào thực bào và diễn biến 3 giai đoạn thực bào theo sơ đồ slide 2026, phương án nào ĐÚNG?",
+      "options": [
+        "Tiểu thực bào là BC đa nhân trung tính, đại thực bào là BC mono; 3 bước: Gắn → Nuốt (phagosome) → Tiêu (phagolysosome, gốc oxy hóa)",
+        "Tiểu thực bào là BC mono, đại thực bào là BC đa nhân trung tính; giai đoạn Nuốt tạo phagolysosome còn Tiêu tạo phagosome",
+        "Cả tiểu thực bào và đại thực bào đều biệt hóa tại tuyến ức; giai đoạn Tiêu chỉ dùng kháng thể IgG, không sinh gốc oxy hóa",
+        "Quá trình thực bào chỉ gồm 2 giai đoạn Gắn và Nuốt, vi khuẩn sau đó tồn tại nguyên vẹn trong phagosome rồi tự phân hủy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Không nhầm tiểu thực bào (BC đa nhân trung tính — microphage) với đại thực bào (BC mono — macrophage, đều biệt hóa từ TB gốc tủy xương). Ghi nhớ đủ 3 bước: Gắn (chemotactic factors) → Nuốt (phagosome) → Tiêu (hòa màng lysosome tạo phagolysosome, sinh O₂ → O₂⁻ → H₂O₂, HOCl, gốc OH, Fe²⁺ và thải debris)."
+    },
+    {
+      "id": "ch67-mcq-12",
+      "topic": "Vai trò bảo vệ của Sốt & Viêm cấp không đặc hiệu",
+      "priority": 1,
+      "question": "Ba cơ chế bảo vệ của sốt (>37°C) và mục đích của phản ứng viêm cấp không đặc hiệu theo slide 2026 là gì?",
+      "options": [
+        "Sốt làm tăng nồng độ sắt tự do trong máu và giảm hoạt tính interferon; viêm cấp giúp VSV lan nhanh toàn thân",
+        "Sốt làm giảm tốc độ mọi phản ứng enzym phân hủy VSV; viêm cấp có 3 triệu chứng kinh điển là lạnh, tái và tê bì",
+        "Sốt tiêu diệt trực tiếp mọi VSV ở 38°C; viêm cấp là đáp ứng đặc hiệu chỉ xuất hiện ở lần nhiễm thứ hai nhờ trí nhớ MD",
+        "Sốt tăng phản ứng enzym phân hủy VSV, tăng hoạt động IFN, giảm sắt tự do; viêm cấp khu trú VSV và tập trung tiêu diệt"
+      ],
+      "correctIndex": 3,
+      "explanation": "Slide 2026 nêu rõ 3 cơ chế bảo vệ của sốt (>37°C): tăng tốc độ phản ứng enzym phân hủy VSV, tăng tốc độ hoạt động của interferon và làm giảm nồng độ sắt tự do trong máu; viêm cấp (sưng, nóng, đỏ, đau) nhằm khu trú VSV mới xâm nhập không cho lan rộng và tập trung tiêu diệt."
+    },
+    {
+      "id": "ch67-mcq-13",
+      "topic": "Vaccine: 3 tiêu chuẩn bắt buộc",
+      "priority": 1,
+      "question": "Trong 3 tiêu chuẩn bắt buộc của vaccine, 3 yêu cầu con của tiêu chuẩn AN TOÀN và giai đoạn đánh giá hiệu quả bảo vệ (VE) là gì?",
+      "options": [
+        "An toàn gồm: giá rẻ, dễ bảo quản, tiêm 1 mũi; VE được đánh giá ngay ở thử nghiệm tiền lâm sàng trên chuột",
+        "An toàn gồm: vô khuẩn, thuần khiết và không độc; hiệu quả bảo vệ (VE) đánh giá ở thử nghiệm lâm sàng giai đoạn 3",
+        "An toàn gồm: bất hoạt hoàn toàn, bền nhiệt 100°C và không gây sốt nhẹ; VE đánh giá ở thử nghiệm lâm sàng giai đoạn 1",
+        "An toàn gồm: chứa kháng thể đồng loài, vô khuẩn và gây phản ứng tại chỗ mạnh; VE chỉ đánh giá sau 10 năm lưu hành"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bẫy mất điểm trên slide 2026: tiêu chuẩn An toàn gồm đúng 3 yêu cầu con là vô khuẩn, thuần khiết và không độc; tiêu chuẩn Hiệu quả bảo vệ (Vaccine Efficacy — VE) được đánh giá ở thử nghiệm lâm sàng giai đoạn 3 (VD: COVID-19 Pfizer 95%, Moderna 94%)."
+    },
+    {
+      "id": "ch67-mcq-14",
+      "topic": "Vaccine: Nguyên tắc sử dụng & Lịch tiêm chủng",
+      "priority": 1,
+      "question": "Theo nguyên tắc sử dụng vaccine và bảng lịch tiêm chủng chuẩn slide 2026, nhận định nào sau đây ĐÚNG?",
+      "options": [
+        "Tỷ lệ tiêm chủng cộng đồng chỉ cần đạt trên 50%; vaccine Sởi mũi 1 tiêm ngay lúc sơ sinh cùng với BCG",
+        "Tỷ lệ tiêm chủng cần đạt trên 60%; lịch tiêm Viêm gan B gồm 3 mũi vào các mốc 1, 3 và 9 tháng tuổi",
+        "Tỷ lệ tiêm chủng phải đạt trên 80%; sơ sinh tiêm BCG + VGB mũi 1, tháng 2–3–4 Bại liệt & BH–HG–UV, tháng 9 Sởi mũi 1",
+        "Tỷ lệ tiêm chủng phải đạt 100% ở mọi độ tuổi; vaccine Bại liệt chỉ dùng 1 lần duy nhất vào lúc 9 tháng tuổi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 2026 quy định tỷ lệ tiêm chủng cộng đồng phải đạt trên 80%. Lịch tiêm chuẩn bảng: Sơ sinh (BCG 1 mũi, VGB mũi 1); 2 tháng (Bại liệt lần 1, BH–HG–UV mũi 1, VGB mũi 2); 3 tháng (Bại liệt lần 2, BH–HG–UV mũi 2); 4 tháng (Bại liệt lần 3, BH–HG–UV mũi 3, VGB mũi 3); 9 tháng (Sởi mũi 1)."
+    },
+    {
+      "id": "ch67-mcq-15",
+      "topic": "Phân loại Vaccine: Sống giảm độc vs Bất hoạt",
+      "priority": 1,
+      "question": "Xếp loại và nhược điểm sống còn của vaccine BCG (phòng lao) theo 4 nhóm vaccine chính trên slide 2026 là gì?",
+      "options": [
+        "Thuộc vaccine sống giảm độc (từ VK lao bò); nhược điểm là có thể chuyển dạng trở lại có độc lực và gây bệnh",
+        "Thuộc vaccine bất hoạt nguyên tế bào (giết bằng nhiệt/hóa chất); nhược điểm là hiệu lực thấp, phải tiêm nhắc lại",
+        "Thuộc vaccine giải độc tố (Anatoxin); nhược điểm là chỉ phòng được các bệnh gây bởi ngoại độc tố vi khuẩn",
+        "Thuộc vaccine protein kháng nguyên (Subunit) tái tổ hợp trên nấm men; nhược điểm là quy trình kỹ thuật rất cao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bẫy rất hay nhầm: BCG là vaccine sống giảm độc (từ VK lao bò, tương tự Vaccinia, OPV–Sabin, sởi, quai bị, thủy đậu, rubella), không phải bất hoạt (VD bất hoạt là vaccine tả uống của VN). Ưu điểm tạo MD mạnh, lâu bền nhưng nhược điểm sống còn là nguy cơ chuyển dạng trở lại có độc lực gây bệnh."
+    },
+    {
+      "id": "ch67-mcq-16",
+      "topic": "Phân loại Vaccine: Giải độc tố & Protein subunit",
+      "priority": 1,
+      "question": "Vaccine viêm gan B thế hệ 2 (Engerix B) thuộc nhóm vaccine nào và có đặc điểm chế tạo ra sao?",
+      "options": [
+        "Vaccine bất hoạt nguyên tế bào — nuôi cấy virus viêm gan B rồi bất hoạt toàn phần bằng nhiệt hoặc hóa chất",
+        "Vaccine giải độc tố (Anatoxin) — làm mất tính độc ngoại độc tố virus viêm gan B nhưng vẫn giữ nguyên tính KN",
+        "Vaccine VSV sống giảm độc — sử dụng chủng virus viêm gan động vật gần giống virus viêm gan B để gây nhiễm nhẹ",
+        "Vaccine protein kháng nguyên (Subunit) — tái tổ hợp gen KN vào VK/nấm men lành tính, tinh sạch nên an toàn cao"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bẫy hay nhầm sang giải độc tố: Engerix B (viêm gan B thế hệ 2) là ví dụ kinh điển của vaccine protein kháng nguyên (Protein subunit) tái tổ hợp, độ an toàn rất cao vì chỉ tạo từ một phần hệ gen của VSV gây bệnh (còn bạch hầu, uốn ván là vaccine giải độc tố)."
+    },
+    {
+      "id": "ch67-mcq-17",
+      "topic": "Huyết thanh miễn dịch: Nguyên lý & Phối hợp",
+      "priority": 1,
+      "question": "Về nguyên lý tác dụng và nguyên lý phối hợp sử dụng huyết thanh miễn dịch theo slide 2026, nhận định nào ĐÚNG?",
+      "options": [
+        "Tạo miễn dịch chủ động lâu dài, có hiệu lực với mọi bệnh nhiễm trùng nội bào và không cần phối hợp thuốc khác",
+        "Tạo MD thụ động ngắn hạn, hiệu lực với bệnh nhờ miễn dịch dịch thể; cần phối hợp kháng sinh diệt khuẩn và vaccine",
+        "Đưa kháng nguyên tinh sạch kích thích tương bào tiết kháng thể, chỉ phối hợp corticoid mà cấm phối hợp vaccine",
+        "Chỉ có hiệu lực với các bệnh có cơ chế bảo vệ nhờ miễn dịch tế bào (lao, phong) và duy trì suốt đời sau 1 mũi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hai điểm cốt lõi hay bị quên trên slide 2026: huyết thanh tạo miễn dịch thụ động có hiệu lực ngay nhưng ngắn hạn, chỉ hiệu lực với bệnh có cơ chế bảo vệ nhờ miễn dịch dịch thể và khi dùng cần phối hợp kháng sinh diệt khuẩn + vaccine để tạo miễn dịch chủ động lâu dài."
+    },
+    {
+      "id": "ch67-mcq-18",
+      "topic": "Huyết thanh miễn dịch: Khác loài vs Đồng loài",
+      "priority": 1,
+      "question": "So sánh Huyết thanh khác loài cổ điển và Huyết thanh đồng loài theo slide 2026, phương án nào ĐÚNG?",
+      "options": [
+        "Huyết thanh đồng loài sản xuất từ ngựa (SAT, SAR, SAD) nên dễ sản xuất, giá rẻ nhưng dễ gây sốc phản vệ",
+        "Huyết thanh khác loài sản xuất từ máu người đã có miễn dịch (HBIG) nên dung nạp tốt và hiệu lực bảo vệ kéo dài",
+        "Khác loài từ ngựa (SAT, SAR, SAD) hiệu lực ngắn, dễ sốc phản vệ; đồng loài từ người (HBIG) dung nạp tốt, giá cao",
+        "Cả SAT (kháng uốn ván) và HBIG (kháng viêm gan B) đều là huyết thanh khác loài chiết xuất từ huyết thanh ngựa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Slide 2026 phân biệt rõ: huyết thanh khác loài cổ điển từ ngựa (SAT kháng uốn ván, SAR kháng dại, SAD kháng bạch hầu, kháng nọc rắn) dễ sản xuất nhưng hiệu lực ngắn và dễ sốc phản vệ; huyết thanh đồng loài từ người (HBIG) dung nạp tốt, hiệu lực lâu hơn, ít sốc phản vệ nhưng khó sản xuất, giá cao."
+    },
+    {
+      "id": "ch67-mcq-19",
+      "topic": "Huyết thanh: Đường dùng, Đề phòng & Phản ứng phụ",
+      "priority": 1,
+      "question": "Đường dùng chuẩn, quy tắc đề phòng và đặc điểm sốc huyết thanh (phản ứng toàn thân) theo slide 2026 là gì?",
+      "options": [
+        "Tiêm bắp; hỏi tiền sử (chú ý lần 2) và thử test da; sốc huyết thanh sau lần đầu 10–14 ngày (khó thở, mề đay, đau bụng, bí đái)",
+        "Tiêm tĩnh mạch nhanh; chỉ thử test da khi tiêm lần đầu, tiêm lần 2 không cần hỏi tiền sử vì cơ thể đã quen",
+        "Đường uống hoặc tiêm trong da; phản ứng toàn thân chỉ xảy ra sau 30–60 ngày với triệu chứng sốt nhẹ tự hết",
+        "Tiêm bắp; phản ứng toàn thân không nguy hiểm và không cần cấp cứu vì triệu chứng chỉ khu trú đau, mẩn đỏ tại chỗ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chuẩn slide 2026: đường dùng huyết thanh là tiêm bắp (không phải tiêm tĩnh mạch), bắt buộc hỏi tiền sử (đặc biệt lần thứ 2) và thử test da; sốc huyết thanh có thể xảy ra sau tiêm lần đầu 10–14 ngày, ngay sau tiêm hoặc lần 2 với 4 triệu chứng kinh điển: khó thở, ngứa/mề đay toàn thân, đau bụng, bí đái."
+    },
+    {
+      "id": "ch67-mcq-20",
+      "topic": "Phân biệt Vaccine vs Huyết thanh miễn dịch",
+      "priority": 1,
+      "question": "Tiêu chí đối chiếu nào sau đây phân biệt CHÍNH XÁC giữa Vaccine và Huyết thanh miễn dịch?",
+      "options": [
+        "Vaccine đưa kháng thể tạo MD thụ động ngay lập tức; Huyết thanh đưa kháng nguyên tạo MD chủ động lâu bền",
+        "Vaccine chủ yếu dùng điều trị khẩn cấp nhiễm trùng cấp tính; Huyết thanh dùng dự phòng cộng đồng trên 80%",
+        "Vaccine có nguy cơ sốc phản vệ cao hơn huyết thanh khác loài nên bắt buộc thử test da trước mọi mũi tiêm",
+        "Vaccine đưa KN tạo MD chủ động chậm nhưng lâu bền (dự phòng); Huyết thanh đưa KT tạo MD thụ động ngay nhưng ngắn (điều trị/dự phòng cấp)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Đối chiếu bảng 5.4 chuẩn slide 2026: Vaccine = Kháng nguyên → MD chủ động, chậm nhưng lâu bền, dự phòng cộng đồng (>80%), nguy cơ sốc phản vệ rất thấp; Huyết thanh = Kháng thể → MD thụ động, ngay lập tức nhưng ngắn, điều trị/dự phòng khẩn cấp, nguy cơ sốc phản vệ cao hơn rõ rệt."
+    },
+    {
+      "id": "ch67-mcq-21",
+      "topic": "Kháng nguyên vi khuẩn: 2 tính chất & 5 loại KN",
+      "priority": 2,
+      "question": "Hai tính chất cơ bản của kháng nguyên và 5 loại kháng nguyên vi khuẩn (đối chiếu đề K76 & K77) là gì?",
+      "options": [
+        "Tính bền nhiệt và tính độc; 5 loại KN gồm LPS, Lipid A, acid teichoic, peptidoglycan và plasmid",
+        "Tính sinh miễn dịch và tính đặc hiệu; 5 loại KN gồm ngoại độc tố, enzym ngoại bào, KN vách O, vỏ K/Vi và lông H",
+        "Tính đặc hiệu và tính gây sốt; 5 loại KN gồm 5 lớp kháng thể IgG, IgM, IgA, IgE và IgD trong huyết thanh",
+        "Tính sinh miễn dịch và tính di truyền; 5 loại KN tương ứng 5 hàng rào bảo vệ của miễn dịch tự nhiên"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kháng nguyên có 2 tính chất cơ bản là tính sinh miễn dịch và tính đặc hiệu (qua quyết định KN/epitop); 5 loại KN VK gồm ngoại độc tố, enzym ngoại bào có độc lực (ứng dụng định lượng ASLO kháng streptolysin O), KN vách O, KN vỏ K/Vi và KN lông H."
+    },
+    {
+      "id": "ch67-mcq-22",
+      "topic": "Phân biệt KN O vs KN H & 3 ứng dụng KN VK",
+      "priority": 2,
+      "question": "Phân biệt Kháng nguyên O với Kháng nguyên H của vi khuẩn và 3 ứng dụng thực tế đúng barème K76 là gì?",
+      "options": [
+        "KN O là protein kém bền nhiệt tạo IgG; KN H là LPS bền nhiệt tạo IgM; ứng dụng sản xuất KS và khử trùng",
+        "Cả KN O và KN H đều là polysaccharid bền nhiệt, kích thích tạo IgE; ứng dụng định lượng độc lực LD50",
+        "KN O (LPS) bền nhiệt/cồn tạo IgM; KN H (flagellin) kém bền nhiệt/cồn tạo IgG; 3 ứng dụng: phân loại, chẩn đoán KN, bào chế vaccine",
+        "KN O chỉ có ở VK có lông bị phá hủy bởi cồn; KN H bao phủ ngoài vách che phủ KN K; ứng dụng làm kháng sinh đồ"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mẹo tránh bẫy đảo ngược: KN O = ổn nhiệt (vách Gram −, LPS, bền nhiệt/cồn) → chủ yếu IgM; KN H = hỏng khi đun (lông VK di động, flagellin, kém bền nhiệt/cồn) → chủ yếu IgG; KN K/Vi (polysaccharid) che phủ KN O và chống thực bào. 3 ứng dụng chuẩn barème K76: phân loại VSV, chẩn đoán phát hiện KN, bào chế vaccine."
+    },
+    {
+      "id": "ch67-mcq-23",
+      "topic": "So sánh Miễn dịch tự nhiên vs Miễn dịch đặc hiệu",
+      "priority": 3,
+      "question": "Điểm khác biệt CƠ BẢN giữa miễn dịch tự nhiên và miễn dịch đặc hiệu là gì?",
+      "options": [
+        "MD tự nhiên sẵn có, di truyền, không đặc hiệu và không có trí nhớ MD; MD đặc hiệu mắc phải, đặc hiệu cao và có trí nhớ MD",
+        "MD tự nhiên có trí nhớ miễn dịch rất mạnh nhờ tương bào; MD đặc hiệu mang tính di truyền sẵn có ngay từ khi mới sinh",
+        "MD tự nhiên thực hiện bởi lympho B và lympho T; MD đặc hiệu thực hiện bởi 5 hàng rào vật lý, hóa học, thể dịch, tế bào, VSV",
+        "Cả MD tự nhiên và MD đặc hiệu đều đáp ứng hoàn toàn như nhau đối với mọi loại kháng nguyên lạ xâm nhập vào cơ thể"
+      ],
+      "correctIndex": 0,
+      "explanation": "MD tự nhiên sẵn có từ sinh, di truyền, đáp ứng ngay, không đặc hiệu từng KN, không trí nhớ MD (5 hàng rào, sốt, viêm); MD đặc hiệu mắc phải sau tiếp xúc KN/vaccine, đặc hiệu cao, khởi phát chậm hơn nhưng có trí nhớ MD giúp đáp ứng thứ phát rất mạnh (lympho B–KT và lympho T–cytokin)."
+    },
+    {
+      "id": "ch67-mcq-24",
+      "topic": "Miễn dịch dịch thể & Miễn dịch tế bào (Lympho B & T)",
+      "priority": 3,
+      "question": "Phát biểu nào ĐÚNG về nguồn gốc và chức năng của Lympho B (MD dịch thể) và Lympho T (MD tế bào)?",
+      "options": [
+        "Lympho T biệt hóa tại tủy xương rồi chuyển thành tương bào tiết 5 lớp kháng thể IgG, IgM, IgA, IgE, IgD",
+        "Miễn dịch dịch thể chủ yếu tiêu diệt trực tiếp các tế bào nhiễm virus nội bào nhờ lympho T độc tế bào Tc CD8+",
+        "Lympho Th CD4+ có chức năng duy nhất là tiêu diệt trực tiếp tế bào ung thư mà không tiết cytokin hỗ trợ B",
+        "Lympho B tạo tương bào tiết Ig chống VK ngoại bào/độc tố; Lympho T biệt hóa ở tuyến ức gồm Th CD4+ hỗ trợ và Tc CD8+ diệt TB đích"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lympho B tạo tương bào tiết IgG, IgM, IgA, IgE, IgD và tế bào B nhớ bảo vệ ngoại bào (trung hòa, opsonin hóa, hoạt hóa bổ thể); Lympho T sinh từ TB gốc tủy xương, biệt hóa trưởng thành tại tuyến ức thành Th CD4+ (tiết cytokin hoạt hóa ĐTB, hỗ trợ B và Tc) và Tc CD8+ (diệt trực tiếp TB nhiễm virus, VSV nội bào, ung thư)."
+    },
+    {
+      "id": "ch67-mcq-25",
+      "topic": "Phân tử MHC lớp I & MHC lớp II",
+      "priority": 3,
+      "question": "Áp dụng quy tắc trình diện kháng nguyên của phân tử MHC lớp I và lớp II, phát biểu nào CHÍNH XÁC?",
+      "options": [
+        "MHC lớp I chỉ có trên tế bào APC chuyên nghiệp và trình diện peptid KN ngoại bào cho lympho T CD4+",
+        "MHC lớp I (hầu hết TB có nhân) trình diện KN nội bào cho T CD8+; MHC lớp II (chỉ trên APC) trình diện KN ngoại bào cho T CD4+",
+        "MHC lớp II hiện diện trên hầu hết mọi tế bào có nhân (kể cả hồng cầu) để trình diện KN nội bào cho T CD8+",
+        "MHC lớp I trình diện peptid KN ngoại bào cho tương bào; MHC lớp II trình diện KN nội bào cho tế bào diệt tự nhiên NK"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mẹo tránh nhầm cặp ghép (tích bằng 8): MHC lớp I (chuỗi nặng α + β2-microglobulin, hầu hết TB có nhân) × CD8+ = 8, trình diện peptid KN nội bào (virus/VK nội bào); MHC lớp II (2 chuỗi α, β, chỉ trên APC chuyên nghiệp: ĐTB, TB tua, lympho B) × CD4+ = 8, trình diện peptid KN ngoại bào."
+    }
+  ]
+}

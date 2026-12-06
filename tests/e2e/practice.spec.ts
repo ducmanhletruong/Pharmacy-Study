@@ -33,6 +33,22 @@ test('choose a subject, answer ten questions, resume and see explanations and re
     page.getByRole('heading', { name: 'Bạn đã hoàn thành bài luyện.' }),
   ).toBeVisible()
   await expect(page.getByText('Kết quả theo chủ đề')).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Chỉ câu sai/ })).toBeVisible()
+  await expect(page.locator('.result-status-badge').first()).toHaveText(
+    /Đúng|Sai/,
+  )
+  await expect(
+    page
+      .locator('.choice-review-tag')
+      .filter({ hasText: /Bạn chọn/ })
+      .first(),
+  ).toBeVisible()
+  await expect(
+    page.locator('.choice-review.is-correct-answer').first(),
+  ).toBeVisible()
+  await page.getByRole('button', { name: /^Chỉ câu sai/ }).click()
+  await expect(page.locator('.feedback-correct')).toHaveCount(0)
+  await page.getByRole('button', { name: /^Tất cả \(/ }).click()
   await expect(
     page.getByRole('heading', { name: /^Câu 1 · Đáp án:/ }),
   ).toBeVisible()

@@ -1,4 +1,5 @@
 'use client'
+import { SiteHeader, type SiteHeaderProps } from './site-header'
 import Link from 'next/link'
 import Image from 'next/image'
 import { useState, useEffect, useCallback, useRef } from 'react'
@@ -11,6 +12,7 @@ import {
   type BlueprintSpec,
 } from '@pharmacy/api-contract'
 import { RichText } from './rich-text'
+import { AttemptResultReview } from './attempt-result-review'
 import { VisualAnswer } from './visual-answer'
 import { AnswerSaveStatus, useAnswerSaves } from './answer-saves'
 type Blueprint = { id: string; name: string; spec: BlueprintSpec }
@@ -50,7 +52,7 @@ async function request(
     throw new Error(value.error?.message ?? 'Không thể xử lý yêu cầu')
   return value
 }
-export function LearningWorkbench() {
+export function LearningWorkbench({ member, canSignOut }: SiteHeaderProps) {
   const [subjects, setSubjects] = useState<{ code: string; name: string }[]>(
       [],
     ),
@@ -336,282 +338,259 @@ export function LearningWorkbench() {
     attempt && item ? saves.entry(attempt.id, item.position) : undefined
   const answer = save ? save.answer : (item?.answer ?? '')
   return (
-    <main className="workspace">
-      <section className="panel">
-        <Link href="/">← Về trang luyện tập</Link>
-        <h1>Thi thử và tiến độ của bạn</h1>
-        <Link href="/written">Thi tự luận theo đề gốc →</Link>
-        <p>
-          Chỉ dùng câu hỏi đã duyệt. Điểm được tính trên những câu đã lưu; thống
-          kê ghi mỗi lần làm bài theo các chủ đề đã gắn.
-        </p>
-      </section>
-      {error && (
-        <p role="alert" className="error">
-          {error}
-        </p>
-      )}
-      {summary ? (
+    <>
+      <SiteHeader member={member} canSignOut={canSignOut} />
+      <main id="main-content" className="workspace">
         <section className="panel">
-          <h2>Kết quả bài làm</h2>
-          {summary.outcome === 'expired' && (
-            <p>Đã hết giờ — chấm các đáp án đã lưu trước hạn.</p>
-          )}
-          <p className="score">{summary.score.toFixed(1)}/10</p>
+          <Link href="/">← Về trang luyện tập</Link>
+          <h1>Thi thử và tiến độ của bạn</h1>
+          <Link href="/written">Thi tự luận theo đề gốc →</Link>
           <p>
-            {summary.correct}/{summary.total} câu đúng; {summary.unanswered} câu
-            chưa trả lời.
+            Chỉ dùng câu hỏi đã duyệt. Điểm được tính trên những câu đã lưu;
+            thống kê ghi mỗi lần làm bài theo các chủ đề đã gắn.
           </p>
-          <ul>
-            {summary.by_topic.map((t) => (
-              <li key={t.topic_id}>
-                {t.title}: {t.correct}/{t.total}
-              </li>
-            ))}
-          </ul>
-          {summary.feedback?.map((row) => (
-            <section key={row.position}>
-              <h3>
-                Câu {row.position}: đáp án {row.feedback.correct_answer}
-              </h3>
-              <RichText text={row.feedback.explanation} />
-              <ul>
-                {row.feedback.sources.map((s) => (
-                  <li key={s.locator}>
-                    {s.title} — {s.locator}
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-          <button onClick={() => void reset()}>Về thi thử và tiến độ</button>
         </section>
-      ) : attempt && item ? (
-        <section className="panel">
-          <h2>{attempt.mode === 'mock' ? 'Bài thi thử' : 'Ôn tập'}</h2>
-          {attempt.mode === 'mock' && (
-            <p role="timer" aria-label="Thời gian còn lại">
-              Thời gian còn lại:{' '}
-              {remaining === null
-                ? 'Đang đồng bộ…'
-                : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, '0')}`}
-            </p>
-          )}
-          <nav aria-label="Các câu hỏi">
-            {attempt.items.map((q, index) => (
-              <button
-                key={q.position}
-                disabled={busy}
-                aria-current={position === index ? 'step' : undefined}
-                onClick={() => setPosition(index)}
-              >
-                {q.position}
-                {(saves.entry(attempt.id, q.position)?.status ??
-                  (q.answer ? 'saved' : '')) === 'saved'
-                  ? ' ✓'
-                  : ''}
-                {q.flagged ? ' ★' : ''}
-              </button>
-            ))}
-          </nav>
-          <h3>Câu {item.position}</h3>
-          <RichText text={item.stem} />
-          {item.exercise ? (
-            <VisualAnswer
-              item={item}
-              answer={answer}
-              busy={busy}
-              onAnswer={selectAnswer}
-            />
-          ) : (
-            <>
-              {item.assets.map((a) => (
-                <Image
-                  key={a.id}
-                  unoptimized
-                  src={a.url}
-                  alt={a.alt_text}
-                  width={600}
-                  height={400}
-                  style={{ maxWidth: '100%', height: 'auto' }}
-                />
-              ))}
-              <fieldset disabled={busy}>
-                <legend>Chọn đáp án cho câu {item.position}</legend>
-                {item.choices.map((c) => (
-                  <label className="choice" key={c.label}>
-                    <input
-                      type="radio"
-                      name={'answer-' + item.position}
-                      value={c.label}
-                      checked={answer === c.label}
-                      onChange={() => selectAnswer(c.label)}
-                    />
-                    <span>
-                      {c.label}. <RichText text={c.text} />
-                    </span>
-                  </label>
-                ))}
-              </fieldset>
-            </>
-          )}
-          <AnswerSaveStatus
-            entry={save}
-            saved={item.answer !== null}
-            retry={() => saves.retry(attempt.id, item.position)}
+        {error && (
+          <p role="alert" className="error">
+            {error}
+          </p>
+        )}
+        {summary ? (
+          <AttemptResultReview
+            attempt={attempt}
+            result={summary}
+            headingText="Kết quả bài làm"
+            formatItemHeading={(pos, ans) => `Câu ${pos}: đáp án ${ans}`}
+            resetLabel="Về thi thử và tiến độ"
+            onReset={() => void reset()}
           />
-          <div className="question-actions">
-            <button
-              disabled={busy || position === 0}
-              onClick={() => setPosition(position - 1)}
-            >
-              Câu trước
-            </button>
-            <button
-              disabled={busy || position === attempt.items.length - 1}
-              onClick={() => setPosition(position + 1)}
-            >
-              Câu tiếp theo
-            </button>
-          </div>
-          <button disabled={busy} onClick={() => void flag()}>
-            {item.flagged ? 'Bỏ đánh dấu' : 'Đánh dấu ôn lại'}
-          </button>
-          <p>Đáp án đúng, lời giải và nguồn xuất hiện sau khi nộp bài.</p>
-          <button disabled={busy} onClick={() => void finish()}>
-            Nộp bài
-          </button>
-        </section>
-      ) : (
-        <>
+        ) : attempt && item ? (
           <section className="panel">
-            <label>
-              Môn học thống kê
-              <select
-                disabled={busy}
-                value={subject}
-                onChange={(e) => {
-                  setSubjectData(null)
-                  setError('')
-                  setSubject(e.target.value)
-                }}
-              >
-                {subjects.map((s) => (
-                  <option key={s.code} value={s.code}>
-                    {s.name}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <h2>Bắt đầu thi thử</h2>
-            <label>
-              Cấu hình thi
-              <select
-                value={blueprint}
-                disabled={busy || !blueprint}
-                onChange={(e) => {
-                  const id = e.target.value
-                  setSubjectData((current) =>
-                    current?.subject === subject
-                      ? { ...current, blueprint: id }
-                      : current,
-                  )
-                }}
-              >
-                {blueprints.map((b) => (
-                  <option key={b.id} value={b.id}>
-                    {b.name} —{' '}
-                    {b.spec.slots.reduce((sum, s) => sum + s.count, 0)} câu /{' '}
-                    {b.spec.duration_seconds / 60} phút
-                  </option>
-                ))}
-              </select>
-            </label>
-            {selected && !blueprints.length && (
-              <p>Chưa có cấu hình thi đang áp dụng.</p>
+            <h2>{attempt.mode === 'mock' ? 'Bài thi thử' : 'Ôn tập'}</h2>
+            {attempt.mode === 'mock' && (
+              <p role="timer" aria-label="Thời gian còn lại">
+                Thời gian còn lại:{' '}
+                {remaining === null
+                  ? 'Đang đồng bộ…'
+                  : `${Math.floor(remaining / 60)}:${String(remaining % 60).padStart(2, '0')}`}
+              </p>
             )}
-            <button
-              className="primary"
-              disabled={busy || !blueprint}
-              onClick={() => void start('mock')}
-            >
-              Bắt đầu thi thử
-            </button>
-          </section>
-          <section className="panel">
-            <h2>Tiến độ theo chủ đề</h2>
-            <p>
-              Một câu có nhiều chủ đề được tính ở từng chủ đề; tổng giữa các chủ
-              đề có thể vượt tổng số câu.
-            </p>
-            {stats.length ? (
-              <table>
-                <thead>
-                  <tr>
-                    <th>Chủ đề</th>
-                    <th>Đúng</th>
-                    <th>Sai</th>
-                    <th>Chưa trả lời</th>
-                    <th>Tổng</th>
-                    <th>Tỉ lệ đúng</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {stats.map((t) => (
-                    <tr key={t.topic_id}>
-                      <th>{t.title}</th>
-                      <td>{t.correct}</td>
-                      <td>{t.wrong}</td>
-                      <td>{t.unanswered}</td>
-                      <td>{t.total}</td>
-                      <td>{t.accuracy}%</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            ) : selected ? (
-              <p>Chưa có bài đã nộp hoặc hết giờ cho môn này.</p>
-            ) : null}
-          </section>
-          <section className="panel">
-            <h2>Ôn lại câu sai và đã đánh dấu</h2>
-            <p>
-              Ôn từ bài đã nộp, bài thi đã hết giờ hoặc câu đã đánh dấu khi
-              luyện. Hệ thống dùng phiên bản hiện hành còn được duyệt.
-            </p>
-            <label>
-              Nguồn ôn tập
-              <select
-                disabled={busy}
-                value={source}
-                onChange={(e) =>
-                  setSource(e.target.value as 'wrong' | 'flagged')
-                }
-              >
-                <option value="wrong">Câu sai hoặc chưa trả lời</option>
-                <option value="flagged">Câu đã đánh dấu</option>
-              </select>
-            </label>
-            <label>
-              Số câu ôn tập
-              <input
-                type="number"
-                min={1}
-                max={10}
-                value={count}
-                disabled={busy}
-                onChange={(e) => setCount(Number(e.target.value))}
+            <nav aria-label="Các câu hỏi">
+              {attempt.items.map((q, index) => (
+                <button
+                  key={q.position}
+                  disabled={busy}
+                  aria-current={position === index ? 'step' : undefined}
+                  onClick={() => setPosition(index)}
+                >
+                  {q.position}
+                  {(saves.entry(attempt.id, q.position)?.status ??
+                    (q.answer ? 'saved' : '')) === 'saved'
+                    ? ' ✓'
+                    : ''}
+                  {q.flagged ? ' ★' : ''}
+                </button>
+              ))}
+            </nav>
+            <h3>Câu {item.position}</h3>
+            <RichText text={item.stem} />
+            {item.exercise ? (
+              <VisualAnswer
+                item={item}
+                answer={answer}
+                busy={busy}
+                onAnswer={selectAnswer}
               />
-            </label>
-            <button
-              disabled={busy || !subjects.length}
-              onClick={() => void start('review')}
-            >
-              Bắt đầu ôn lại
+            ) : (
+              <>
+                {item.assets.map((a) => (
+                  <Image
+                    key={a.id}
+                    unoptimized
+                    src={a.url}
+                    alt={a.alt_text}
+                    width={600}
+                    height={400}
+                    style={{ maxWidth: '100%', height: 'auto' }}
+                  />
+                ))}
+                <fieldset disabled={busy}>
+                  <legend>Chọn đáp án cho câu {item.position}</legend>
+                  {item.choices.map((c) => (
+                    <label className="choice" key={c.label}>
+                      <input
+                        type="radio"
+                        name={'answer-' + item.position}
+                        value={c.label}
+                        checked={answer === c.label}
+                        onChange={() => selectAnswer(c.label)}
+                      />
+                      <span>
+                        {c.label}. <RichText text={c.text} />
+                      </span>
+                    </label>
+                  ))}
+                </fieldset>
+              </>
+            )}
+            <AnswerSaveStatus
+              entry={save}
+              saved={item.answer !== null}
+              retry={() => saves.retry(attempt.id, item.position)}
+            />
+            <div className="question-actions">
+              <button
+                disabled={busy || position === 0}
+                onClick={() => setPosition(position - 1)}
+              >
+                Câu trước
+              </button>
+              <button
+                disabled={busy || position === attempt.items.length - 1}
+                onClick={() => setPosition(position + 1)}
+              >
+                Câu tiếp theo
+              </button>
+            </div>
+            <button disabled={busy} onClick={() => void flag()}>
+              {item.flagged ? 'Bỏ đánh dấu' : 'Đánh dấu ôn lại'}
+            </button>
+            <p>Đáp án đúng, lời giải và nguồn xuất hiện sau khi nộp bài.</p>
+            <button disabled={busy} onClick={() => void finish()}>
+              Nộp bài
             </button>
           </section>
-        </>
-      )}
-    </main>
+        ) : (
+          <>
+            <section className="panel">
+              <label>
+                Môn học thống kê
+                <select
+                  disabled={busy}
+                  value={subject}
+                  onChange={(e) => {
+                    setSubjectData(null)
+                    setError('')
+                    setSubject(e.target.value)
+                  }}
+                >
+                  {subjects.map((s) => (
+                    <option key={s.code} value={s.code}>
+                      {s.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <h2>Bắt đầu thi thử</h2>
+              <label>
+                Cấu hình thi
+                <select
+                  value={blueprint}
+                  disabled={busy || !blueprint}
+                  onChange={(e) => {
+                    const id = e.target.value
+                    setSubjectData((current) =>
+                      current?.subject === subject
+                        ? { ...current, blueprint: id }
+                        : current,
+                    )
+                  }}
+                >
+                  {blueprints.map((b) => (
+                    <option key={b.id} value={b.id}>
+                      {b.name} —{' '}
+                      {b.spec.slots.reduce((sum, s) => sum + s.count, 0)} câu /{' '}
+                      {b.spec.duration_seconds / 60} phút
+                    </option>
+                  ))}
+                </select>
+              </label>
+              {selected && !blueprints.length && (
+                <p>Chưa có cấu hình thi đang áp dụng.</p>
+              )}
+              <button
+                className="primary"
+                disabled={busy || !blueprint}
+                onClick={() => void start('mock')}
+              >
+                Bắt đầu thi thử
+              </button>
+            </section>
+            <section className="panel">
+              <h2>Tiến độ theo chủ đề</h2>
+              <p>
+                Một câu có nhiều chủ đề được tính ở từng chủ đề; tổng giữa các
+                chủ đề có thể vượt tổng số câu.
+              </p>
+              {stats.length ? (
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Chủ đề</th>
+                      <th>Đúng</th>
+                      <th>Sai</th>
+                      <th>Chưa trả lời</th>
+                      <th>Tổng</th>
+                      <th>Tỉ lệ đúng</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {stats.map((t) => (
+                      <tr key={t.topic_id}>
+                        <th>{t.title}</th>
+                        <td>{t.correct}</td>
+                        <td>{t.wrong}</td>
+                        <td>{t.unanswered}</td>
+                        <td>{t.total}</td>
+                        <td>{t.accuracy}%</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              ) : selected ? (
+                <p>Chưa có bài đã nộp hoặc hết giờ cho môn này.</p>
+              ) : null}
+            </section>
+            <section className="panel">
+              <h2>Ôn lại câu sai và đã đánh dấu</h2>
+              <p>
+                Ôn từ bài đã nộp, bài thi đã hết giờ hoặc câu đã đánh dấu khi
+                luyện. Hệ thống dùng phiên bản hiện hành còn được duyệt.
+              </p>
+              <label>
+                Nguồn ôn tập
+                <select
+                  disabled={busy}
+                  value={source}
+                  onChange={(e) =>
+                    setSource(e.target.value as 'wrong' | 'flagged')
+                  }
+                >
+                  <option value="wrong">Câu sai hoặc chưa trả lời</option>
+                  <option value="flagged">Câu đã đánh dấu</option>
+                </select>
+              </label>
+              <label>
+                Số câu ôn tập
+                <input
+                  type="number"
+                  min={1}
+                  max={10}
+                  value={count}
+                  disabled={busy}
+                  onChange={(e) => setCount(Number(e.target.value))}
+                />
+              </label>
+              <button
+                disabled={busy || !subjects.length}
+                onClick={() => void start('review')}
+              >
+                Bắt đầu ôn lại
+              </button>
+            </section>
+          </>
+        )}
+      </main>
+    </>
   )
 }
