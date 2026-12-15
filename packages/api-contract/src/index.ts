@@ -36,6 +36,7 @@ export const topicSchema = z
     sort_order: z.number().int(),
   })
   .strict()
+export const MAX_PRACTICE_COUNT = 20
 export const createAttemptSchema = z
   .object({
     subject: z.string().min(1).max(80),
@@ -43,12 +44,18 @@ export const createAttemptSchema = z
     topic_ids: z.array(uuid).max(100).optional(),
     type: questionTypeSchema.default('mcq'),
     difficulty: z.number().int().min(1).max(3).optional(),
-    count: z.number().int().min(1).max(10).default(10),
+    count: z.number().int().min(1).max(MAX_PRACTICE_COUNT).default(10),
     blueprint_id: uuid.optional(),
     source: z.enum(['wrong', 'flagged']).optional(),
   })
   .strict()
   .superRefine((value, ctx) => {
+    if (value.mode !== 'practice' && value.count > 10)
+      ctx.addIssue({
+        code: 'custom',
+        message: 'Only practice supports counts above 10',
+        path: ['count'],
+      })
     if (
       (value.mode === 'mock') !== Boolean(value.blueprint_id) ||
       (value.mode === 'review') !== Boolean(value.source)
