@@ -400,14 +400,16 @@ test('invalid counts, unavailable banks and oversized bodies never insert attemp
     'SELECT count(*)::int n FROM attempts WHERE user_id=$1',
     [DEV_USER_ID],
   )
-  for (const count of [0, 11]) {
+  for (const count of [0, 21]) {
     const result = await newAttempt(randomUUID(), { count })
     expect(result.response.status).toBe(400)
     expect(result.value.error.code).toBe('validation_failed')
   }
-  const unavailable = await newAttempt(randomUUID(), { difficulty: 3 })
-  expect(unavailable.response.status).toBe(422)
-  expect(unavailable.value.error.code).toBe('insufficient_questions')
+  for (const filter of [{ difficulty: 3 }, { count: 20 }]) {
+    const unavailable = await newAttempt(randomUUID(), filter)
+    expect(unavailable.response.status).toBe(422)
+    expect(unavailable.value.error.code).toBe('insufficient_questions')
+  }
   const large = await create(
     req('/attempts', 'POST', { padding: 'x'.repeat(17000) }),
   )

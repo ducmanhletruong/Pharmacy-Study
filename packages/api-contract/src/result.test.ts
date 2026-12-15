@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { resultSchema } from './index'
+import { MAX_PRACTICE_COUNT, resultSchema } from './index'
 
 const attemptId = '00000000-0000-4000-8000-000000000001'
 const topicId = '00000000-0000-4000-8000-000000000002'
@@ -14,8 +14,8 @@ const validResult = () => ({
   ],
 })
 
-test('accepts all 65 legal grading counts with one-decimal rational rounding', () => {
-  for (let total = 1; total <= 10; total++) {
+test('accepts all practice grading counts with one-decimal rational rounding', () => {
+  for (let total = 1; total <= MAX_PRACTICE_COUNT; total++) {
     for (let correct = 0; correct <= total; correct++) {
       const score = Math.floor((correct * 200 + total) / (total * 2)) / 10
       expect(

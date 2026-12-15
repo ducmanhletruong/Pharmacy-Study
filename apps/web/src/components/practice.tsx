@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { QuestionReport } from './question-report'
 import {
   attemptSchema,
+  MAX_PRACTICE_COUNT,
   resultSchema,
   subjectSchema,
   type Attempt,
@@ -624,13 +625,14 @@ export function Practice({
                     }}
                     disabled={busy}
                   >
-                    {Array.from({ length: 10 }, (_, index) => index + 1).map(
-                      (value) => (
+                    {Array.from({ length: MAX_PRACTICE_COUNT }, (_, index) => {
+                      const value = index + 1
+                      return (
                         <option key={value} value={value}>
                           {value} câu
                         </option>
-                      ),
-                    )}
+                      )
+                    })}
                   </select>
                 </label>
                 <button className="primary" onClick={start} disabled={busy}>
